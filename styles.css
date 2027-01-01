@@ -161,6 +161,12 @@ img {
   box-shadow: 0 2px 8px rgba(158, 58, 38, 0.25);
 }
 
+.brand-monogram svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
 .brand-text {
   display: flex;
   flex-direction: column;
