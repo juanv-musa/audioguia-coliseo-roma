@@ -1,4 +1,4 @@
-// Datos generados automáticamente para la Audioguía de Roma (34 paradas)
+// Datos generados automáticamente para la Audioguía de Roma (36 paradas)
 window.TOUR_DATA = {
   "title": "Audioguía de Roma",
   "subtitle": "Coliseo · Foro · Panteón · Centro · Vaticano",
@@ -1435,6 +1435,183 @@ window.TOUR_DATA = {
       "number": 17,
       "section": "recorrido",
       "sectionLabel": "Foro y Alrededores",
+      "themeBadge": "Capitolio · Símbolo de Roma",
+      "shortTitle": "Capitolio y Loba Capitolina",
+      "title": "El Capitolio y la Loba Capitolina",
+      "subtitle": "Dónde ver el original y la copia gratis, la plaza de Miguel Ángel y el misterio de su edad",
+      "image": "assets/img/loba-capitolina.jpg",
+      "whereToStand": "Sube a la Piazza del Campidoglio (encima del Foro Romano): busca la columna a la izquierda del Palazzo Senatorio para la copia gratis y entra al Palazzo dei Conservatori (derecha) para ver el bronce original.",
+      "tags": [
+        "Original: Museos Capitolinos",
+        "Copia gratis en columna",
+        "Miguel Ángel (1536)",
+        "Marco Aurelio"
+      ],
+      "highlights": [
+        {
+          "label": "Dónde verla exactamente (¡los dos sitios!)",
+          "text": "1) El bronce ORIGINAL está dentro de los Museos Capitolinos —en el Palazzo dei Conservatori, el edificio de la derecha de la Piazza del Campidoglio, abierto todos los días— junto al Marco Aurelio ecuestre original y los colosales fragmentos de Constantino. 2) La COPIA GRATUITA al aire libre (24 h) está encaramada sobre una columna junto al costado IZQUIERDO del Palazzo Senatorio, justo de camino al mirador gratuito que domina todo el Foro Romano."
+        },
+        {
+          "label": "El gran misterio científico: ¿etrusca o medieval?",
+          "text": "Durante siglos se creyó que la loba era una obra etrusca del siglo V a. C., pero los análisis de fundición y radiocarbono publicados en los años 2000 apuntan a que la loba de bronce fue fundida en realidad en la Edad Media (siglos XI–XIII), mientras el debate académico continúa. Lo que sí es seguro al 100% es que los gemelos Rómulo y Remo fueron añadidos en el Renacimiento (finales del siglo XV, atribuidos a Antonio del Pollaiolo)."
+        },
+        {
+          "label": "La Piazza del Campidoglio de Miguel Ángel y el primer museo público",
+          "text": "Miguel Ángel diseñó en 1536 esta plaza trapezoidal con un truco de perspectiva genial: los palacios laterales se abren a 80 grados y el suelo estrellado parece abombarse para realzar la estatua de Marco Aurelio (la única ecuestre antigua conservada porque en la Edad Media creyeron que era el emperador cristiano Constantino). En 1471, el papa Sixto IV donó la Loba y otros bronces al pueblo de Roma, dando origen a los Museos Capitolinos."
+        }
+      ],
+      "funFact": {
+        "badge": "Consejo de visita · Mirador gratis",
+        "title": "No te vayas sin asomarte detrás del Ayuntamiento",
+        "text": "La copia exterior de la Loba es más pequeña de lo que muchos esperan y pasa inadvertida si no miras hacia arriba en la columna a la izquierda del Palazzo Senatorio. Da diez pasos más pasando junto a esa columna y llegarás a la terraza gratuita de Via del Campidoglio: ofrece la mejor panorámica de todo el Foro Romano con el Coliseo al fondo."
+      },
+      "audio": "assets/audio/parada-17.mp3",
+      "duration": 124,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 14.03,
+          "text": "Al salir del extremo norte del Foro Romano, subid unos metros hasta la colina más sagrada de la antigua Roma: el Capitolio, coronado por la deslumbrante Piazza del Campidoglio diseñada por Miguel Ángel en mil quinientos treinta y seis."
+        },
+        {
+          "start": 14.03,
+          "end": 23.12,
+          "text": "Si os preguntáis dónde está exactamente la famosa Loba Capitolina amamantando a Rómulo y Remo, apuntad los dos sitios para no perderos ninguno."
+        },
+        {
+          "start": 23.12,
+          "end": 40.93,
+          "text": "El bronce original se guarda dentro de los Museos Capitolinos —el museo público más antiguo del mundo, nacido cuando el papa Sixto cuarto donó los bronces del Letrán al pueblo de Roma en mil cuatrocientos setenta y uno— entrando por el Palazzo dei Conservatori, el edificio que tenéis a la derecha de la plaza."
+        },
+        {
+          "start": 40.94,
+          "end": 58.84,
+          "text": "Pero además, si no entráis al museo o queréis verla gratis a cualquier hora del día, mirad al costado izquierdo del Palazzo Senatorio, el edificio central del Ayuntamiento: encaramada sobre una columna antigua junto al paso hacia el mirador del Foro encontraréis la famosa réplica al aire libre."
+        },
+        {
+          "start": 58.84,
+          "end": 63.58,
+          "text": "Alzad bien la vista, porque es más pequeña de lo que suele imaginarse."
+        },
+        {
+          "start": 63.58,
+          "end": 87.28,
+          "text": "Y aquí viene el giro histórico que sorprende a casi todo el mundo: durante siglos se enseñó que la loba era una escultura etrusca del siglo quinto antes de Cristo, pero los análisis técnicos y de radiocarbono realizados en el siglo veintiuno han revelado que la loba fue fundida probablemente en la Edad Media, entre los siglos once y trece, usando técnicas de cera perdida medievales, aunque el debate sigue vivo."
+        },
+        {
+          "start": 87.28,
+          "end": 100.33,
+          "text": "Lo que sí sabemos con total certeza es que los dos bebés, Rómulo y Remo, no son antiguos: se añadieron en el Renacimiento, hacia finales del siglo quince, probablemente por mano de Antonio del Pollaiolo."
+        },
+        {
+          "start": 100.32,
+          "end": 124.17,
+          "text": "Antes de bajar hacia nuestra siguiente parada, mirad el centro de la plaza: esa estatua ecuestre de bronce —cuyo original se conserva también dentro del museo— representa al emperador filósofo Marco Aurelio y es la única escultura ecuestre romana en bronce que sobrevivió sin ser fundida en la Edad Media, simplemente porque todos pensaron que retrataba a Constantino, el primer emperador cristiano."
+        }
+      ]
+    },
+    {
+      "id": "parada-18",
+      "number": 18,
+      "section": "recorrido",
+      "sectionLabel": "Foro y Alrededores",
+      "themeBadge": "Idus de Marzo · 44 a. C.",
+      "shortTitle": "Torre Argentina: Muerte de César",
+      "title": "Largo di Torre Argentina: Dónde mataron a Julio César",
+      "subtitle": "El mito del Foro desmontado, las 23 puñaladas en la Curia de Pompeyo y el santuario de gatos",
+      "image": "assets/img/torre-argentina-cesar.jpg",
+      "whereToStand": "A 7–10 minutos a pie desde el Capitolio camino del Panteón (Largo di Torre Argentina, mirando hacia el borde oeste entre los templos B y C, o bajando por la pasarela inaugurada en 2023).",
+      "tags": [
+        "NO fue en el Foro",
+        "Curia de Pompeyo (44 a. C.)",
+        "23 puñaladas",
+        "Santuario de gatos"
+      ],
+      "highlights": [
+        {
+          "label": "Aclarando la gran confusión: Foro Romano vs. Torre Argentina",
+          "text": "Casi todo el mundo busca en el Foro Romano el punto donde asesinaron a Julio César, pero allí NO ocurrió el crimen: en el Foro (Parada 16, Templo de César) es donde el pueblo incineró su cadáver tras el discurso de Marco Antonio. Como la Curia del Senado del Foro estaba en obras tras un incendio, aquel 15 de marzo del 44 a. C. el Senado se reunió en la Curia de Pompeyo, aquí en Largo di Torre Argentina."
+        },
+        {
+          "label": "Los Idus de Marzo: 23 puñaladas a los pies de Pompeyo",
+          "text": "Alrededor de sesenta senadores liderados por Bruto y Casio rodearon a César y le asestaron 23 puñaladas (las fuentes dicen que solo la segunda, en el pecho, fue mortal). La ironía histórica fue total: César cayó muerto al pie de la estatua de su gran rival derrotado, Pompeyo el Grande. En 2012, un equipo liderado por el arqueólogo español Antonio Monterroso identificó el bloque de hormigón con el que Augusto clausuró el lugar exacto del crimen."
+        },
+        {
+          "label": "Pasarelas arqueológicas (2023), 4 templos republicanos y gatos",
+          "text": "Debajo del nivel de la calle se conservan cuatro de los templos más antiguos de Roma (siglos IV–II a. C., llamados A, B, C y D) y los cimientos de la Curia de Pompeyo en el lado oeste. Puedes verlos gratis desde la barandilla o bajar por las pasarelas inauguradas en junio de 2023 (financiadas por Bulgari). Desde 1929 el yacimiento es además hogar del célebre Santuario de Gatos de Torre Argentina."
+        }
+      ],
+      "funFact": {
+        "badge": "Curiosidad del nombre · Nada de Sudamérica",
+        "title": "¿Por qué se llama «Torre Argentina»?",
+        "text": "No tiene nada que ver con el país Argentina: en 1503, el maestro de ceremonias del papa Alejandro VI Borgia —Johannes Burckardt, nacido en Estrasburgo— levantó aquí una torre y la bautizó con el nombre latino de su ciudad natal: Argentoratum, de donde derivó Torre Argentina."
+      },
+      "audio": "assets/audio/parada-18.mp3",
+      "duration": 134,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 13.75,
+          "text": "A apenas siete minutos a pie entre el Capitolio y el Panteón os topáis con una plaza hundida bajo el tráfico moderno que resuelve una de las mayores confusiones de cualquier viaje a Roma: dónde mataron exactamente a Julio César."
+        },
+        {
+          "start": 13.75,
+          "end": 23.79,
+          "text": "Mucha gente recorre el Foro Romano buscando el suelo donde cayó César el quince de marzo del año cuarenta y cuatro antes de Cristo, en los famosos Idus de Marzo."
+        },
+        {
+          "start": 23.79,
+          "end": 35.59,
+          "text": "Sin embargo, en el Foro Romano —junto al pequeño altar con flores que vimos en la parada dieciséis— es donde la multitud enfurecida incineró su cuerpo después de muerto, no donde lo apuñalaron."
+        },
+        {
+          "start": 35.58,
+          "end": 38.96,
+          "text": "Por qué no ocurrió en la Curia del Senado del Foro?"
+        },
+        {
+          "start": 38.97,
+          "end": 52.43,
+          "text": "Porque aquel año el edificio del Senado estaba en reconstrucción tras un incendio, y las sesiones se habían trasladado temporalmente aquí, a la Curia de Pompeyo, una gran sala de reuniones anexa al colosal Teatro de Pompeyo."
+        },
+        {
+          "start": 52.43,
+          "end": 68.5,
+          "text": "Fue justo en el borde oeste de este yacimiento de Largo di Torre Argentina —detrás del templo redondo y del templo alargado que veis abajo— donde unos sesenta senadores conjurados, entre ellos Bruto y Casio, rodearon al dictador y le asestaron veintitrés puñaladas."
+        },
+        {
+          "start": 68.5,
+          "end": 78.84,
+          "text": "El destino tuvo una ironía cruel: Julio César se desplomó desangrado exactamente a los pies de la estatua de mármol de su antiguo enemigo vencido, Pompeyo el Grande."
+        },
+        {
+          "start": 78.84,
+          "end": 95.52,
+          "text": "Tras el asesinato, el lugar fue considerado maldito y años después su heredero Augusto mandó clausurar la sala; en dos mil doce, una investigación encabezada por el arqueólogo español Antonio Monterroso identificó el macizo de hormigón con el que se selló el punto del crimen."
+        },
+        {
+          "start": 95.52,
+          "end": 124.06,
+          "text": "Abajo contempláis además cuatro de los templos republicanos más antiguos de toda Roma, excavados en los años veinte y conocidos simplemente como templos A, B, C y D. Desde junio de dos mil veintitrés, gracias a unas pasarelas financiadas por Bulgari, se puede bajar al nivel antiguo para caminar entre estas columnas, aunque también tenéis una vista estupenda y gratuita desde la barandilla superior... compartida con los dueños indiscutibles de estas ruinas desde mil novecientos veintinueve: la"
+        },
+        {
+          "start": 124.06,
+          "end": 128.83,
+          "text": "famosa colonia de gatos protegidos del santuario de Torre Argentina."
+        },
+        {
+          "start": 128.83,
+          "end": 133.84,
+          "text": "Desde aquí, en solo siete minutos al norte, os espera el Panteón."
+        }
+      ]
+    },
+    {
+      "id": "parada-19",
+      "number": 19,
+      "section": "recorrido",
+      "sectionLabel": "Foro y Alrededores",
       "themeBadge": "Geometría e ingeniería",
       "shortTitle": "Campo de Marte y el Panteón",
       "title": "El Panteón: La esfera perfecta",
@@ -1466,7 +1643,7 @@ window.TOUR_DATA = {
         "title": "«Lo que no hicieron los bárbaros, lo hicieron los Barberini»",
         "text": "Al arrancar el bronce del pórtico del Panteón para fundirlo en el baldaquino de San Pedro y en cañones del Castel Sant'Angelo, el papa Urbano VIII Barberini provocó una de las sátiras más famosas de la historia de Roma."
       },
-      "audio": "assets/audio/parada-17.mp3",
+      "audio": "assets/audio/parada-19.mp3",
       "duration": 187,
       "cues": [
         {
@@ -1557,8 +1734,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-18",
-      "number": 18,
+      "id": "parada-20",
+      "number": 20,
       "section": "ciudad",
       "sectionLabel": "Borghese y Centro",
       "themeBadge": "Borghese · Escultura",
@@ -1592,7 +1769,7 @@ window.TOUR_DATA = {
         "title": "Rodea por completo cada escultura de Bernini",
         "text": "Bernini diseñó Apolo y Dafne y El Rapto de Proserpina como cine en piedra: si solo las miras de frente te pierdes la mitad de la historia. Rodéalas despacio: desde atrás verás las raíces brotando de los pies de Dafne, la lágrima de mármol en la mejilla de Proserpina y las tres cabezas de Cerbero vigilando a los pies de Plutón."
       },
-      "audio": "assets/audio/parada-18.mp3",
+      "audio": "assets/audio/parada-20.mp3",
       "duration": 131,
       "cues": [
         {
@@ -1638,8 +1815,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-19",
-      "number": 19,
+      "id": "parada-21",
+      "number": 21,
       "section": "ciudad",
       "sectionLabel": "Borghese y Centro",
       "themeBadge": "Borghese · Pintura",
@@ -1673,7 +1850,7 @@ window.TOUR_DATA = {
         "title": "El cardenal que encarcelaba pintores para conseguir cuadros",
         "text": "Scipione Borghese amaba el arte sin límites éticos: hizo arrestar al pintor Domenichino hasta que le vendió su Caza de Diana, confiscó el taller completo del Cavalier d'Arpino para quedarse con los primeros Caravaggios, y tuvo en vilo el perdón judicial del propio Caravaggio —que murió de camino a Roma justo cuando llegaba su indulto."
       },
-      "audio": "assets/audio/parada-19.mp3",
+      "audio": "assets/audio/parada-21.mp3",
       "duration": 129,
       "cues": [
         {
@@ -1729,8 +1906,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-20",
-      "number": 20,
+      "id": "parada-22",
+      "number": 22,
       "section": "ciudad",
       "sectionLabel": "Borghese y Centro",
       "themeBadge": "Villa Borghese · Mirador",
@@ -1764,7 +1941,7 @@ window.TOUR_DATA = {
         "title": "El Reloj de Agua y el Templo del Lago",
         "text": "Paseando los 12–15 minutos que separan la Galería Borghese de la Terrazza del Pincio, haz dos paradas rápidas dentro del parque: el romántico Templo de Esculapio reflejado en el estanque y el curioso Reloj de Agua de 1867 en el Viale dell'Orologio, que sigue funcionando movido únicamente por la fuerza del agua."
       },
-      "audio": "assets/audio/parada-20.mp3",
+      "audio": "assets/audio/parada-22.mp3",
       "duration": 135,
       "cues": [
         {
@@ -1830,8 +2007,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-21",
-      "number": 21,
+      "id": "parada-23",
+      "number": 23,
       "section": "ciudad",
       "sectionLabel": "Borghese y Centro",
       "themeBadge": "Ruta a pie · Bajada a Trevi",
@@ -1865,7 +2042,7 @@ window.TOUR_DATA = {
         "title": "El cañonazo que despertó a Villa Medici",
         "text": "En la puerta de bronce de Villa Medici aún se ve una abolladura y en la fuente frente a ella reposa una bala de cañón: según la célebre historia romana, la excéntrica reina Cristina de Suecia ordenó disparar un cañón desde Castel Sant'Angelo solo para avisar al dueño de la villa —o despertarlo— de que llegaba tarde a una cacería."
       },
-      "audio": "assets/audio/parada-21.mp3",
+      "audio": "assets/audio/parada-23.mp3",
       "duration": 133,
       "cues": [
         {
@@ -1926,8 +2103,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-22",
-      "number": 22,
+      "id": "parada-24",
+      "number": 24,
       "section": "ciudad",
       "sectionLabel": "Borghese y Centro",
       "themeBadge": "Historia, arte y anécdotas",
@@ -1961,7 +2138,7 @@ window.TOUR_DATA = {
         "title": "Un «país» en la plaza y otro en la colina",
         "text": "En el siglo XVII el entorno del Palacio de España gozaba de inmunidad territorial española: ningún guardia papal podía entrar a arrestar a alguien allí, y los romanos evitaban pasear demasiado cerca por miedo a ser reclutados a la fuerza para los ejércitos de la Corona."
       },
-      "audio": "assets/audio/parada-22.mp3",
+      "audio": "assets/audio/parada-24.mp3",
       "duration": 139,
       "cues": [
         {
@@ -2022,8 +2199,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-23",
-      "number": 23,
+      "id": "parada-25",
+      "number": 25,
       "section": "ciudad",
       "sectionLabel": "Borghese y Centro",
       "themeBadge": "Barroco y arqueología",
@@ -2057,7 +2234,7 @@ window.TOUR_DATA = {
         "title": "Cómo lanzar la moneda y adónde va el dinero",
         "text": "La tradición manda lanzarla de espaldas, con la mano derecha por encima del hombro izquierdo: una moneda asegura volver a Roma. Cada año se recogen más de un millón de euros en monedas del fondo de la fuente, destinados íntegramente a proyectos sociales de Cáritas Roma."
       },
-      "audio": "assets/audio/parada-23.mp3",
+      "audio": "assets/audio/parada-25.mp3",
       "duration": 135,
       "cues": [
         {
@@ -2113,8 +2290,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-24",
-      "number": 24,
+      "id": "parada-26",
+      "number": 26,
       "section": "ciudad",
       "sectionLabel": "Trastevere",
       "themeBadge": "Trastevere · Joya Oculta",
@@ -2148,7 +2325,7 @@ window.TOUR_DATA = {
         "title": "Cómo ver el fresco secreto de Cavallini y la domus",
         "text": "La iglesia principal es gratuita (suele cerrar al mediodía entre 12:30 y 16:00/16:30). Si quieres subir al coro de clausura para ver el Juicio Final de Pietro Cavallini —una joya que casi nadie conoce— ve por la mañana (aprox. 10:15–12:15) y toca el timbre junto a la entrada izquierda; las excavaciones subterráneas abren mañana y tarde por un donativo simbólico."
       },
-      "audio": "assets/audio/parada-24.mp3",
+      "audio": "assets/audio/parada-26.mp3",
       "duration": 131,
       "cues": [
         {
@@ -2199,8 +2376,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-25",
-      "number": 25,
+      "id": "parada-27",
+      "number": 27,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Óptica, historia y arqueología",
@@ -2234,7 +2411,7 @@ window.TOUR_DATA = {
         "title": "Haz la prueba del disco blanco con tus amigos",
         "text": "Caminad entre el obelisco y cualquiera de las dos fuentes (la de Carlo Maderno al norte o la gemela de Bernini al sur) hasta encontrar la placa circular «Centro del Colonnato». Desde ese punto exacto las 284 columnas desaparecen unas detrás de otras como si el pórtico tuviera una sola fila."
       },
-      "audio": "assets/audio/parada-25.mp3",
+      "audio": "assets/audio/parada-27.mp3",
       "duration": 166,
       "cues": [
         {
@@ -2310,8 +2487,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-26",
-      "number": 26,
+      "id": "parada-28",
+      "number": 28,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Basílica · Arte y poder",
@@ -2345,7 +2522,7 @@ window.TOUR_DATA = {
         "title": "El parto escondido en los pedestales del Baldaquino",
         "text": "Si rodeas con calma las bases de mármol blanco del Baldaquino de Bernini verás ocho escudos de la familia Barberini coronados por un rostro femenino que cambia progresivamente de expresión: la tradición romana cuenta que Bernini esculpió las distintas fases del dolor de un parto hasta culminar en el rostro sereno de un recién nacido."
       },
-      "audio": "assets/audio/parada-26.mp3",
+      "audio": "assets/audio/parada-28.mp3",
       "duration": 141,
       "cues": [
         {
@@ -2411,8 +2588,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-27",
-      "number": 27,
+      "id": "parada-29",
+      "number": 29,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Basílica · Cúpula y simbolismo",
@@ -2446,7 +2623,7 @@ window.TOUR_DATA = {
         "title": "Por qué casi todos los «cuadros» de San Pedro son mosaicos",
         "text": "Si te acercas a los grandes retablos de los altares laterales descubrirás un secreto asombroso: casi ninguno es pintura al óleo. La humedad de la basílica estropeaba los lienzos, así que el Taller de Mosaico del Vaticano reprodujo las obras maestras con miles de diminutas teselas de vidrio coloreado imposibles de distinguir de la pintura a pocos metros."
       },
-      "audio": "assets/audio/parada-27.mp3",
+      "audio": "assets/audio/parada-29.mp3",
       "duration": 129,
       "cues": [
         {
@@ -2507,8 +2684,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-28",
-      "number": 28,
+      "id": "parada-30",
+      "number": 30,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Pinacoteca",
@@ -2542,7 +2719,7 @@ window.TOUR_DATA = {
         "title": "El San Jerónimo cortado y hallado en un anticuario",
         "text": "La tabla de Leonardo estuvo desaparecida durante siglos hasta que el cardenal Joseph Fesch (tío de Napoleón) halló primero el cuerpo en una tienda de Roma y años después —según la célebre historia— la cabeza recortada sirviendo de tapa en un cajón de zapatero, logrando reunir el cuadro que hoy guarda el Vaticano."
       },
-      "audio": "assets/audio/parada-28.mp3",
+      "audio": "assets/audio/parada-30.mp3",
       "duration": 118,
       "cues": [
         {
@@ -2598,8 +2775,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-29",
-      "number": 29,
+      "id": "parada-31",
+      "number": 31,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Egipto y Etruria",
@@ -2633,7 +2810,7 @@ window.TOUR_DATA = {
         "title": "Por qué los etruscos están en el ADN de Roma",
         "text": "De los etruscos heredaron los romanos el arco de medio punto, la toga, las luchas funerarias que dieron origen a los gladiadores e incluso los primeros reyes de la ciudad. Al ver el refinamiento del oro de Regolini-Galassi entiendes por qué Roma admiró e imitó a esta cultura misteriosa."
       },
-      "audio": "assets/audio/parada-29.mp3",
+      "audio": "assets/audio/parada-31.mp3",
       "duration": 112,
       "cues": [
         {
@@ -2684,8 +2861,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-30",
-      "number": 30,
+      "id": "parada-32",
+      "number": 32,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Arqueología y escultura",
@@ -2719,7 +2896,7 @@ window.TOUR_DATA = {
         "title": "La Piña de bronce de 4 metros y Dante",
         "text": "Antes de entrar al Patio Octogonal pasaréis por el Patio de la Piña: esa piña de bronce romana de casi cuatro metros era una fuente antigua junto al Panteón, trasladada en la Edad Media al atrio de San Pedro. Impresionó tanto a Dante Alighieri que la usó en la Divina Comedia para describir el tamaño de la cabeza del gigante Nemrod."
       },
-      "audio": "assets/audio/parada-30.mp3",
+      "audio": "assets/audio/parada-32.mp3",
       "duration": 128,
       "cues": [
         {
@@ -2790,8 +2967,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-31",
-      "number": 31,
+      "id": "parada-33",
+      "number": 33,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Imperio Romano",
@@ -2825,7 +3002,7 @@ window.TOUR_DATA = {
         "title": "Las estatuas romanas NO eran blancas",
         "text": "El blanco puro que asociamos con Grecia y Roma es en realidad un malentendido del tiempo: la lluvia y los siglos borraron los pigmentos. En el Augusto de Prima Porta, los científicos del Vaticano hallaron restos microscópicos de púrpura, azul egipcio, ocre y bermellón, reconstruyendo cómo brillaba a todo color."
       },
-      "audio": "assets/audio/parada-31.mp3",
+      "audio": "assets/audio/parada-33.mp3",
       "duration": 137,
       "cues": [
         {
@@ -2876,8 +3053,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-32",
-      "number": 32,
+      "id": "parada-34",
+      "number": 34,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Tapices y ciencia",
@@ -2911,7 +3088,7 @@ window.TOUR_DATA = {
         "title": "Fíjate en la losa de piedra mientras caminas",
         "text": "El secreto del tapiz de la Resurrección no es magia, sino dominio absoluto de la perspectiva renacentista tejida hilo a hilo: al caminar de izquierda a derecha, el borde horizontal del sepulcro y la mirada frontal de Cristo crean la ilusión de que toda la escena pivota contigo."
       },
-      "audio": "assets/audio/parada-32.mp3",
+      "audio": "assets/audio/parada-34.mp3",
       "duration": 119,
       "cues": [
         {
@@ -2962,8 +3139,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-33",
-      "number": 33,
+      "id": "parada-35",
+      "number": 35,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Estancias de Rafael",
@@ -2997,7 +3174,7 @@ window.TOUR_DATA = {
         "title": "El homenaje de Rafael a su rival más celoso",
         "text": "El cartón preparatorio original de La Escuela de Atenas (en Milán) muestra las escaleras centrales vacías. Cuando Bramante dejó entrar a escondidas a Rafael a ver la primera mitad de la bóveda Sixtina, Rafael quedó tan impactado que picó el yeso fresco y añadió a Miguel Ángel solitario, pintado con su propio estilo musculoso."
       },
-      "audio": "assets/audio/parada-33.mp3",
+      "audio": "assets/audio/parada-35.mp3",
       "duration": 132,
       "cues": [
         {
@@ -3063,8 +3240,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-34",
-      "number": 34,
+      "id": "parada-36",
+      "number": 36,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Sixtina y salida · Momo",
@@ -3098,7 +3275,7 @@ window.TOUR_DATA = {
         "title": "La respuesta de Pablo III y la doble hélice sin cruces",
         "text": "Cuando Biagio da Cesena suplicó al papa que lo borrara del infierno, Pablo III respondió con ironía que en el infierno no tenía jurisdicción. Y al salir, fijaos bien al bajar por la famosa escalera en espiral de Giuseppe Momo (1932): en realidad son dos hélices independientes entrelazadas como un ADN para separar subidas y bajadas."
       },
-      "audio": "assets/audio/parada-34.mp3",
+      "audio": "assets/audio/parada-36.mp3",
       "duration": 156,
       "cues": [
         {

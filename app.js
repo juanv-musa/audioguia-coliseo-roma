@@ -7,7 +7,7 @@
   const STORAGE_DONE = "roma_audioguide_done_v1";
   const STORAGE_THEME = "roma_audioguide_theme_v1";
   const STORAGE_AUTOPLAY = "roma_audioguide_autoplay_v1";
-  const CACHE_NAME = "audioguia-roma-v8";
+  const CACHE_NAME = "audioguia-roma-v9";
 
   // State
   const state = {
@@ -338,13 +338,15 @@
   function buildImperialRouteSvg() {
     const recStops = STOPS.filter((s) => s.section === "recorrido");
     const coords = {
-      "parada-11": { x: 494, y: 270, label: "11. San Clemente", lx: 474, ly: 306, lw: 112 },
-      "parada-12": { x: 486, y: 144, label: "12. Domus Aurea", lx: 468, ly: 178, lw: 112 },
-      "parada-13": { x: 408, y: 74, label: "13. Moisés (Vincoli)", lx: 422, ly: 38, lw: 126 },
-      "parada-14": { x: 300, y: 248, label: "14. Vía Sacra y Tito", lx: 286, ly: 286, lw: 120 },
-      "parada-15": { x: 232, y: 168, label: "15. Majencio y Vestales", lx: 232, ly: 132, lw: 134 },
-      "parada-16": { x: 158, y: 218, label: "16. Corazón del Foro", lx: 148, ly: 254, lw: 122 },
-      "parada-17": { x: 82, y: 70, label: "17. El Panteón", lx: 168, ly: 70, lw: 96 },
+      "parada-11": { x: 502, y: 276, label: "11. San Clemente", lx: 482, ly: 312, lw: 108 },
+      "parada-12": { x: 496, y: 150, label: "12. Domus Aurea", lx: 478, ly: 184, lw: 108 },
+      "parada-13": { x: 424, y: 72, label: "13. Moisés (Vincoli)", lx: 434, ly: 38, lw: 122 },
+      "parada-14": { x: 324, y: 272, label: "14. Vía Sacra y Tito", lx: 308, ly: 308, lw: 114 },
+      "parada-15": { x: 278, y: 184, label: "15. Majencio y Vestales", lx: 278, ly: 148, lw: 130 },
+      "parada-16": { x: 204, y: 232, label: "16. Corazón del Foro", lx: 206, ly: 266, lw: 118 },
+      "parada-17": { x: 102, y: 262, label: "17. Loba Capitolina", lx: 92, ly: 300, lw: 118 },
+      "parada-18": { x: 60, y: 168, label: "18. César (Argentina)", lx: 140, ly: 174, lw: 122 },
+      "parada-19": { x: 78, y: 68, label: "19. El Panteón", lx: 168, ly: 68, lw: 96 },
     };
 
     const pinsMarkup = recStops
@@ -372,14 +374,14 @@
             <text class="map-pin-text" x="${p.x}" y="${p.y}">${s.number}</text>
             <rect class="map-pin-label-bg" x="${p.lx - p.lw / 2}" y="${p.ly - 9.5}" width="${p.lw}" height="19" rx="9.5" />
             <text class="map-pin-label" x="${p.lx}" y="${p.ly}">${p.label}</text>
-            <circle class="map-pin-hit" cx="${p.x}" cy="${p.y}" r="25" />
+            <circle class="map-pin-hit" cx="${p.x}" cy="${p.y}" r="24" />
           </g>
         `;
       })
       .join("");
 
     return `
-      <svg class="colosseum-svg" viewBox="0 0 560 356" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo del entorno del Coliseo, el Foro Romano y el Panteón (paradas 11 a 17)">
+      <svg class="colosseum-svg" viewBox="0 0 560 368" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo del entorno del Coliseo, el Foro Romano, el Capitolio, Largo di Torre Argentina y el Panteón (paradas 11 a 19)">
         <defs>
           <marker id="arrowImperial" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--accent)" />
@@ -387,16 +389,17 @@
         </defs>
 
         <!-- Zone 1: Colosseum Surroundings (Celio, Oppio, Esquilino) -->
-        <rect x="352" y="16" width="190" height="314" rx="20" fill="var(--gold)" fill-opacity="0.06" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4" />
-        <text class="map-landmark-text" x="446" y="344" text-anchor="middle">Entorno Coliseo · Celio y Oppio</text>
+        <rect x="374" y="16" width="168" height="328" rx="20" fill="var(--gold)" fill-opacity="0.06" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4" />
+        <text class="map-landmark-text" x="458" y="358" text-anchor="middle">Entorno · Celio y Oppio</text>
 
         <!-- Zone 2: Roman Forum & Palatine -->
-        <rect x="122" y="114" width="214" height="216" rx="20" fill="var(--bg-subtle)" fill-opacity="0.48" stroke="var(--border)" stroke-width="1" stroke-dasharray="4 4" />
-        <text class="map-landmark-text" x="228" y="344" text-anchor="middle">Foro Romano y Palatino</text>
+        <rect x="164" y="124" width="198" height="220" rx="20" fill="var(--bg-subtle)" fill-opacity="0.48" stroke="var(--border)" stroke-width="1" stroke-dasharray="4 4" />
+        <text class="map-landmark-text" x="263" y="358" text-anchor="middle">Foro Romano y Palatino</text>
 
-        <!-- Zone 3: Campo de Marte (Pantheon) -->
-        <path d="M 20 16 L 236 16 L 222 106 L 20 106 Z" fill="var(--gold)" fill-opacity="0.08" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4" />
-        <text class="map-landmark-text" x="172" y="38" text-anchor="middle">Campo de Marte</text>
+        <!-- Zone 3: Capitolio & Campo de Marte (Loba, Torre Argentina, Panteón) -->
+        <path d="M 18 16 L 250 16 L 236 108 L 18 108 Z" fill="var(--gold)" fill-opacity="0.08" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4" />
+        <text class="map-landmark-text" x="168" y="38" text-anchor="middle">Campo de Marte</text>
+        <text class="map-landmark-text" x="88" y="358" text-anchor="middle">Capitolio · Argentina</text>
 
         <!-- Compass Rose -->
         <g transform="translate(534, 34)" opacity="0.72">
@@ -407,30 +410,29 @@
         </g>
 
         <!-- Colosseum reference silhouette (Starting anchor) -->
-        <g transform="translate(404, 228)" opacity="0.84">
-          <ellipse cx="0" cy="0" rx="30" ry="20" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="2" />
-          <ellipse cx="0" cy="0" rx="16" ry="9" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1" />
-          <text class="map-landmark-text" x="0" y="33" text-anchor="middle">Coliseo</text>
+        <g transform="translate(422, 240)" opacity="0.84">
+          <ellipse cx="0" cy="0" rx="28" ry="19" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="2" />
+          <ellipse cx="0" cy="0" rx="15" ry="9" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1" />
+          <text class="map-landmark-text" x="0" y="32" text-anchor="middle">Coliseo</text>
         </g>
 
         <!-- Pantheon architectural circular plan (Top-Left) -->
-        <g transform="translate(82, 70)" opacity="0.84">
-          <circle cx="0" cy="0" r="28" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="2" />
-          <circle cx="0" cy="0" r="20" fill="none" stroke="var(--border-strong)" stroke-width="1" stroke-dasharray="2 2" />
-          <rect x="-13" y="-36" width="26" height="10" rx="2" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="1.3" />
+        <g transform="translate(78, 68)" opacity="0.84">
+          <circle cx="0" cy="0" r="27" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="2" />
+          <circle cx="0" cy="0" r="19" fill="none" stroke="var(--border-strong)" stroke-width="1" stroke-dasharray="2 2" />
+          <rect x="-12" y="-35" width="24" height="9" rx="2" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="1.3" />
         </g>
 
-        <!-- Capitolio hill cue -->
-        <text class="map-landmark-text" x="68" y="218" text-anchor="middle">Capitolio</text>
-
-        <!-- Directional walking path: Coliseo -> 11 -> 12 -> 13 -> 14 -> 15 -> 16 -> 17 -->
-        <path class="route-flow-line" d="M 434 238 C 454 246, 466 254, 478 262" marker-end="url(#arrowImperial)" />
-        <path class="route-flow-line" d="M 494 252 C 492 218, 490 192, 488 162" marker-end="url(#arrowImperial)" />
-        <path class="route-flow-line" d="M 476 130 C 458 108, 442 94, 424 83" marker-end="url(#arrowImperial)" />
-        <path class="route-flow-line" d="M 392 84 C 350 116, 326 172, 308 230" marker-end="url(#arrowImperial)" opacity="0.72" />
-        <path class="route-flow-line" d="M 288 234 C 270 212, 256 196, 244 182" marker-end="url(#arrowImperial)" />
-        <path class="route-flow-line" d="M 216 178 C 198 188, 186 198, 174 207" marker-end="url(#arrowImperial)" />
-        <path class="route-flow-line" d="M 148 202 C 122 162, 102 128, 90 92" marker-end="url(#arrowImperial)" />
+        <!-- Directional walking path: Coliseo -> 11 -> 12 -> 13 -> 14 -> 15 -> 16 -> 17 -> 18 -> 19 -->
+        <path class="route-flow-line" d="M 450 248 C 468 256, 478 262, 486 268" marker-end="url(#arrowImperial)" />
+        <path class="route-flow-line" d="M 502 258 C 500 222, 498 196, 497 168" marker-end="url(#arrowImperial)" />
+        <path class="route-flow-line" d="M 486 136 C 470 112, 454 96, 439 83" marker-end="url(#arrowImperial)" />
+        <path class="route-flow-line" d="M 408 82 C 370 116, 344 188, 330 254" marker-end="url(#arrowImperial)" opacity="0.7" />
+        <path class="route-flow-line" d="M 314 256 C 302 232, 294 216, 287 201" marker-end="url(#arrowImperial)" />
+        <path class="route-flow-line" d="M 262 194 C 244 206, 232 214, 219 223" marker-end="url(#arrowImperial)" />
+        <path class="route-flow-line" d="M 188 237 C 160 246, 138 254, 120 259" marker-end="url(#arrowImperial)" />
+        <path class="route-flow-line" d="M 94 246 C 82 222, 72 204, 66 186" marker-end="url(#arrowImperial)" />
+        <path class="route-flow-line" d="M 63 150 C 66 126, 70 108, 74 88" marker-end="url(#arrowImperial)" />
 
         <!-- Interactive Numbered Pins -->
         ${pinsMarkup}
@@ -441,13 +443,13 @@
   function buildCentroBarrocoSvg() {
     const cityStops = STOPS.filter((s) => s.section === "ciudad");
     const coords = {
-      "parada-18": { x: 474, y: 74, label: "18. Borghese: Bernini", lx: 460, ly: 38, lw: 124 },
-      "parada-19": { x: 342, y: 74, label: "19. Caravaggio", lx: 328, ly: 38, lw: 102 },
-      "parada-20": { x: 198, y: 74, label: "20. Mirador Pincio", lx: 196, ly: 38, lw: 118 },
-      "parada-21": { x: 204, y: 194, label: "21. Popolo y Tridente", lx: 214, ly: 158, lw: 126 },
-      "parada-22": { x: 348, y: 212, label: "22. Plaza de España", lx: 356, ly: 174, lw: 124 },
-      "parada-23": { x: 462, y: 264, label: "23. Fontana di Trevi", lx: 458, ly: 228, lw: 124 },
-      "parada-24": { x: 122, y: 330, label: "24. Santa Cecilia (Trastevere)", lx: 140, ly: 366, lw: 164 },
+      "parada-20": { x: 474, y: 74, label: "20. Borghese: Bernini", lx: 460, ly: 38, lw: 124 },
+      "parada-21": { x: 342, y: 74, label: "21. Caravaggio", lx: 328, ly: 38, lw: 102 },
+      "parada-22": { x: 198, y: 74, label: "22. Mirador Pincio", lx: 196, ly: 38, lw: 118 },
+      "parada-23": { x: 204, y: 194, label: "23. Popolo y Tridente", lx: 214, ly: 158, lw: 126 },
+      "parada-24": { x: 348, y: 212, label: "24. Plaza de España", lx: 356, ly: 174, lw: 124 },
+      "parada-25": { x: 462, y: 264, label: "25. Fontana di Trevi", lx: 458, ly: 228, lw: 124 },
+      "parada-26": { x: 122, y: 330, label: "26. Santa Cecilia (Trastevere)", lx: 140, ly: 366, lw: 164 },
     };
 
     const pinsMarkup = cityStops
@@ -489,11 +491,11 @@
           </marker>
         </defs>
 
-        <!-- Upper Zone: Villa Borghese & Terrazza del Pincio (18 -> 20) -->
+        <!-- Upper Zone: Villa Borghese & Terrazza del Pincio (20 -> 22) -->
         <rect x="132" y="16" width="396" height="110" rx="20" fill="var(--olive)" fill-opacity="0.08" stroke="var(--border)" stroke-width="1" stroke-dasharray="4 4" />
         <text class="map-landmark-text" x="338" y="114" text-anchor="middle">Villa Borghese · Galería y Mirador del Pincio</text>
 
-        <!-- Skyline sightlines shooting West from Pincio Viewpoint (Stop 20) -->
+        <!-- Skyline sightlines shooting West from Pincio Viewpoint (Stop 22) -->
         <g stroke="var(--gold)" stroke-width="1.1" stroke-dasharray="2 3" opacity="0.7">
           <line x1="180" y1="74" x2="118" y2="54" />
           <line x1="180" y1="74" x2="114" y2="74" />
@@ -508,14 +510,14 @@
         <path d="M 96 116 C 80 186, 102 254, 152 298 C 186 328, 224 352, 248 386" fill="none" stroke="var(--border-strong)" stroke-width="1.1" stroke-dasharray="4 4" opacity="0.65" />
         <text class="map-landmark-text" x="66" y="218" text-anchor="middle" transform="rotate(-78 66 218)" style="font-size:8px">Río Tíber</text>
 
-        <!-- Middle Zone: Piazza del Popolo, Tridente, Plaza de España, Trevi (21 -> 23) -->
+        <!-- Middle Zone: Piazza del Popolo, Tridente, Plaza de España, Trevi (23 -> 25) -->
         <rect x="144" y="138" width="384" height="154" rx="20" fill="var(--bg-subtle)" fill-opacity="0.44" stroke="var(--border)" stroke-width="1" stroke-dasharray="4 4" />
 
-        <!-- Piazza del Popolo oval cue (Stop 21) -->
+        <!-- Piazza del Popolo oval cue (Stop 23) -->
         <ellipse cx="204" cy="194" rx="24" ry="17" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.4" opacity="0.86" />
         <text class="map-landmark-text" x="280" y="246" text-anchor="middle" style="font-size:8px">Via del Babuino · Via Margutta</text>
 
-        <!-- Spanish Steps cue (Stop 22) -->
+        <!-- Spanish Steps cue (Stop 24) -->
         <g transform="translate(348, 212)" opacity="0.85">
           <ellipse cx="0" cy="0" rx="20" ry="11" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.2" />
           <line x1="24" y1="-12" x2="44" y2="-12" stroke="var(--border-strong)" stroke-width="1.2" />
@@ -523,13 +525,13 @@
           <line x1="26" y1="2" x2="46" y2="2" stroke="var(--border-strong)" stroke-width="1.2" />
         </g>
 
-        <!-- Trevi basin architectural cue (Stop 23) -->
+        <!-- Trevi basin architectural cue (Stop 25) -->
         <g transform="translate(462, 264)" opacity="0.84">
           <rect x="-26" y="-22" width="52" height="12" rx="3" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="1.3" />
           <path d="M -22 -8 Q 0 18 22 -8" fill="var(--gold)" fill-opacity="0.16" stroke="var(--border-strong)" stroke-width="1" />
         </g>
 
-        <!-- Lower-Left Zone: Trastevere (Stop 24) -->
+        <!-- Lower-Left Zone: Trastevere (Stop 26) -->
         <rect x="26" y="298" width="218" height="84" rx="18" fill="var(--gold)" fill-opacity="0.07" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4" />
         <text class="map-landmark-text" x="66" y="316" text-anchor="middle">Trastevere</text>
 
@@ -541,7 +543,7 @@
           <text x="0" y="-15" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" font-weight="700" fill="var(--ink-muted)">N</text>
         </g>
 
-        <!-- Directional downhill path: 18 -> 19 -> 20 -> 21 -> 22 -> 23 -> 24 -->
+        <!-- Directional downhill path: 20 -> 21 -> 22 -> 23 -> 24 -> 25 -> 26 -->
         <path class="route-flow-line" d="M 456 74 L 360 74" marker-end="url(#arrowCentro)" />
         <path class="route-flow-line" d="M 324 74 L 216 74" marker-end="url(#arrowCentro)" />
         <path class="route-flow-line" d="M 198 92 C 198 124, 200 148, 203 176" marker-end="url(#arrowCentro)" />
@@ -558,16 +560,16 @@
   function buildVaticanSvg() {
     const vatStops = STOPS.filter((s) => s.section === "vaticano");
     const coords = {
-      "parada-25": { x: 454, y: 324, label: "25. Plaza San Pedro", lx: 454, ly: 366, lw: 126 },
-      "parada-26": { x: 318, y: 324, label: "26. Piedad y Baldaquino", lx: 318, ly: 366, lw: 134 },
-      "parada-27": { x: 190, y: 324, label: "27. Cúpula y Cátedra", lx: 178, ly: 366, lw: 126 },
-      "parada-28": { x: 98, y: 76, label: "28. Pinacoteca", lx: 98, ly: 38, lw: 98 },
-      "parada-29": { x: 226, y: 76, label: "29. Egipto y Etruria", lx: 226, ly: 38, lw: 118 },
-      "parada-30": { x: 362, y: 76, label: "30. Laocoonte", lx: 362, ly: 38, lw: 94 },
-      "parada-31": { x: 476, y: 76, label: "31. Augusto", lx: 476, ly: 38, lw: 86 },
-      "parada-32": { x: 436, y: 174, label: "32. Tapices y Mapas", lx: 436, ly: 212, lw: 122 },
-      "parada-33": { x: 284, y: 174, label: "33. Estancias Rafael", lx: 284, ly: 212, lw: 120 },
-      "parada-34": { x: 136, y: 174, label: "34. Sixtina y Momo", lx: 136, ly: 212, lw: 120 },
+      "parada-27": { x: 454, y: 324, label: "27. Plaza San Pedro", lx: 454, ly: 366, lw: 126 },
+      "parada-28": { x: 318, y: 324, label: "28. Piedad y Baldaquino", lx: 318, ly: 366, lw: 134 },
+      "parada-29": { x: 190, y: 324, label: "29. Cúpula y Cátedra", lx: 178, ly: 366, lw: 126 },
+      "parada-30": { x: 98, y: 76, label: "30. Pinacoteca", lx: 98, ly: 38, lw: 98 },
+      "parada-31": { x: 226, y: 76, label: "31. Egipto y Etruria", lx: 226, ly: 38, lw: 118 },
+      "parada-32": { x: 362, y: 76, label: "32. Laocoonte", lx: 362, ly: 38, lw: 94 },
+      "parada-33": { x: 476, y: 76, label: "33. Augusto", lx: 476, ly: 38, lw: 86 },
+      "parada-34": { x: 436, y: 174, label: "34. Tapices y Mapas", lx: 436, ly: 212, lw: 122 },
+      "parada-35": { x: 284, y: 174, label: "35. Estancias Rafael", lx: 284, ly: 212, lw: 120 },
+      "parada-36": { x: 136, y: 174, label: "36. Sixtina y Momo", lx: 136, ly: 212, lw: 120 },
     };
 
     const pinsMarkup = vatStops
@@ -602,14 +604,14 @@
       .join("");
 
     return `
-      <svg class="colosseum-svg" viewBox="0 0 560 396" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo del Vaticano: Basílica de San Pedro (25-27) y Museos Vaticanos con Capilla Sixtina (28-34)">
+      <svg class="colosseum-svg" viewBox="0 0 560 396" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo del Vaticano: Basílica de San Pedro (27-29) y Museos Vaticanos con Capilla Sixtina (30-36)">
         <defs>
           <marker id="arrowVat" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--accent)" />
           </marker>
         </defs>
 
-        <!-- Upper Zone: Museos Vaticanos & Capilla Sixtina (28 -> 34) -->
+        <!-- Upper Zone: Museos Vaticanos & Capilla Sixtina (30 -> 36) -->
         <rect x="52" y="14" width="474" height="222" rx="20" fill="var(--bg-subtle)" fill-opacity="0.44" stroke="var(--border)" stroke-width="1" stroke-dasharray="4 4" />
         <text class="map-landmark-text" x="288" y="128" text-anchor="middle">Museos Vaticanos · Salas, Galerías y Capilla Sixtina</text>
 
@@ -619,10 +621,10 @@
         <!-- Sistine Chapel highlighted box -->
         <rect x="96" y="152" width="80" height="44" rx="6" fill="var(--gold)" fill-opacity="0.16" stroke="var(--gold)" stroke-width="1.6" />
 
-        <!-- Lower Zone: St. Peter's Basilica & Bernini Colonnade (25 -> 27) -->
+        <!-- Lower Zone: St. Peter's Basilica & Bernini Colonnade (27 -> 29) -->
         <rect x="52" y="252" width="474" height="132" rx="20" fill="var(--gold)" fill-opacity="0.06" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4" />
 
-        <!-- Basilica architectural cross plan (Stops 26 & 27) -->
+        <!-- Basilica architectural cross plan (Stops 28 & 29) -->
         <g opacity="0.88">
           <rect x="150" y="300" width="222" height="48" rx="6" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="1.6" />
           <rect x="168" y="278" width="46" height="92" rx="14" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="1.5" />
@@ -630,7 +632,7 @@
           <line x1="372" y1="294" x2="372" y2="354" stroke="var(--ink-muted)" stroke-width="2.4" />
         </g>
 
-        <!-- Bernini Elliptical Colonnade (Stop 25) -->
+        <!-- Bernini Elliptical Colonnade (Stop 27) -->
         <g transform="translate(454, 324)" opacity="0.88">
           <ellipse cx="0" cy="0" rx="46" ry="34" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="2.2" />
           <ellipse cx="0" cy="0" rx="35" ry="23" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1" stroke-dasharray="2 2" />
@@ -648,7 +650,7 @@
         <!-- Perimeter walk label from Basilica to Vatican Museums entrance -->
         <text class="map-landmark-text" x="22" y="200" text-anchor="middle" transform="rotate(-90 22 200)" style="font-size:8px">Murallas · Acceso Museos</text>
 
-        <!-- Directional walking path: 25 -> 26 -> 27 -> (walls) -> 28 -> 29 -> 30 -> 31 -> 32 -> 33 -> 34 -->
+        <!-- Directional walking path: 27 -> 28 -> 29 -> (walls) -> 30 -> 31 -> 32 -> 33 -> 34 -> 35 -> 36 -->
         <path class="route-flow-line" d="M 436 324 L 336 324" marker-end="url(#arrowVat)" />
         <path class="route-flow-line" d="M 300 324 L 209 324" marker-end="url(#arrowVat)" />
         <path class="route-flow-line" d="M 172 324 C 66 324, 38 274, 38 198 C 38 122, 54 78, 79 76" marker-end="url(#arrowVat)" opacity="0.58" />
@@ -670,16 +672,16 @@
     const mode = state.filter === "all" ? selectedStop.section : state.filter;
 
     if (mode === "recorrido") {
-      mapTitle.textContent = "Plano del eje · Foro, Entorno y Panteón";
-      mapHint.textContent = "Entorno del Coliseo (11–13) → Foro y Panteón (14–17) · Toca un número";
+      mapTitle.textContent = "Plano del eje · Foro, Capitolio y Panteón";
+      mapHint.textContent = "Entorno (11–13) → Foro (14–16) → Loba, César y Panteón (17–19)";
       mapSvgHost.innerHTML = buildImperialRouteSvg();
     } else if (mode === "ciudad") {
       mapTitle.textContent = "Plano de paseo · Borghese, Centro y Trastevere";
-      mapHint.textContent = "Galería Borghese y Mirador (18–20) → Bajada a Trevi (21–23) → Trastevere (24)";
+      mapHint.textContent = "Galería Borghese y Mirador (20–22) → Bajada a Trevi (23–25) → Trastevere (26)";
       mapSvgHost.innerHTML = buildCentroBarrocoSvg();
     } else if (mode === "vaticano") {
       mapTitle.textContent = "Plano de visita · Ciudad del Vaticano";
-      mapHint.textContent = "San Pedro (25–27) → Museos y Sixtina (28–34) · Toca un número";
+      mapHint.textContent = "San Pedro (27–29) → Museos y Sixtina (30–36) · Toca un número";
       mapSvgHost.innerHTML = buildVaticanSvg();
     } else {
       mapTitle.textContent = "Plano de visita · El Coliseo";
@@ -755,8 +757,8 @@
       listHeading.textContent = "Las 10 paradas del Coliseo";
       listMeta.textContent = "Historia, juegos, arqueología y entorno";
     } else if (state.filter === "recorrido") {
-      listHeading.textContent = "Foro, Entorno del Coliseo y Panteón";
-      listMeta.textContent = "Celio, Domus Aurea, Moisés, Foro y Panteón · 7 paradas";
+      listHeading.textContent = "Foro, Capitolio, César y Panteón";
+      listMeta.textContent = "Entorno, Foro, Loba Capitolina, Torre Argentina y Panteón · 9 paradas";
     } else if (state.filter === "ciudad") {
       listHeading.textContent = "Borghese, Centro y Trastevere";
       listMeta.textContent = "Galería, Mirador, bajada a Trevi y Santa Cecilia · 7 paradas";

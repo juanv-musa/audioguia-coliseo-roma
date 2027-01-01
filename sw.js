@@ -1,4 +1,4 @@
-const CACHE_NAME = "audioguia-roma-v8";
+const CACHE_NAME = "audioguia-roma-v9";
 
 const CORE_ASSETS = [
   "./",
@@ -20,6 +20,8 @@ const CORE_ASSETS = [
   "./assets/img/domus-aurea.jpg",
   "./assets/img/san-pietro-vincoli-moises.jpg",
   "./assets/img/foro-romano.jpg",
+  "./assets/img/loba-capitolina.jpg",
+  "./assets/img/torre-argentina-cesar.jpg",
   "./assets/img/panteon-oculo.jpg",
   "./assets/img/borghese-bernini.jpg",
   "./assets/img/borghese-caravaggio.jpg",
