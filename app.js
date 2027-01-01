@@ -1345,7 +1345,6 @@
 
     // Share modal
     $("shareBtn").addEventListener("click", openShareModal);
-    $("detailShareBtn").addEventListener("click", openShareModal);
     $("closeShareModal").addEventListener("click", closeShareModal);
     shareModal.addEventListener("click", (e) => {
       if (e.target === shareModal) closeShareModal();

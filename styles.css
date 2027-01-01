@@ -1202,6 +1202,21 @@ img {
   gap: 12px;
 }
 
+.transport-spacer {
+  width: 38px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 440px) {
+  .transport-row {
+    justify-content: center;
+    gap: 10px;
+  }
+  .transport-spacer {
+    display: none;
+  }
+}
+
 .ctrl-btn {
   width: 42px;
   height: 42px;
