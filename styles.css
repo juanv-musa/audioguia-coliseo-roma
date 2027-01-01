@@ -276,6 +276,7 @@ img {
 .hero-media {
   position: relative;
   aspect-ratio: 16 / 10;
+  min-height: 296px;
   max-height: 360px;
   width: 100%;
   overflow: hidden;
@@ -284,6 +285,7 @@ img {
 @media (min-width: 560px) {
   .hero-media {
     aspect-ratio: 16 / 8.5;
+    min-height: 310px;
   }
 }
 
@@ -464,8 +466,8 @@ img {
    ========================================================================== */
 
 .route-tabs {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  flex-wrap: wrap;
   gap: 5px;
   padding: 5px;
   border-radius: 14px;
@@ -475,12 +477,14 @@ img {
 }
 
 .route-tab {
+  flex: 1 1 auto;
   padding: 9px 10px;
   border-radius: 10px;
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 600;
   color: var(--ink-muted);
   text-align: center;
+  white-space: nowrap;
   transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 

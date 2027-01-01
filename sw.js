@@ -1,4 +1,4 @@
-const CACHE_NAME = "audioguia-roma-v3";
+const CACHE_NAME = "audioguia-roma-v5";
 
 const CORE_ASSETS = [
   "./",
@@ -16,6 +16,14 @@ const CORE_ASSETS = [
   "./assets/img/coliseo-ludus.jpg",
   "./assets/img/foro-romano.jpg",
   "./assets/img/panteon-oculo.jpg",
+  "./assets/img/fontana-trevi.jpg",
+  "./assets/img/plaza-espana.jpg",
+  "./assets/img/plaza-vaticano.jpg",
+  "./assets/img/san-pedro-interior.jpg",
+  "./assets/img/san-pedro-cupula.jpg",
+  "./assets/img/vaticano-laocoonte.jpg",
+  "./assets/img/vaticano-rafael.jpg",
+  "./assets/img/capilla-sixtina.jpg",
   "./assets/img/icon-192.png",
   "./assets/img/icon-512.png"
 ];
@@ -62,6 +70,26 @@ self.addEventListener("fetch", (event) => {
           }
         });
       })
+    );
+    return;
+  }
+
+  const isAppShell =
+    req.mode === "navigate" ||
+    /\.(html|js|css|json)$/.test(url.pathname) ||
+    url.pathname.endsWith("/");
+
+  if (isAppShell) {
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res && res.status === 200) {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
+          }
+          return res;
+        })
+        .catch(() => caches.match(req))
     );
     return;
   }

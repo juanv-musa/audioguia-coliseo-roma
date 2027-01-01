@@ -7,12 +7,12 @@
   const STORAGE_DONE = "roma_audioguide_done_v1";
   const STORAGE_THEME = "roma_audioguide_theme_v1";
   const STORAGE_AUTOPLAY = "roma_audioguide_autoplay_v1";
-  const CACHE_NAME = "audioguia-roma-v3";
+  const CACHE_NAME = "audioguia-roma-v5";
 
   // State
   const state = {
     view: "home", // "home" | "detail"
-    filter: "coliseo", // "coliseo" | "recorrido" | "all"
+    filter: "coliseo", // "coliseo" | "recorrido" | "ciudad" | "vaticano" | "all"
     selectedStopId: STOPS[0].id, // highlighted on the map & dock
     currentStopId: null, // loaded in audio element
     detailStopId: STOPS[0].id,
@@ -116,6 +116,8 @@
   function getFilteredStops() {
     if (state.filter === "coliseo") return STOPS.filter((s) => s.section === "coliseo");
     if (state.filter === "recorrido") return STOPS.filter((s) => s.section === "recorrido");
+    if (state.filter === "ciudad") return STOPS.filter((s) => s.section === "ciudad");
+    if (state.filter === "vaticano") return STOPS.filter((s) => s.section === "vaticano");
     return STOPS;
   }
 
@@ -414,16 +416,217 @@
     `;
   }
 
+  function buildCentroBarrocoSvg() {
+    const cityStops = STOPS.filter((s) => s.section === "ciudad");
+    const coords = {
+      "parada-13": { x: 356, y: 210, label: "13. Fontana di Trevi", lx: 356, ly: 248, lw: 126 },
+      "parada-14": { x: 220, y: 96, label: "14. Plaza de España", lx: 220, ly: 56, lw: 126 },
+    };
+
+    const pinsMarkup = cityStops
+      .map((s) => {
+        const p = coords[s.id];
+        const isSelected = state.selectedStopId === s.id;
+        const isCurrent = state.currentStopId === s.id;
+        const isPlaying = isCurrent && state.isPlaying;
+        const isDone = state.doneIds.has(s.id);
+        const cls = [
+          "map-pin-group",
+          isSelected ? "is-selected" : "",
+          isCurrent ? "is-active" : "",
+          isPlaying ? "is-playing" : "",
+          isDone ? "is-done" : "",
+        ]
+          .filter(Boolean)
+          .join(" ");
+
+        return `
+          <g class="${cls}" data-pin-id="${s.id}" role="button" tabindex="0" aria-label="Parada ${s.number}: ${escapeHtml(s.shortTitle)}">
+            <circle class="map-pin-pulse" cx="${p.x}" cy="${p.y}" r="15" />
+            <circle class="map-pin-shadow" cx="${p.x}" cy="${p.y + 3}" r="15.5" />
+            <circle class="map-pin-circle" cx="${p.x}" cy="${p.y}" r="15" />
+            <text class="map-pin-text" x="${p.x}" y="${p.y}">${s.number}</text>
+            <rect class="map-pin-label-bg" x="${p.lx - p.lw / 2}" y="${p.ly - 9.5}" width="${p.lw}" height="19" rx="9.5" />
+            <text class="map-pin-label" x="${p.lx}" y="${p.ly}">${p.label}</text>
+            <circle class="map-pin-hit" cx="${p.x}" cy="${p.y}" r="28" />
+          </g>
+        `;
+      })
+      .join("");
+
+    return `
+      <svg class="colosseum-svg" viewBox="0 0 560 286" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo del Centro Barroco de Roma: Fontana di Trevi y Plaza de España">
+        <defs>
+          <marker id="arrowCentro" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+            <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--accent)" />
+          </marker>
+        </defs>
+
+        <!-- Historic baroque streets grid backdrop -->
+        <rect x="64" y="24" width="432" height="242" rx="24" fill="var(--bg-subtle)" fill-opacity="0.4" stroke="var(--border)" stroke-width="1" stroke-dasharray="4 4" />
+        <line x1="138" y1="26" x2="178" y2="264" stroke="var(--border-strong)" stroke-width="1.4" stroke-dasharray="3 4" opacity="0.6" />
+        <text class="map-landmark-text" x="116" y="168" text-anchor="middle">Via del Corso</text>
+        <text class="map-landmark-text" x="454" y="160" text-anchor="middle">Quirinal</text>
+        <text class="map-landmark-text" x="348" y="88" text-anchor="middle">Trinità dei Monti</text>
+
+        <!-- Compass Rose -->
+        <g transform="translate(524, 38)" opacity="0.72">
+          <circle cx="0" cy="0" r="13" fill="none" stroke="var(--border-strong)" stroke-width="1" />
+          <path d="M 0 -9 L 2.8 -2 L 0 -3.5 L -2.8 -2 Z" fill="var(--accent)" />
+          <path d="M 0 9 L 2.2 2 L 0 3.5 L -2.2 2 Z" fill="var(--ink-soft)" />
+          <text x="0" y="-16" text-anchor="middle" font-family="var(--font-mono)" font-size="9" font-weight="700" fill="var(--ink-muted)">N</text>
+        </g>
+
+        <!-- Palazzo Poli / Trevi basin architectural cue -->
+        <g transform="translate(356, 210)" opacity="0.82">
+          <rect x="-32" y="-30" width="64" height="16" rx="3" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="1.4" />
+          <path d="M -26 -12 Q 0 22 26 -12" fill="var(--gold)" fill-opacity="0.16" stroke="var(--border-strong)" stroke-width="1" />
+          <text class="map-landmark-text" x="0" y="-38" text-anchor="middle" style="font-size:8px">Palazzo Poli · Acqua Vergine</text>
+        </g>
+
+        <!-- Spanish Steps + Barcaccia architectural cue -->
+        <g transform="translate(220, 96)" opacity="0.85">
+          <ellipse cx="0" cy="0" rx="22" ry="12" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.3" />
+          <line x1="28" y1="-16" x2="54" y2="-16" stroke="var(--border-strong)" stroke-width="1.4" />
+          <line x1="30" y1="-8" x2="56" y2="-8" stroke="var(--border-strong)" stroke-width="1.4" />
+          <line x1="30" y1="0" x2="56" y2="0" stroke="var(--border-strong)" stroke-width="1.4" />
+          <line x1="28" y1="8" x2="54" y2="8" stroke="var(--border-strong)" stroke-width="1.4" />
+        </g>
+
+        <!-- Continuation hint toward Vatican -->
+        <text class="map-landmark-text" x="96" y="88" text-anchor="middle" style="font-size:8px">← Hacia el Tíber</text>
+        <text class="map-landmark-text" x="96" y="99" text-anchor="middle" style="font-size:8px">y el Vaticano</text>
+
+        <!-- Directional walking path 13 -> 14 -->
+        <path class="route-flow-line" d="M 342 195 C 310 158, 272 132, 238 110" marker-end="url(#arrowCentro)" />
+
+        <!-- Interactive Numbered Pins -->
+        ${pinsMarkup}
+      </svg>
+    `;
+  }
+
+  function buildVaticanSvg() {
+    const vatStops = STOPS.filter((s) => s.section === "vaticano");
+    const coords = {
+      "parada-15": { x: 454, y: 242, label: "15. Plaza San Pedro", lx: 454, ly: 286, lw: 126 },
+      "parada-16": { x: 320, y: 242, label: "16. Piedad y Baldaquino", lx: 316, ly: 286, lw: 136 },
+      "parada-17": { x: 196, y: 242, label: "17. Cúpula y Cátedra", lx: 174, ly: 286, lw: 126 },
+      "parada-18": { x: 126, y: 94, label: "18. Piña y Laocoonte", lx: 132, ly: 52, lw: 126 },
+      "parada-19": { x: 286, y: 94, label: "19. Mapas y Rafael", lx: 286, ly: 52, lw: 118 },
+      "parada-20": { x: 448, y: 126, label: "20. Capilla Sixtina", lx: 448, ly: 84, lw: 118 },
+    };
+
+    const pinsMarkup = vatStops
+      .map((s) => {
+        const p = coords[s.id];
+        const isSelected = state.selectedStopId === s.id;
+        const isCurrent = state.currentStopId === s.id;
+        const isPlaying = isCurrent && state.isPlaying;
+        const isDone = state.doneIds.has(s.id);
+        const cls = [
+          "map-pin-group",
+          isSelected ? "is-selected" : "",
+          isCurrent ? "is-active" : "",
+          isPlaying ? "is-playing" : "",
+          isDone ? "is-done" : "",
+        ]
+          .filter(Boolean)
+          .join(" ");
+
+        return `
+          <g class="${cls}" data-pin-id="${s.id}" role="button" tabindex="0" aria-label="Parada ${s.number}: ${escapeHtml(s.shortTitle)}">
+            <circle class="map-pin-pulse" cx="${p.x}" cy="${p.y}" r="14" />
+            <circle class="map-pin-shadow" cx="${p.x}" cy="${p.y + 3}" r="14.5" />
+            <circle class="map-pin-circle" cx="${p.x}" cy="${p.y}" r="14" />
+            <text class="map-pin-text" x="${p.x}" y="${p.y}">${s.number}</text>
+            <rect class="map-pin-label-bg" x="${p.lx - p.lw / 2}" y="${p.ly - 9.5}" width="${p.lw}" height="19" rx="9.5" />
+            <text class="map-pin-label" x="${p.lx}" y="${p.ly}">${p.label}</text>
+            <circle class="map-pin-hit" cx="${p.x}" cy="${p.y}" r="26" />
+          </g>
+        `;
+      })
+      .join("");
+
+    return `
+      <svg class="colosseum-svg" viewBox="0 0 560 326" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo del Vaticano: Plaza y Basílica de San Pedro, Museos Vaticanos y Capilla Sixtina">
+        <defs>
+          <marker id="arrowVat" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--accent)" />
+          </marker>
+        </defs>
+
+        <!-- Upper Zone: Museos Vaticanos & Sistine Chapel -->
+        <rect x="64" y="24" width="446" height="136" rx="20" fill="var(--bg-subtle)" fill-opacity="0.45" stroke="var(--border)" stroke-width="1" stroke-dasharray="4 4" />
+        <text class="map-landmark-text" x="238" y="148" text-anchor="middle">Museos Vaticanos · Galería de Mapas</text>
+
+        <!-- Architectural Belvedere & Gallery of Maps corridors -->
+        <rect x="92" y="72" width="70" height="44" rx="6" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.3" opacity="0.85" />
+        <rect x="192" y="82" width="186" height="24" rx="4" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.3" opacity="0.85" />
+        <!-- Sistine Chapel rectangular volume -->
+        <rect x="410" y="106" width="76" height="40" rx="5" fill="var(--gold)" fill-opacity="0.16" stroke="var(--gold)" stroke-width="1.6" />
+
+        <!-- Lower Zone: St. Peter's Basilica (Latin Cross) & Bernini Colonnade -->
+        <rect x="64" y="176" width="446" height="134" rx="20" fill="var(--gold)" fill-opacity="0.06" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4" />
+
+        <!-- Basilica architectural cross plan (Stops 16 & 17) -->
+        <g opacity="0.88">
+          <!-- Main nave & transept -->
+          <rect x="156" y="218" width="218" height="48" rx="6" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="1.6" />
+          <rect x="174" y="194" width="48" height="96" rx="14" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="1.5" />
+          <!-- Dome circle over crossing -->
+          <circle cx="198" cy="242" r="24" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.8" stroke-dasharray="3 2" />
+          <!-- Facade -->
+          <line x1="374" y1="212" x2="374" y2="272" stroke="var(--ink-muted)" stroke-width="2.4" />
+        </g>
+
+        <!-- Bernini Elliptical Colonnade (Stop 15) -->
+        <g transform="translate(454, 242)" opacity="0.88">
+          <ellipse cx="0" cy="0" rx="46" ry="34" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="2.2" />
+          <ellipse cx="0" cy="0" rx="35" ry="23" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1" stroke-dasharray="2 2" />
+        </g>
+        <text class="map-landmark-text" x="310" y="194" text-anchor="middle">Basílica de San Pedro</text>
+
+        <!-- Compass Rose -->
+        <g transform="translate(534, 34)" opacity="0.72">
+          <circle cx="0" cy="0" r="13" fill="none" stroke="var(--border-strong)" stroke-width="1" />
+          <path d="M 0 -9 L 2.8 -2 L 0 -3.5 L -2.8 -2 Z" fill="var(--accent)" />
+          <path d="M 0 9 L 2.2 2 L 0 3.5 L -2.2 2 Z" fill="var(--ink-soft)" />
+          <text x="0" y="-16" text-anchor="middle" font-family="var(--font-mono)" font-size="9" font-weight="700" fill="var(--ink-muted)">N</text>
+        </g>
+
+        <!-- Perimeter walk label from Basilica to Vatican Museums entrance -->
+        <text class="map-landmark-text" x="32" y="172" text-anchor="middle" transform="rotate(-90 32 172)" style="font-size:8px">Murallas · Acceso Museos</text>
+
+        <!-- Directional walking path 15 -> 16 -> 17 -> (outside walls) -> 18 -> 19 -> 20 -->
+        <path class="route-flow-line" d="M 436 242 L 339 242" marker-end="url(#arrowVat)" />
+        <path class="route-flow-line" d="M 302 242 L 215 242" marker-end="url(#arrowVat)" />
+        <path class="route-flow-line" d="M 178 242 C 74 242, 48 214, 48 164 C 48 118, 70 96, 107 94" marker-end="url(#arrowVat)" opacity="0.62" />
+        <path class="route-flow-line" d="M 144 94 L 267 94" marker-end="url(#arrowVat)" />
+        <path class="route-flow-line" d="M 304 97 C 356 102, 390 112, 430 122" marker-end="url(#arrowVat)" />
+
+        <!-- Interactive Numbered Pins -->
+        ${pinsMarkup}
+      </svg>
+    `;
+  }
+
   function renderInteractiveMap() {
     const selectedStop = getStop(state.selectedStopId);
-    const showImperial =
-      state.filter === "recorrido" ||
-      (state.filter === "all" && selectedStop.section === "recorrido");
+    const mode = state.filter === "all" ? selectedStop.section : state.filter;
 
-    if (showImperial) {
+    if (mode === "recorrido") {
       mapTitle.textContent = "Plano del eje · Foro Romano y Panteón";
       mapHint.textContent = "Del Coliseo al Panteón (9 → 12) · Toca un número y dale al play";
       mapSvgHost.innerHTML = buildImperialRouteSvg();
+    } else if (mode === "ciudad") {
+      mapTitle.textContent = "Plano de paseo · Centro Barroco";
+      mapHint.textContent = "Fontana di Trevi → Plaza de España (13 → 14) · Toca un número";
+      mapSvgHost.innerHTML = buildCentroBarrocoSvg();
+    } else if (mode === "vaticano") {
+      mapTitle.textContent = "Plano de visita · Ciudad del Vaticano";
+      mapHint.textContent = "San Pedro (15–17) → Museos y Sixtina (18–20) · Toca un número";
+      mapSvgHost.innerHTML = buildVaticanSvg();
     } else {
       mapTitle.textContent = "Plano de visita · El Coliseo";
       mapHint.textContent = "Sigue el sentido de la visita (1 → 8) o toca cualquier número";
@@ -499,10 +702,16 @@
       listMeta.textContent = "Historia, arqueología y restauración";
     } else if (state.filter === "recorrido") {
       listHeading.textContent = "Foro Romano y Panteón";
-      listMeta.textContent = "Continuación · 4 paradas";
+      listMeta.textContent = "Eje imperial · 4 paradas";
+    } else if (state.filter === "ciudad") {
+      listHeading.textContent = "Centro Barroco";
+      listMeta.textContent = "Trevi y Plaza de España · 2 paradas";
+    } else if (state.filter === "vaticano") {
+      listHeading.textContent = "Ciudad del Vaticano";
+      listMeta.textContent = "San Pedro, Museos y Sixtina · 6 paradas";
     } else {
       listHeading.textContent = "Recorrido completo de Roma";
-      listMeta.textContent = "12 paradas narradas";
+      listMeta.textContent = `${STOPS.length} paradas narradas`;
     }
 
     stopsList.innerHTML = items

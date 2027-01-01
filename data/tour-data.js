@@ -1,8 +1,8 @@
-// Datos generados automáticamente para la Audioguía Coliseo de Roma (12 paradas)
+// Datos generados automáticamente para la Audioguía de Roma por Musaraña (20 paradas)
 window.TOUR_DATA = {
   "title": "Audioguía de Roma",
-  "subtitle": "Coliseo · Foro Romano · Panteón",
-  "narrator": "Voz en español · Guía de viaje ampliada",
+  "subtitle": "Coliseo · Foro · Panteón · Centro · Vaticano",
+  "narrator": "Voz en español · Hecha por Musaraña",
   "stops": [
     {
       "id": "parada-01",
@@ -1093,6 +1093,844 @@ window.TOUR_DATA = {
           "start": 168.35,
           "end": 187.19,
           "text": "Antes de marcharos, fijaos en quienes descansan dentro: en el lateral izquierdo reposa el pintor renacentista Rafael Sanzio, que pidió ser enterrado aquí por admiración al mundo clásico; y en las capillas principales están las tumbas de Víctor Manuel segundo y Umberto primero, los primeros reyes de la Italia unificada."
+        }
+      ]
+    },
+    {
+      "id": "parada-13",
+      "number": 13,
+      "section": "ciudad",
+      "sectionLabel": "Centro Barroco",
+      "themeBadge": "Barroco y arqueología",
+      "shortTitle": "Fontana di Trevi",
+      "title": "Fontana di Trevi: Teatro del agua",
+      "subtitle": "El acueducto romano vivo, el truco del barbero y la ciudad subterránea",
+      "image": "assets/img/fontana-trevi.jpg",
+      "whereToStand": "En la plaza frente al Palazzo Poli, mirando primero el conjunto desde las gradas superiores y luego acercándote al borde derecho para buscar el curioso «Asso di Coppe».",
+      "tags": [
+        "Acqua Vergine (19 a. C.)",
+        "Nicola Salvi",
+        "Vicus Caprarius",
+        "Monedas a Cáritas"
+      ],
+      "highlights": [
+        {
+          "label": "Un acueducto romano que sigue vivo",
+          "text": "Diseñada por Nicola Salvi (1732–1762) sobre la fachada del Palazzo Poli, la fuente es en realidad el gran cierre monumental (mostra) del Acqua Vergine, el acueducto inaugurado por Agripa en el año 19 a. C. —el único de la Roma antigua que sigue trayendo agua sin interrupción hasta hoy."
+        },
+        {
+          "label": "Cómo leer sus esculturas y el «Asso di Coppe»",
+          "text": "En el centro domina Océano sobre una concha tirada por dos caballos marinos: uno manso y otro indomable, símbolos del mar en calma y en tempestad. En el borde derecho busca un gran jarrón de travertino llamado Asso di Coppe: cuenta la tradición que Salvi lo plantó allí para taparle la vista a un barbero vecino que criticaba su obra a diario."
+        },
+        {
+          "label": "Arqueología oculta (Vicus Caprarius) y restauración",
+          "text": "A 80 metros (Vicolo del Puttarello), nueve metros bajo la calle, se visita el Vicus Caprarius: una domus romana y el enorme depósito (castellum aquae) del Acqua Vergine donde se hallaron ánforas africanas y un tesorillo de 800 monedas. La fuente fue restaurada en 2014–2015 con análisis por ultrasonidos y sometida a un mantenimiento extraordinario concluido en diciembre de 2024."
+        }
+      ],
+      "funFact": {
+        "badge": "Tradición con impacto real · Monedas",
+        "title": "Cómo lanzar la moneda y adónde va el dinero",
+        "text": "La tradición manda lanzarla de espaldas, con la mano derecha por encima del hombro izquierdo: una moneda asegura volver a Roma. Cada año se recogen más de un millón de euros en monedas del fondo de la fuente, destinados íntegramente a proyectos sociales de Cáritas Roma."
+      },
+      "audio": "assets/audio/parada-13.mp3",
+      "duration": 135,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 8.29,
+          "text": "Bienvenidos a la Fontana di Trevi, el escenario barroco más famoso de Roma y mucho más que una fuente bonita para hacerse una foto."
+        },
+        {
+          "start": 8.29,
+          "end": 26.58,
+          "text": "Deteneos primero en lo alto de las gradas frente al Palazzo Poli para abarcarla entera: lo que tenéis delante es una obra maestra diseñada por Nicola Salvi en mil setecientos treinta y dos para celebrar la llegada del Acqua Vergine, el acueducto romano construido por Marco Agripa en el año diecinueve antes de Cristo."
+        },
+        {
+          "start": 26.59,
+          "end": 35.44,
+          "text": "Lo fascinante es que sigue siendo el único acueducto de la Antigüedad que continúa en funcionamiento ininterrumpido desde hace más de dos mil años."
+        },
+        {
+          "start": 35.44,
+          "end": 46.08,
+          "text": "Fijaos en el relato tallado en piedra: en el nicho central avanza el titán Océano sobre un carro en forma de concha tirado por dos caballos marinos guiados por tritones."
+        },
+        {
+          "start": 46.08,
+          "end": 54.14,
+          "text": "Observad que un caballo es dócil y el otro se encabrita nervioso: representan los dos rostros del mar, la calma y la tempestad."
+        },
+        {
+          "start": 54.14,
+          "end": 64.63,
+          "text": "En los relieves de arriba veréis a Agripa aprobando los planos y a la joven doncella —la virgo que dio nombre al acueducto— señalando el manantial a unos soldados romanos sedientos."
+        },
+        {
+          "start": 64.63,
+          "end": 75.59,
+          "text": "Ahora una anécdota divertidísima: mirad hacia el extremo derecho de la balaustrada y veréis un gran jarrón de travertino que los romanos llaman el Asso di Coppe, el as de copas."
+        },
+        {
+          "start": 75.6,
+          "end": 109.44,
+          "text": "Cuenta la historia local que justo allí había una barbería cuyo dueño no dejaba de criticar cada detalle de la obra; harto de sus comentarios, Salvi plantó aquel enorme jarrón exactamente frente a su escaparate para taparle la vista de la fuente para siempre. Y si queréis descubrir un secreto arqueológico a menos de ochenta metros de aquí, en Vicolo del Puttarello se esconde el Vicus Caprarius, conocido como la Ciudad del Agua: nueve metros bajo el suelo actual se conservan una casa romana y el gran depósito antiguo del Acqua Vergine, donde incluso se encontró un tesorillo de ochocientas monedas."
+        },
+        {
+          "start": 109.44,
+          "end": 121.42,
+          "text": "Hoy la fuente luce impecable tras la gran restauración de dos mil quince —en la que se usaron ultrasonidos para detectar grietas ocultas— y la puesta a punto finalizada en diciembre de dos mil veinticuatro."
+        },
+        {
+          "start": 121.42,
+          "end": 135.33,
+          "text": "Y antes de iros, si lanzáis una moneda de espaldas con la mano derecha sobre el hombro izquierdo para asegurar vuestro regreso a Roma, sabed que el millón largo de euros recogido cada año se destina a proyectos solidarios de Cáritas."
+        }
+      ]
+    },
+    {
+      "id": "parada-14",
+      "number": 14,
+      "section": "ciudad",
+      "sectionLabel": "Centro Barroco",
+      "themeBadge": "Historia, arte y anécdotas",
+      "shortTitle": "Plaza de España",
+      "title": "Plaza de España: La Barcaccia y 135 escalones",
+      "subtitle": "Diplomacia española y francesa, el ingenio de los Bernini y la casa de Keats",
+      "image": "assets/img/plaza-espana.jpg",
+      "whereToStand": "Junto a la fuente de la Barcaccia en el centro de la plaza, mirando primero hacia arriba a la escalinata de Trinità dei Monti y después hacia el Palacio de España al sur.",
+      "tags": [
+        "Embajada de España",
+        "Pietro y Gian Lorenzo Bernini",
+        "135 escalones",
+        "John Keats"
+      ],
+      "highlights": [
+        {
+          "label": "Por qué se llama Plaza de España (con escalinata francesa)",
+          "text": "Toma su nombre del Palacio de España, sede desde el siglo XVII de la Embajada de España ante la Santa Sede —la misión diplomática permanente más antigua del mundo en su sede original. Sin embargo, la iglesia superior (Trinità dei Monti) era francesa, y Francia financió la escalinata diseñada por Francesco De Sanctis (1723–1726) con 135 escalones en curvas teatrales para unir ambos mundos."
+        },
+        {
+          "label": "La Barcaccia: ingenio hidráulico de los Bernini",
+          "text": "Esculpida entre 1626 y 1629 por Pietro Bernini junto a su joven hijo Gian Lorenzo por encargo de Urbano VIII Barberini (busca las abejas y soles de su escudo en la proa). Como la presión del Acqua Vergine aquí era muy baja para lanzar grandes surtidores, hundieron la fuente bajo el nivel de la calle en forma de barca semisumergida, recordando también una barca varada en la gran crecida del Tíber de 1598."
+        },
+        {
+          "label": "Poetas, cafés históricos y puesta en valor",
+          "text": "A la derecha de los escalones está la casa donde murió con 25 años el poeta inglés John Keats (Casa-Museo Keats-Shelley), y muy cerca el Antico Caffè Greco (1760), frecuentado por Goethe, Stendhal y Liszt. Tras la gran restauración de la escalinata (2015–2016) y el reciente restauro de la Barcaccia concluido en abril de 2025, está prohibido sentarse en los peldaños para frenar el desgaste del travertino."
+        }
+      ],
+      "funFact": {
+        "badge": "Anécdota diplomática · Siglo XVII",
+        "title": "Un «país» en la plaza y otro en la colina",
+        "text": "En el siglo XVII el entorno del Palacio de España gozaba de inmunidad territorial española: ningún guardia papal podía entrar a arrestar a alguien allí, y los romanos evitaban pasear demasiado cerca por miedo a ser reclutados a la fuerza para los ejércitos de la Corona."
+      },
+      "audio": "assets/audio/parada-14.mp3",
+      "duration": 139,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 11.01,
+          "text": "Llegamos a la Plaza de España, uno de los salones al aire libre más elegantes de toda Europa, donde durante siglos se jugó una partida fascinante de diplomacia entre España y Francia."
+        },
+        {
+          "start": 11.01,
+          "end": 16.66,
+          "text": "Colocaos junto a la fuente central, mirando hacia la iglesia de dos torres en lo alto."
+        },
+        {
+          "start": 16.67,
+          "end": 31.63,
+          "text": "El nombre de la plaza viene del Palacio de España, que tenéis hacia el extremo sur: desde el siglo diecisiete alberga la Embajada de España ante la Santa Sede, considerada la embajada permanente más antigua del mundo que sigue funcionando en el mismo edificio."
+        },
+        {
+          "start": 31.63,
+          "end": 38.45,
+          "text": "En cambio, la iglesia que corona la colina —Trinità dei Monti— estaba bajo patronato francés."
+        },
+        {
+          "start": 38.45,
+          "end": 59.0,
+          "text": "Durante mucho tiempo, una ladera fangosa separaba la zona española abajo y la francesa arriba, hasta que entre mil setecientos veintitrés y mil setecientos veintiséis el arquitecto Francesco De Sanctis diseñó esta espectacular escalinata de ciento treinta y cinco escalones, financiada por Francia con curvas y terrazas que se abren como un teatro urbano."
+        },
+        {
+          "start": 59.0,
+          "end": 75.05,
+          "text": "Ahora bajad la mirada hacia la fuente a vuestros pies: es la Fontana della Barcaccia, realizada entre mil seiscientos veintiséis y mil seiscientos veintinueve por Pietro Bernini junto a su joven hijo Gian Lorenzo, que pronto se convertiría en el gran genio del Barroco romano."
+        },
+        {
+          "start": 75.05,
+          "end": 78.24,
+          "text": "Por qué tiene forma de barca medio hundida?"
+        },
+        {
+          "start": 78.24,
+          "end": 100.35,
+          "text": "Más allá de la leyenda que recuerda una barcaza arrastrada hasta aquí por la descomunal riada del río Tíber de mil quinientos noventa y ocho, hubo una razón pura de ingeniería: el acueducto del Acqua Vergine llegaba a esta plaza con tan poca presión que no podía lanzar chorros altos, así que los Bernini la hundieron por debajo del pavimento para que el agua brotara con elegancia desde los bordes."
+        },
+        {
+          "start": 100.35,
+          "end": 107.3,
+          "text": "Fijaos en los soles y las abejas tallados en los extremos: son el escudo del papa Urbano octavo Barberini."
+        },
+        {
+          "start": 107.3,
+          "end": 120.28,
+          "text": "Mirad también la fachada rosada justo a la derecha del primer tramo de escalones: allí pasó sus últimos meses y murió con apenas veinticinco años el poeta romántico inglés John Keats, hoy convertida en casa-museo."
+        },
+        {
+          "start": 120.28,
+          "end": 138.85,
+          "text": "Y en clave de conservación: tanto la escalinata —restaurada a fondo en dos mil dieciséis— como la Barcaccia, cuyo último restauro concluyó en abril de dos mil veinticinco, están protegidas por normas estrictas que impiden sentarse o comer en los peldaños para salvar el travertino de millones de visitantes."
+        }
+      ]
+    },
+    {
+      "id": "parada-15",
+      "number": 15,
+      "section": "vaticano",
+      "sectionLabel": "El Vaticano",
+      "themeBadge": "Óptica, historia y arqueología",
+      "shortTitle": "Plaza de San Pedro (Vaticano)",
+      "title": "Plaza de San Pedro: El abrazo de Bernini",
+      "subtitle": "El truco óptico de las 284 columnas, «¡Agua a las cuerdas!» y la necrópolis oculta",
+      "image": "assets/img/plaza-vaticano.jpg",
+      "whereToStand": "Primero en el centro junto al obelisco egipcio y después buscando uno de los dos discos blancos en el suelo («Centro del Colonnato») situados entre el obelisco y las fuentes.",
+      "tags": [
+        "Bernini (284 columnas)",
+        "Centro del Colonnato",
+        "Obelisco 1586",
+        "Necrópolis Vaticana"
+      ],
+      "highlights": [
+        {
+          "label": "El abrazo monumental y el truco óptico mágico",
+          "text": "Diseñada por Gian Lorenzo Bernini (1656–1667) para Alejandro VII, sus dos grandes hemiciclos suman 284 columnas toscanas en cuatro filas y 140 estatuas de santos que simbolizan el abrazo de la Iglesia al mundo. Busca en el suelo el disco blanco «Centro del Colonnato»: al pisarlo y mirar hacia los pórticos, las cuatro filas se alinean con precisión matemática y parecen una sola columna."
+        },
+        {
+          "label": "El Obelisco (1586) y el grito de «¡Agua a las cuerdas!»",
+          "text": "Este monolito de granito rojo egipcio (25,5 m de fuste, casi 40 m con base y cruz) fue traído por Calígula para el Circo de Nerón. En septiembre de 1586, Domenico Fontana lo trasladó aquí con 900 hombres y 75 caballos bajo orden de silencio absoluto con pena de muerte. Cuando las cuerdas empezaron a ceder por la fricción, un marinero rompió el silencio gritando «¡Acqua alle funi!» («¡Agua a las cuerdas!»): al mojarse se tensaron y salvaron la maniobra."
+        },
+        {
+          "label": "Arqueología bajo tus pies: Circo de Nerón y Necrópolis",
+          "text": "La plaza y la basílica descansan sobre la colina Vaticana donde estuvo el Circo de Calígula y Nerón —escenario tradicional del martirio de San Pedro tras el incendio del año 64— y una necrópolis romana de los siglos I y II excavada bajo la basílica en la década de 1940. Además, el obelisco funciona como un gigantesco reloj solar junto a la rosa de los vientos del empedrado."
+        }
+      ],
+      "funFact": {
+        "badge": "Prueba en directo · Ilusión óptica",
+        "title": "Haz la prueba del disco blanco con tus amigos",
+        "text": "Caminad entre el obelisco y cualquiera de las dos fuentes (la de Carlo Maderno al norte o la gemela de Bernini al sur) hasta encontrar la placa circular «Centro del Colonnato». Desde ese punto exacto las 284 columnas desaparecen unas detrás de otras como si el pórtico tuviera una sola fila."
+      },
+      "audio": "assets/audio/parada-15.mp3",
+      "duration": 166,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 12.26,
+          "text": "Bienvenidos a la Plaza de San Pedro, en la Ciudad del Vaticano: el colofón arquitectónico más impresionante del Barroco romano y un lugar repleto de trucos ocultos que muy poca gente sabe mirar."
+        },
+        {
+          "start": 12.26,
+          "end": 22.13,
+          "text": "Cuando crucéis la línea blanca de travertino que marca la frontera entre Italia y el Estado Vaticano, fijaos en cómo os envuelven las dos inmensas columnatas curvas."
+        },
+        {
+          "start": 22.13,
+          "end": 43.31,
+          "text": "Las diseñó Gian Lorenzo Bernini entre mil seiscientos cincuenta y seis y mil seiscientos sesenta y siete por encargo del papa Alejandro séptimo: son doscientas ochenta y cuatro columnas toscanas dispuestas en cuatro hileras de profundidad, coronadas por ciento cuarenta estatuas de santos, pensadas literalmente como dos brazos abiertos que abrazan a Roma y al mundo."
+        },
+        {
+          "start": 43.32,
+          "end": 48.61,
+          "text": "Pero Bernini escondió aquí un truco óptico genial que tenéis que probar ahora mismo."
+        },
+        {
+          "start": 48.6,
+          "end": 61.24,
+          "text": "Caminad entre el obelisco central y cualquiera de las dos grandes fuentes —la de Carlo Maderno y su gemela de Bernini— hasta encontrar en el empedrado un disco de mármol blanco grabado con las palabras Centro del Colonnato."
+        },
+        {
+          "start": 61.25,
+          "end": 73.87,
+          "text": "Poneos exactamente encima y mirad hacia las columnas: como por arte de magia, las cuatro filas se alinean con tal perfección geométrica que las tres traseras desaparecen y solo veréis una única hilera."
+        },
+        {
+          "start": 73.87,
+          "end": 82.3,
+          "text": "Ahora mirad el obelisco de granito rojo del centro, de veinticinco metros y medio de piedra maciza y casi cuarenta metros hasta la cruz."
+        },
+        {
+          "start": 82.29,
+          "end": 106.93,
+          "text": "Es mucho más antiguo que la basílica: vino de Egipto traído por el emperador Calígula para el Circo de Nerón que estaba justo al lado, el escenario donde la tradición sitúa la crucifixión de San Pedro tras el incendio de Roma del año sesenta y cuatro. En septiembre de mil quinientos ochenta y seis, el arquitecto Domenico Fontana acometió la hazaña de moverlo hasta aquí empleando novecientos hombres y setenta y cinco caballos."
+        },
+        {
+          "start": 106.93,
+          "end": 113.82,
+          "text": "Para que nadie distrajera las órdenes, el papa impuso silencio absoluto en toda la plaza bajo pena de muerte."
+        },
+        {
+          "start": 113.81,
+          "end": 121.08,
+          "text": "Pero en el momento crítico del izado, las cuerdas de cáñamo empezaron a calentarse y ceder por el peso descomunal."
+        },
+        {
+          "start": 121.08,
+          "end": 128.02,
+          "text": "Entonces un marinero ligure entre la multitud se jugó la vida y rompió el silencio gritando: ¡Acqua alle funi!"
+        },
+        {
+          "start": 128.02,
+          "end": 130.04,
+          "text": "agua a las cuerdas!"
+        },
+        {
+          "start": 130.04,
+          "end": 144.13,
+          "text": "Los operarios lanzaron cubos de agua, las sogas se encogieron al empaparse, el obelisco se irguió intacto y el papa, lejos de castigarlo, premió a su familia con el privilegio histórico de suministrar las palmas del Domingo de Ramos."
+        },
+        {
+          "start": 144.13,
+          "end": 166.2,
+          "text": "Antes de entrar hacia la basílica y contemplar la gran cúpula de Miguel Ángel, recordad que bajo el pavimento se conserva un tesoro arqueológico extraordinario: la Necrópolis Vaticana, una auténtica calle de mausoleos romanos de los siglos primero y segundo excavada bajo la iglesia, mientras aquí fuera la sombra del obelisco sigue marcando los solsticios sobre la rosa de los vientos del suelo."
+        }
+      ]
+    },
+    {
+      "id": "parada-16",
+      "number": 16,
+      "section": "vaticano",
+      "sectionLabel": "El Vaticano",
+      "themeBadge": "Basílica · Arte y poder",
+      "shortTitle": "San Pedro: Piedad y Baldaquino",
+      "title": "Interior de San Pedro (I): La Piedad y el Baldaquino",
+      "subtitle": "La única firma de Miguel Ángel, las marcas del suelo y el bronce de Bernini",
+      "image": "assets/img/san-pedro-interior.jpg",
+      "whereToStand": "Al cruzar el pórtico hacia el interior, detente primero en la primera capilla a tu derecha (La Piedad) y luego avanza por la nave central hasta el Baldaquino de bronce.",
+      "tags": [
+        "La Piedad (1499)",
+        "Escala gigante",
+        "Baldaquino (29 m)",
+        "Restauración 2024"
+      ],
+      "highlights": [
+        {
+          "label": "La Piedad (1498–1499): la única obra que firmó Miguel Ángel",
+          "text": "Esculpida en un solo bloque de mármol de Carrara cuando Miguel Ángel tenía apenas 23–24 años. Cuenta Vasari que, tras oír a unos visitantes atribuírsela a otro escultor milanés, entró de noche con un cincel y grabó su nombre en la cinta que cruza el pecho de la Virgen: «MICHAELANGELVS BONAROTVS FLORENTINVS FACIEBAT». Tras sufrir un ataque a martillazos en 1972 y ser restaurada con rigor científico, hoy está protegida por cristal antibalas."
+        },
+        {
+          "label": "El engaño de la escala y las marcas de bronce del suelo",
+          "text": "Al entrar el interior parece armonioso… hasta que miras a las personas junto a los pilares: los angelotes de las pilas de agua bendita miden casi dos metros. En el pavimento de la nave central hay estrellas e inscripciones de bronce que marcan dónde acabarían las mayores catedrales del mundo si se metieran dentro de San Pedro."
+        },
+        {
+          "label": "El Baldaquino de Bernini (1624–1633) y su restauración de 2024",
+          "text": "Con 29 metros de altura (como un edificio de nueve pisos) y cuatro columnas salomónicas de bronce, marca el punto exacto sobre la tumba de San Pedro. Lo encargó Urbano VIII Barberini (busca las abejas de su escudo) usando en parte el bronce retirado del pórtico del Panteón —y acaba de recuperar todo su brillo dorado tras su primera gran restauración en 250 años, concluida en octubre de 2024."
+        }
+      ],
+      "funFact": {
+        "badge": "Detalle escondido · Escultura secreta",
+        "title": "El parto escondido en los pedestales del Baldaquino",
+        "text": "Si rodeas con calma las bases de mármol blanco del Baldaquino de Bernini verás ocho escudos de la familia Barberini coronados por un rostro femenino que cambia progresivamente de expresión: la tradición romana cuenta que Bernini esculpió las distintas fases del dolor de un parto hasta culminar en el rostro sereno de un recién nacido."
+      },
+      "audio": "assets/audio/parada-16.mp3",
+      "duration": 141,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 8.24,
+          "text": "Al cruzar las puertas de la Basílica de San Pedro, tomad unos segundos para dejar que vuestros ojos asimilen una escala casi irreal."
+        },
+        {
+          "start": 8.24,
+          "end": 23.14,
+          "text": "Lo primero que impresiona es un truco de proporciones: todo está tan equilibrado que al principio no parece tan gigantesco, hasta que os fijáis en los angelotes de mármol que sostienen las pilas de agua bendita y comprobáis que miden casi dos metros de altura."
+        },
+        {
+          "start": 23.14,
+          "end": 32.19,
+          "text": "En el suelo de la nave central veréis incluso marcas de bronce que señalan dónde llegarían otras grandes catedrales del mundo si cupieran aquí dentro."
+        },
+        {
+          "start": 32.19,
+          "end": 48.09,
+          "text": "Antes de avanzar, gira inmediatamente hacia la primera capilla a vuestra derecha: allí reposa La Piedad de Miguel Ángel, tallada entre mil cuatrocientos noventa y ocho y mil cuatrocientos noventa y nueve, cuando el escultor tenía apenas veintitrés o veinticuatro años."
+        },
+        {
+          "start": 48.08,
+          "end": 54.19,
+          "text": "La Virgen sostiene el cuerpo de Cristo con una juventud idealizada que simboliza la pureza eterna."
+        },
+        {
+          "start": 54.19,
+          "end": 60.37,
+          "text": "Fijaos en la banda que cruza su pecho: es la única obra que Miguel Ángel firmó en toda su vida."
+        },
+        {
+          "start": 60.38,
+          "end": 74.59,
+          "text": "Cuenta su biógrafo Giorgio Vasari que, al oír a unos forasteros atribuir la escultura a un artista de Milán, Miguel Ángel entró de noche con una vela y un cincel y grabó con orgullo: Miguel Ángel Buonarroti, florentino, lo hacía."
+        },
+        {
+          "start": 74.58,
+          "end": 84.22,
+          "text": "Años después, tras el ataque a martillazos que sufrió en mil novecientos setenta y dos y su minuciosa restauración, se colocó el cristal protector que veis hoy."
+        },
+        {
+          "start": 84.22,
+          "end": 98.45,
+          "text": "Seguid ahora por la nave central, pasando junto a la estatua medieval de bronce de San Pedro —cuyo pie derecho está completamente pulido por siglos de caricias de peregrinos— hasta deteneros frente al colosal Baldaquino de Gian Lorenzo Bernini."
+        },
+        {
+          "start": 98.45,
+          "end": 112.04,
+          "text": "Mide veintinueve metros de altura, equivalente a un edificio de nueve pisos, y fue levantado entre mil seiscientos veinticuatro y mil seiscientos treinta y tres para señalar el altar papal justo encima de la tumba del apóstol."
+        },
+        {
+          "start": 112.04,
+          "end": 126.43,
+          "text": "Sus cuatro columnas retorcidas en espiral evocan las columnas del antiguo templo de Salomón, y parte de su bronce procedía del pórtico del Panteón arrancado por orden de Urbano octavo Barberini —veréis sus abejas heráldicas por todas partes."
+        },
+        {
+          "start": 126.43,
+          "end": 140.61,
+          "text": "Tenéis la suerte de contemplarlo recién salido de su primera gran restauración en doscientos cincuenta años, culminada en octubre de dos mil veinticuatro para el Jubileo, que ha devuelto el oro y el detalle originales a cada hoja de laurel y cada ángel."
+        }
+      ]
+    },
+    {
+      "id": "parada-17",
+      "number": 17,
+      "section": "vaticano",
+      "sectionLabel": "El Vaticano",
+      "themeBadge": "Basílica · Cúpula y simbolismo",
+      "shortTitle": "San Pedro: Cúpula y Cátedra",
+      "title": "Interior de San Pedro (II): La Cúpula y la Cátedra",
+      "subtitle": "El relevo de Bramante a Miguel Ángel, letras de 2 metros y la tumba del apóstol",
+      "image": "assets/img/san-pedro-cupula.jpg",
+      "whereToStand": "Bajo el gran crucero, mirando primero verticalmente hacia la cúpula de Miguel Ángel y después hacia el fondo del ábside donde brilla la Gloria de Bernini.",
+      "tags": [
+        "136 m de altura",
+        "Miguel Ángel y Della Porta",
+        "Tu es Petrus",
+        "Cátedra de San Pedro"
+      ],
+      "highlights": [
+        {
+          "label": "120 años de obras y la cúpula de Miguel Ángel",
+          "text": "La nueva basílica (1506–1626) reemplazó a la basílica paleocristiana de Constantino del siglo IV y pasó por manos de Bramante, Rafael y Sangallo hasta que, con más de 70 años, Miguel Ángel asumió el mando gratis «por amor a Dios». Diseñó una doble cúpula inspirada en el Panteón y en Brunelleschi en Florencia, culminada tras su muerte por Giacomo della Porta y Domenico Fontana hasta superar los 136 metros."
+        },
+        {
+          "label": "Qué representan los 4 pilares y las letras de 2 metros",
+          "text": "En el friso dorado que rodea la base de la cúpula corre en latín la frase fundacional del papado: «TV ES PETRVS ET SVPER HANC PETRAM AEDIFICABO ECCLESIAM MEAM» («Tú eres Pedro y sobre esta piedra edificaré mi Iglesia»). Aunque desde abajo parecen pequeñas, cada letra de mosaico mide dos metros de alto. Los cuatro pilares gigantescos guardan las mayores reliquias de la basílica."
+        },
+        {
+          "label": "La Cátedra de San Pedro y las Grutas Vaticanas",
+          "text": "Al fondo del ábside, Bernini creó una máquina teatral de luz: la Cátedra de bronce encierra el antiguo trono de madera venerado como reliquia del apóstol, sostenido por cuatro Doctores de la Iglesia y coronado por una vidriera de alabastro amarillo con la paloma del Espíritu Santo. Justo bajo el altar papal descansan los restos excavados de la tumba de San Pedro y las tumbas papales de las Grutas."
+        }
+      ],
+      "funFact": {
+        "badge": "Puesta en valor · Ingeniería en piedra",
+        "title": "Por qué casi todos los «cuadros» de San Pedro son mosaicos",
+        "text": "Si te acercas a los grandes retablos de los altares laterales descubrirás un secreto asombroso: casi ninguno es pintura al óleo. La humedad de la basílica estropeaba los lienzos, así que el Taller de Mosaico del Vaticano reprodujo las obras maestras con miles de diminutas teselas de vidrio coloreado imposibles de distinguir de la pintura a pocos metros."
+      },
+      "audio": "assets/audio/parada-17.mp3",
+      "duration": 129,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 9.7,
+          "text": "Situados bajo el gran crucero, echad la cabeza hacia atrás y contemplad una de las cumbres absolutas de la arquitectura mundial: la cúpula de San Pedro."
+        },
+        {
+          "start": 9.7,
+          "end": 26.07,
+          "text": "Para entender qué representa este espacio hay que retroceder a mil quinientos seis, cuando el papa Julio segundo decidió demoler la vieja basílica levantada por el emperador Constantino en el siglo cuarto y construir el templo más imponente de la cristiandad sobre la tumba de San Pedro."
+        },
+        {
+          "start": 26.07,
+          "end": 43.26,
+          "text": "La obra duró ciento veinte años y se convirtió en una carrera de relevos de genios: empezó Donato Bramante, siguió Rafael, después Antonio da Sangallo, hasta que en mil quinientos cuarenta y siete, con más de setenta años, Miguel Ángel aceptó dirigirla sin cobrar un solo escudo."
+        },
+        {
+          "start": 43.25,
+          "end": 53.09,
+          "text": "Miguel Ángel simplificó la planta y concibió esta cúpula de doble cascarón, dialogando a la vez con el Panteón de Roma y con la cúpula de Brunelleschi en Florencia."
+        },
+        {
+          "start": 53.1,
+          "end": 64.4,
+          "text": "Murió antes de verla cerrada, y fue su discípulo Giacomo della Porta junto a Domenico Fontana quien la remató en mil quinientos noventa, alcanzando ciento treinta y seis metros hasta la cruz."
+        },
+        {
+          "start": 64.4,
+          "end": 74.91,
+          "text": "Leed la inscripción en mosaico azul y oro que gira alrededor del tambor: Tú eres Pedro, y sobre esta piedra edificaré mi Iglesia y te daré las llaves del Reino de los Cielos."
+        },
+        {
+          "start": 74.91,
+          "end": 80.05,
+          "text": "Desde aquí parecen letras normales, pero cada una mide dos metros de altura."
+        },
+        {
+          "start": 80.05,
+          "end": 90.44,
+          "text": "Esa frase explica toda la arquitectura: este edificio no es solo una iglesia, sino el manifiesto visual del poder espiritual de Roma frente a la Reforma protestante."
+        },
+        {
+          "start": 90.44,
+          "end": 99.8,
+          "text": "Ahora dirigid la mirada a través de las columnas del Baldaquino hacia el fondo del ábside: veréis el golpe maestro final de Bernini, la Cátedra de San Pedro."
+        },
+        {
+          "start": 99.8,
+          "end": 115.45,
+          "text": "Cuatro estatuas colosales de los Padres de la Iglesia parecen sostener sin esfuerzo un gran trono de bronce que guarda en su interior una antigua silla de madera y marfil, mientras una nube de rayos dorados envuelve la vidriera ovalada de alabastro con la paloma del Espíritu Santo."
+        },
+        {
+          "start": 115.45,
+          "end": 129.11,
+          "text": "Y un último detalle antes de salir: fijaos de cerca en los grandes cuadros de los altares laterales; la mayoría no son óleos, sino mosaicos microscópicos creados por el Taller Vaticano para resistir la humedad durante siglos."
+        }
+      ]
+    },
+    {
+      "id": "parada-18",
+      "number": 18,
+      "section": "vaticano",
+      "sectionLabel": "El Vaticano",
+      "themeBadge": "Museos · Arqueología y escultura",
+      "shortTitle": "Museos (I): Laocoonte y Belvedere",
+      "title": "Museos Vaticanos (I): Laocoonte y el Belvedere",
+      "subtitle": "El hallazgo de 1506 ante Miguel Ángel, un brazo al revés 400 años y el Torso",
+      "image": "assets/img/vaticano-laocoonte.jpg",
+      "whereToStand": "En el Patio de la Piña y el Patio Octogonal (Cortile Ottagono) del Museo Pío-Clementino, deteniéndote ante el Laocoonte, el Apolo y la Sala de las Musas (Torso del Belvedere).",
+      "tags": [
+        "14 enero 1506",
+        "Laocoonte",
+        "Apolo de Belvedere",
+        "Torso del Belvedere"
+      ],
+      "highlights": [
+        {
+          "label": "14 de enero de 1506: el nacimiento de los Museos Vaticanos",
+          "text": "Un campesino halló en una viña del Esquilino el grupo escultórico del Laocoonte y sus hijos, devorados por serpientes tras advertir contra el Caballo de Troya. Julio II envió a verificarlo a Giuliano da Sangallo y a un joven Miguel Ángel: Sangallo lo reconoció al instante por el relato de Plinio el Viejo. El papa lo compró y lo exhibió en el Patio del Belvedere, fundando así los Museos Vaticanos."
+        },
+        {
+          "label": "La gran anécdota arqueológica del brazo derecho",
+          "text": "Al descubrirse faltaba el brazo derecho de Laocoonte. Miguel Ángel sostuvo que debía ir doblado hacia atrás, pero otros escultores prefirieron restaurarlo extendido heroicamente hacia arriba —y así se exhibió durante 400 años. En 1906 el arqueólogo Ludwig Pollak encontró el brazo original auténtico en una tienda de antigüedades de Roma… ¡y estaba doblado hacia atrás, exactamente como dijo Miguel Ángel!"
+        },
+        {
+          "label": "El Apolo y el Torso del Belvedere: la escuela de Miguel Ángel",
+          "text": "En el mismo patio brilla el Apolo de Belvedere (canon supremo de belleza clásica), y pocos pasos después el fragmentario Torso del Belvedere (siglo I a. C.). Miguel Ángel se negó a restaurarle cabeza o brazos porque lo consideraba perfecto tal cual, y su torsión muscular inspiró directamente los cuerpos monumentales de la Capilla Sixtina."
+        }
+      ],
+      "funFact": {
+        "badge": "Rigor arqueológico · La Piña gigante",
+        "title": "La Piña de bronce de 4 metros y Dante",
+        "text": "Antes de entrar al Patio Octogonal pasaréis por el Patio de la Piña: esa piña de bronce romana de casi cuatro metros era una fuente antigua junto al Panteón, trasladada en la Edad Media al atrio de San Pedro. Impresionó tanto a Dante Alighieri que la usó en la Divina Comedia para describir el tamaño de la cabeza del gigante Nemrod."
+      },
+      "audio": "assets/audio/parada-18.mp3",
+      "duration": 128,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 11.03,
+          "text": "Bienvenidos a los Museos Vaticanos, uno de los mayores complejos culturales del planeta, cuya historia arrancó de la manera más cinematográfica posible hace más de quinientos años."
+        },
+        {
+          "start": 11.03,
+          "end": 23.56,
+          "text": "Tras cruzar el gran Patio de la Piña —dominado por esa colosal piña de bronce romana de cuatro metros que incluso citó Dante Alighieri en la Divina Comedia— entrad en el Patio Octogonal del Museo Pío-Clementino."
+        },
+        {
+          "start": 23.55,
+          "end": 32.3,
+          "text": "Aquí tenéis la pieza que literalmente fundó estos museos y revolucionó el arte occidental: el grupo escultórico del Laocoonte y sus hijos."
+        },
+        {
+          "start": 32.3,
+          "end": 42.68,
+          "text": "El catorce de enero de mil quinientos seis, un propietario romano excavaba en su viña en la colina del Esquilino cuando dio con una bóveda subterránea llena de mármoles."
+        },
+        {
+          "start": 42.68,
+          "end": 49.39,
+          "text": "El papa Julio segundo mandó correr hasta allí a su arquitecto Giuliano da Sangallo y a un joven Miguel Ángel."
+        },
+        {
+          "start": 49.39,
+          "end": 56.34,
+          "text": "Apenas lo vieron asomar de la tierra, Sangallo exclamó: ¡Es el Laocoonte del que hablaba Plinio el Viejo!"
+        },
+        {
+          "start": 56.34,
+          "end": 68.02,
+          "text": "Representa al sacerdote troyano que intentó advertir a su ciudad de que el Caballo de Troya era una trampa, castigado por los dioses con dos serpientes marinas que lo estrangulan junto a sus dos hijos."
+        },
+        {
+          "start": 68.02,
+          "end": 75.69,
+          "text": "Pero la historia más increíble ocurrió siglos después: cuando apareció, al Laocoonte le faltaba el brazo derecho."
+        },
+        {
+          "start": 75.69,
+          "end": 87.1,
+          "text": "Miguel Ángel intuyó que debía estar doblado hacia atrás en tensión agónica, pero ganó la opción de añadirle un brazo estirado hacia el cielo en gesto teatral, y así se vio durante cuatro siglos."
+        },
+        {
+          "start": 87.1,
+          "end": 98.16,
+          "text": "Hasta que en mil novecientos seis el arqueólogo Ludwig Pollak encontró por pura casualidad el verdadero brazo antiguo en el taller de un anticuario de Roma… ¡y estaba doblado hacia atrás!"
+        },
+        {
+          "start": 98.15,
+          "end": 105.08,
+          "text": "En los años cincuenta se reintegró la pieza original, dando la razón a Miguel Ángel cuatrocientos años después."
+        },
+        {
+          "start": 105.08,
+          "end": 119.22,
+          "text": "En este mismo patio contemplad la serenidad del Apolo de Belvedere y, poco más adelante, deteneos ante el Torso del Belvedere: un fragmento helenístico sin cabeza ni brazos que Miguel Ángel veneraba hasta el punto de negarse a restaurarlo."
+        },
+        {
+          "start": 119.22,
+          "end": 128.23,
+          "text": "Fijaos en la potencia de su espalda retorcida: dentro de unos minutos reconoceréis exactamente esa anatomía en el techo de la Capilla Sixtina."
+        }
+      ]
+    },
+    {
+      "id": "parada-19",
+      "number": 19,
+      "section": "vaticano",
+      "sectionLabel": "El Vaticano",
+      "themeBadge": "Museos · Ciencia y Renacimiento",
+      "shortTitle": "Museos (II): Mapas y Rafael",
+      "title": "Galería de los Mapas y Estancias de Rafael",
+      "subtitle": "El «Google Earth» de 1580 y los retratos secretos de La Escuela de Atenas",
+      "image": "assets/img/vaticano-rafael.jpg",
+      "whereToStand": "Recorriendo el pasillo de la Galería de los Mapas hacia las Estancias de Rafael (Stanza della Segnatura), situándote frente al gran fresco de La Escuela de Atenas.",
+      "tags": [
+        "Ignazio Danti (1580)",
+        "40 mapas de Italia",
+        "La Escuela de Atenas",
+        "Leonardo y Miguel Ángel"
+      ],
+      "highlights": [
+        {
+          "label": "La Galería de los Mapas (1580–1583): política y ciencia",
+          "text": "Un corredor hipnótico de 120 metros encargado por Gregorio XIII al fraile matemático y astrónomo Ignazio Danti. Sus 40 frescos cartográficos representan toda Italia con asombrosa precisión (a un lado las regiones del mar Tirreno y al otro las del Adriático, como si caminaras por los Apeninos). No era solo decoración: afirmaba la unidad geográfica y espiritual de Italia cuando aún estaba dividida en estados, para que el papa pudiera «pasear por Italia sin salir de palacio»."
+        },
+        {
+          "label": "La Escuela de Atenas (1509–1511): qué representa",
+          "text": "Mientras Miguel Ángel pintaba la Sixtina a pocos metros, un Rafael de apenas 25 años decoraba la biblioteca privada de Julio II (Stanza della Segnatura). Frente a la pared dedicada a la Fe (La Disputa del Sacramento), La Escuela de Atenas exalta la Razón humana: Platón señala al cielo (el mundo de las ideas) y Aristóteles extiende la mano hacia la tierra (la observación empírica), demostrando la armonía renacentista entre sabiduría clásica y cristianismo."
+        },
+        {
+          "label": "El juego de retratos secretos que debes buscar",
+          "text": "Rafael rindió homenaje a los genios de su tiempo: Platón lleva el rostro barbado de Leonardo da Vinci; Euclides (agachado con el compás a la derecha) es el arquitecto Bramante; en el extremo derecho, con gorra oscura mirando directamente hacia ti, está el propio Rafael. Y en primer plano, pensativo y solitario apoyado en un bloque de mármol, aparece Heráclito con el rostro y las botas de Miguel Ángel: no estaba en el boceto original y Rafael lo añadió a última hora, deslumbrado tras ver a escondidas la bóveda de la Sixtina."
+        }
+      ],
+      "funFact": {
+        "badge": "Rivalidad de genios · Boceto vs. Fresco",
+        "title": "El homenaje silencioso de Rafael a su gran rival",
+        "text": "El cartón preparatorio original de La Escuela de Atenas (conservado en Milán) no incluye al filósofo solitario sentado en las escaleras. Cuando Bramante dejó entrar en secreto a Rafael a ver la primera mitad de la Capilla Sixtina, Rafael quedó tan impactado por la fuerza de Miguel Ángel que picó el yeso fresco y pintó a Heráclito con su rostro y su estilo monumental."
+      },
+      "audio": "assets/audio/parada-19.mp3",
+      "duration": 145,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 10.77,
+          "text": "Al avanzar por los pasillos superiores de los Museos Vaticanos entraréis en uno de los espacios más espectaculares de todo el recorrido: la Galería de los Mapas Geográficos."
+        },
+        {
+          "start": 10.77,
+          "end": 25.89,
+          "text": "Mide ciento veinte metros de largo y fue concebida entre mil quinientos ochenta y mil quinientos ochenta y tres por el fraile dominico, matemático y cosmógrafo Ignazio Danti, por encargo del papa Gregorio trece —el mismo papa del calendario gregoriano."
+        },
+        {
+          "start": 25.88,
+          "end": 35.24,
+          "text": "En las paredes se despliegan cuarenta mapas monumentales de todas las regiones de Italia con un rigor cartográfico sorprendente para el siglo dieciséis."
+        },
+        {
+          "start": 35.25,
+          "end": 49.9,
+          "text": "El truco de su diseño es genial: caminar por este pasillo equivale a recorrer la cordillera de los Apeninos, teniendo a un lado las costas del mar Tirreno y al otro las del Adriático, mientras la bóveda dorada muestra los milagros ocurridos en cada región."
+        },
+        {
+          "start": 49.89,
+          "end": 55.06,
+          "text": "Se decía que así el papa podía pasear por toda Italia sin salir de palacio."
+        },
+        {
+          "start": 55.06,
+          "end": 61.54,
+          "text": "Al final del trayecto llegáis a las Estancias de Rafael, los apartamentos privados de Julio segundo."
+        },
+        {
+          "start": 61.55,
+          "end": 72.9,
+          "text": "Cuando el papa los encargó en mil quinientos ocho, Rafael tenía solo veinticinco años y trabajaba a pocos metros de un Miguel Ángel celoso y malhumorado encerrado en la Capilla Sixtina."
+        },
+        {
+          "start": 72.9,
+          "end": 77.59,
+          "text": "Deteneos en la Stanza della Segnatura frente a La Escuela de Atenas."
+        },
+        {
+          "start": 77.59,
+          "end": 79.44,
+          "text": "Qué representa?"
+        },
+        {
+          "start": 79.44,
+          "end": 89.4,
+          "text": "Esta sala era la biblioteca del papa, y cada muro encarnaba una rama del saber: la Teología, la Justicia, la Poesía y aquí, la Filosofía."
+        },
+        {
+          "start": 89.4,
+          "end": 106.17,
+          "text": "Bajo unas bóvedas inspiradas en la nueva Basílica de San Pedro que proyectaba Bramante, Rafael reúne a los grandes pensadores de la Antigüedad: en el centro, Platón señala hacia el cielo —el mundo de las ideas— y Aristóteles extiende su mano hacia la tierra —la realidad empírica."
+        },
+        {
+          "start": 106.17,
+          "end": 123.85,
+          "text": "Ahora jugad a encontrar los retratos escondidos: Platón tiene el rostro sabio de Leonardo da Vinci; a la derecha, agachado con un compás, Euclides es el arquitecto Bramante; y casi pegado al borde derecho, con gorro oscuro y mirando fijamente a tus ojos, aparece el propio Rafael."
+        },
+        {
+          "start": 123.85,
+          "end": 134.62,
+          "text": "Pero el detalle más emocionante está sentado solo en primer plano, apoyado sobre un bloque de mármol con botas de trabajo: es el filósofo Heráclito con el rostro de Miguel Ángel."
+        },
+        {
+          "start": 134.62,
+          "end": 145.49,
+          "text": "No existía en el boceto original; Rafael lo añadió a última hora después de colarse a escondidas a ver la Capilla Sixtina y quedar sobrecogido por el talento de su gran rival."
+        }
+      ]
+    },
+    {
+      "id": "parada-20",
+      "number": 20,
+      "section": "vaticano",
+      "sectionLabel": "El Vaticano",
+      "themeBadge": "Obra maestra · Cónclave y mito",
+      "shortTitle": "La Capilla Sixtina",
+      "title": "La Capilla Sixtina: Bóveda y Juicio Final",
+      "subtitle": "El mito de pintar tumbado, la venganza con orejas de burro y los colores reales",
+      "image": "assets/img/capilla-sixtina.jpg",
+      "whereToStand": "Escucha esta parada justo antes de cruzar el umbral (dentro rige silencio estricto y no se permite fotografiar) o con auriculares en voz baja mirando primero la bóveda central y luego la pared del altar.",
+      "tags": [
+        "Miguel Ángel (1508–1512)",
+        "Juicio Final (1536–1541)",
+        "Biagio da Cesena",
+        "Restauración 1980–1994"
+      ],
+      "highlights": [
+        {
+          "label": "Cómo la pintó de verdad (y qué representa la bóveda)",
+          "text": "Julio II obligó casi contra su voluntad a un Miguel Ángel que se consideraba escultor a pintar 500 m² de bóveda a 20 metros de altura (1508–1512). ¡Desmontando el mito: no pintó tumbado! Trabajó de pie sobre andamios diseñados por él, con la cabeza echada hacia atrás mientras la pintura le caía a la cara —hasta escribió un soneto irónico dibujándose a sí mismo en esa postura. En el centro narró 9 escenas del Génesis (con La Creación de Adán en el corazón), rodeadas de Profetas y Sibilas paganas anunciando la llegada de Cristo."
+        },
+        {
+          "label": "El Juicio Final (1536–1541): autorretrato y venganza",
+          "text": "24 años después, ya sexagenario y marcado por la crisis de la Reforma y el Saqueo de Roma, Pablo III le encargó el muro del altar. Cristo aparece como un juez atlético e implacable. Busca dos secretos increíbles: justo bajo Cristo, San Bartolomé (martirizado desollado) sostiene su propia piel vacía… con el rostro atormentado del propio Miguel Ángel. Y abajo a la derecha, en el infierno, el juez Minos tiene orejas de burro y una serpiente enroscada: es el retrato vengativo de Biagio da Cesena, el maestro de ceremonias que dijo que tantos desnudos eran propios de una taberna."
+        },
+        {
+          "label": "Los «braghettone», la gran restauración y el Cónclave",
+          "text": "Tras morir Miguel Ángel, el Concilio de Trento ordenó tapar los desnudos del Juicio Final —tarea encargada a Daniele da Volterra, apodado para siempre «Il Braghettone» (el pintacalzones). Entre 1980 y 1994, una restauración histórica eliminó siglos de humo de velas y barnices oscuros, revelando unos colores sorprendentemente vibrantes y luminosos. Hoy sigue siendo el recinto cerrado donde los cardenales eligen al Papa en Cónclave."
+        }
+      ],
+      "funFact": {
+        "badge": "Anécdota papal · Respuesta legendaria",
+        "title": "La respuesta del papa Pablo III a Biagio da Cesena",
+        "text": "Cuando Biagio da Cesena corrió indignado a quejarse al papa Pablo III de que Miguel Ángel lo había pintado en el infierno con orejas de burro, cuenta la tradición que el pontífice le respondió con humor romano: «Si te hubiera puesto en el Purgatorio, podría sacarte con mis oraciones… pero en el Infierno no tengo jurisdicción»."
+      },
+      "audio": "assets/audio/parada-20.mp3",
+      "duration": 195,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 4.68,
+          "text": "Llegamos al gran clímax de todo el viaje: la Capilla Sixtina."
+        },
+        {
+          "start": 4.63,
+          "end": 16.35,
+          "text": "Como dentro se pide silencio estricto y no se pueden hacer fotografías, escuchad esta explicación justo antes de entrar o con los auriculares puestos mientras recorréis cada escena con la mirada."
+        },
+        {
+          "start": 16.35,
+          "end": 26.79,
+          "text": "El nombre viene del papa Sixto cuarto, que levantó la capilla en el siglo quince y llamó a maestros como Botticelli, Perugino y Ghirlandaio para pintar las paredes laterales."
+        },
+        {
+          "start": 26.8,
+          "end": 41.5,
+          "text": "Pero en mil quinientos ocho, su sobrino el papa Julio segundo tuvo una idea audaz: obligar al escultor Miguel Ángel, que llevaba años quejándose de que él no era pintor, a decorar los quinientos metros cuadrados de la bóveda a veinte metros del suelo."
+        },
+        {
+          "start": 41.5,
+          "end": 50.98,
+          "text": "Durante cuatro años extenuantes, hasta mil quinientos doce, Miguel Ángel desmontó el mito que todos hemos oído: jamás pintó tumbado boca arriba."
+        },
+        {
+          "start": 50.97,
+          "end": 67.4,
+          "text": "Él mismo diseñó un ingenioso andamio suspendido y pintó de pie, con la espalda arqueada y el cuello quebrado mirando arriba mientras las gotas de cal y pigmento le caían sobre los ojos —incluso escribió un poema sarcástico acompañado de un dibujo burlándose de su propia postura."
+        },
+        {
+          "start": 67.41,
+          "end": 69.74,
+          "text": "Qué representa la bóveda?"
+        },
+        {
+          "start": 69.74,
+          "end": 84.81,
+          "text": "En las nueve escenas centrales recorre el libro del Génesis, desde la separación de la luz y las tinieblas hasta la embriaguez de Noé, culminando en el instante eléctrico de la Creación de Adán, donde el dedo de Dios casi roza el del hombre para infundirle la vida."
+        },
+        {
+          "start": 84.8,
+          "end": 94.8,
+          "text": "Alrededor, profetas bíblicos y sibilas de la Antigüedad pagana se sientan en tronos pintados con un volumen tan escultórico que parecen tallados en piedra."
+        },
+        {
+          "start": 94.8,
+          "end": 111.52,
+          "text": "Ahora bajad la vista a la inmensa pared del altar: veinticuatro años después, bajo el papa Pablo tercero y tras el trauma del Saqueo de Roma, un Miguel Ángel ya mayor y profundamente angustiado pintó el Juicio Final entre mil quinientos treinta y seis y mil quinientos cuarenta y uno."
+        },
+        {
+          "start": 111.52,
+          "end": 116.62,
+          "text": "Aquí todo es torbellino y drama, y esconde dos secretos inolvidables."
+        },
+        {
+          "start": 116.63,
+          "end": 127.89,
+          "text": "Buscad justo debajo de Cristo a San Bartolomé, que fue martirizado despellejado vivo: la piel flácida que sostiene en la mano lleva el autorretrato melancólico del propio Miguel Ángel."
+        },
+        {
+          "start": 127.89,
+          "end": 135.89,
+          "text": "Y mirad al rincón inferior derecho, en el infierno: el juez Minos aparece con orejas de burro y una serpiente enroscada."
+        },
+        {
+          "start": 135.88,
+          "end": 155.54,
+          "text": "Es la venganza de Miguel Ángel contra Biagio da Cesena, el maestro de ceremonias que se escandalizó por los desnudos diciendo que eran propios de un baño público o una taberna. Cuando Biagio suplicó al papa que lo borrara, cuentan que Pablo tercero le respondió: en el purgatorio podría ayudarte, pero en el infierno no tengo poder alguno."
+        },
+        {
+          "start": 155.55,
+          "end": 167.09,
+          "text": "Tras la muerte de Miguel Ángel, el Concilio de Trento mandó cubrir parte de los desnudos, labor por la que Daniele da Volterra pasó a la historia con el apodo de Il Braghettone, el pintacalzones."
+        },
+        {
+          "start": 167.08,
+          "end": 185.0,
+          "text": "Por último, disfrutad de esa explosión de azules, naranjas y verdes ácidos: durante siglos la capilla se creyó oscura y sombría por el hollín de las velas, hasta que la célebre restauración de mil novecientos ochenta a mil novecientos noventa y cuatro devolvió al mundo los colores reales de Miguel Ángel."
+        },
+        {
+          "start": 185.0,
+          "end": 195.04,
+          "text": "Recordad que estáis pisando el suelo exacto donde, bajo llave y bajo este mismo Juicio Final, los cardenales se reúnen en Cónclave para elegir a cada nuevo Papa."
         }
       ]
     }
