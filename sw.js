@@ -1,15 +1,15 @@
-const CACHE_NAME = "audioguia-roma-v11";
+const CACHE_NAME = "audioguia-roma-v12";
 
 const CORE_ASSETS = [
   "./",
   "./index.html",
-  "./styles.css",
-  "./vendor/leaflet/leaflet.css",
-  "./vendor/leaflet/leaflet.js",
-  "./app.js",
-  "./qr.js",
+  "./styles.css?v=12",
+  "./vendor/leaflet/leaflet.css?v=12",
+  "./vendor/leaflet/leaflet.js?v=12",
+  "./app.js?v=12",
+  "./qr.js?v=12",
   "./manifest.json",
-  "./data/tour-data.js",
+  "./data/tour-data.js?v=12",
   "./assets/img/coliseo-exterior.jpg",
   "./assets/img/coliseo-pasaje.jpg",
   "./assets/img/coliseo-bovedas.jpg",
@@ -109,7 +109,7 @@ self.addEventListener("fetch", (event) => {
 
   if (isAppShell) {
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: "no-cache" })
         .then((res) => {
           if (res && res.status === 200) {
             const clone = res.clone();

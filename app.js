@@ -7,7 +7,7 @@
   const STORAGE_DONE = "roma_audioguide_done_v1";
   const STORAGE_THEME = "roma_audioguide_theme_v1";
   const STORAGE_AUTOPLAY = "roma_audioguide_autoplay_v1";
-  const CACHE_NAME = "audioguia-roma-v11";
+  const CACHE_NAME = "audioguia-roma-v12";
 
   // State
   const state = {
@@ -854,45 +854,59 @@
     locateMeBtn.classList.add("is-loading");
     locateMeLabel.textContent = "Localizando…";
 
-    navigator.geolocation.getCurrentPosition(
-      (pos) => {
-        locateMeBtn.classList.remove("is-loading");
-        locateMeBtn.classList.add("is-active");
-        locateMeLabel.textContent = "Ubicado";
-        const { latitude, longitude } = pos.coords;
-        state.userCoords = { lat: latitude, lng: longitude };
+    const handleSuccess = (pos) => {
+      locateMeBtn.classList.remove("is-loading");
+      locateMeBtn.classList.add("is-active");
+      locateMeLabel.textContent = "Ubicado";
+      const { latitude, longitude } = pos.coords;
+      state.userCoords = { lat: latitude, lng: longitude };
 
-        // Switch to "Todo" so the user sees every nearby Rome stop on their street
-        if (isInsideRomeArea(latitude, longitude)) {
-          if (state.filter !== "all") {
-            state.filter = "all";
-            document.querySelectorAll(".route-tab").forEach((t) => {
-              const active = t.getAttribute("data-filter") === "all";
-              t.classList.toggle("active", active);
-              t.setAttribute("aria-selected", String(active));
-            });
-            renderStopsList();
-          }
-          renderRealGpsMap(false);
-          if (leafletMap) {
-            leafletMap.setView([latitude, longitude], 16, { animate: true });
-          }
-          showToast("Ubicación activa · Toca cualquier parada cercana");
-        } else {
-          renderRealGpsMap(true);
-          showToast("GPS activo (fuera de Roma) · Mostrando el mapa de Roma");
+      if (isInsideRomeArea(latitude, longitude)) {
+        if (state.filter !== "all") {
+          state.filter = "all";
+          document.querySelectorAll(".route-tab").forEach((t) => {
+            const active = t.getAttribute("data-filter") === "all";
+            t.classList.toggle("active", active);
+            t.setAttribute("aria-selected", String(active));
+          });
+          renderStopsList();
         }
-      },
+        renderRealGpsMap(false);
+        if (leafletMap) {
+          leafletMap.setView([latitude, longitude], 16, { animate: true });
+        }
+        showToast("Ubicación activa · Toca cualquier parada cercana");
+      } else {
+        renderRealGpsMap(true);
+        showToast("GPS activo (fuera de Roma) · Mostrando el mapa de Roma");
+      }
+    };
+
+    const handleFinalError = (err) => {
+      locateMeBtn.classList.remove("is-loading");
+      locateMeLabel.textContent = "Mi ubicación";
+      if (err && err.code === 1) {
+        showToast("Permite el acceso a ubicación en los ajustes del navegador");
+      } else {
+        showToast("No se pudo obtener tu posición GPS ahora mismo");
+      }
+    };
+
+    // First try high-accuracy GPS; if indoors/slow, automatically fall back to fast Wi-Fi/cell location
+    navigator.geolocation.getCurrentPosition(
+      handleSuccess,
       (err) => {
-        locateMeBtn.classList.remove("is-loading");
-        locateMeLabel.textContent = "Mi ubicación";
         if (err && err.code === 1) {
-          showToast("Permite el acceso a ubicación en tu navegador para verte en el mapa");
-        } else {
-          showToast("No se pudo obtener tu posición GPS ahora mismo");
+          handleFinalError(err);
+          return;
         }
+        navigator.geolocation.getCurrentPosition(handleSuccess, handleFinalError, {
+          enableHighAccuracy: false,
+          timeout: 12000,
+          maximumAge: 120000,
+        });
       },
-      { enableHighAccuracy: true, timeout: 10000, maximumAge: 30000 }
+      { enableHighAccuracy: true, timeout: 7000, maximumAge: 30000 }
     );
   }
 
@@ -1458,12 +1472,12 @@
       const urls = [
         "./",
         "./index.html",
-        "./styles.css",
-        "./vendor/leaflet/leaflet.css",
-        "./vendor/leaflet/leaflet.js",
-        "./app.js",
-        "./qr.js",
-        "./data/tour-data.js",
+        "./styles.css?v=12",
+        "./vendor/leaflet/leaflet.css?v=12",
+        "./vendor/leaflet/leaflet.js?v=12",
+        "./app.js?v=12",
+        "./qr.js?v=12",
+        "./data/tour-data.js?v=12",
         ...new Set(STOPS.map((s) => s.image)),
         ...STOPS.map((s) => s.audio),
       ];
@@ -1742,9 +1756,22 @@
     renderInteractiveMap();
     renderStopsList();
 
-    // Register service worker
+    // Register service worker & auto-refresh once when an older cached version updates
     if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("./sw.js").catch(() => {});
+      const hadController = Boolean(navigator.serviceWorker.controller);
+      let swReloaded = false;
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (hadController && !swReloaded) {
+          swReloaded = true;
+          window.location.reload();
+        }
+      });
+      navigator.serviceWorker
+        .register("./sw.js", { updateViaCache: "none" })
+        .then((reg) => {
+          reg.update().catch(() => {});
+        })
+        .catch(() => {});
       checkOfflineStatus();
     }
 
