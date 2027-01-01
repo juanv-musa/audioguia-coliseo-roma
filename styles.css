@@ -1908,23 +1908,36 @@ img {
 .mini-player {
   position: fixed;
   left: 50%;
-  bottom: calc(12px + var(--safe-bottom));
-  transform: translateX(-50%) translateY(120%);
+  bottom: calc(16px + var(--safe-bottom) + var(--pwa-bottom-fix, 0px));
+  transform: translateX(-50%) translateY(130%);
   width: calc(100% - 24px);
   max-width: calc(var(--max-width) - 24px);
-  z-index: 50;
-  background: color-mix(in srgb, var(--bg-elevated) 95%, transparent);
+  z-index: 90;
+  background: color-mix(in srgb, var(--bg-elevated) 96%, transparent);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   border: 1px solid var(--border-strong);
   border-radius: 18px;
   box-shadow: var(--shadow-lg);
   overflow: hidden;
-  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
 }
 
 .mini-player.visible {
   transform: translateX(-50%) translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (display-mode: standalone) {
+  .mini-player {
+    bottom: calc(max(28px, calc(16px + var(--safe-bottom))) + var(--pwa-bottom-fix, 0px));
+  }
+  .app-main {
+    padding-bottom: calc(144px + var(--safe-bottom));
+  }
 }
 
 .mini-progress-bar {

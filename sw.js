@@ -1,4 +1,4 @@
-const CACHE_NAME = "audioguia-roma-v14";
+const CACHE_NAME = "audioguia-roma-v15";
 
 const CORE_ASSETS = [
   "./",

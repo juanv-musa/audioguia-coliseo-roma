@@ -7,7 +7,7 @@
   const STORAGE_DONE = "roma_audioguide_done_v1";
   const STORAGE_THEME = "roma_audioguide_theme_v1";
   const STORAGE_AUTOPLAY = "roma_audioguide_autoplay_v1";
-  const CACHE_NAME = "audioguia-roma-v14";
+  const CACHE_NAME = "audioguia-roma-v15";
 
   // State
   const state = {
@@ -1755,6 +1755,30 @@
     renderHeaderProgress();
     renderInteractiveMap();
     renderStopsList();
+
+    // iOS Standalone PWA safety net: keep bottom mini-player above any viewport overhang
+    const syncStandaloneViewport = () => {
+      const isStandalone =
+        window.navigator.standalone === true ||
+        (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+      if (!isStandalone) {
+        document.documentElement.style.setProperty("--pwa-bottom-fix", "0px");
+        return;
+      }
+      const vv = window.visualViewport;
+      const layoutH = document.documentElement.clientHeight || window.innerHeight;
+      let overhang = 0;
+      if (vv) {
+        overhang = Math.max(0, Math.round(layoutH - (vv.height + vv.offsetTop)));
+      }
+      document.documentElement.style.setProperty("--pwa-bottom-fix", `${overhang}px`);
+    };
+    syncStandaloneViewport();
+    window.addEventListener("resize", syncStandaloneViewport);
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener("resize", syncStandaloneViewport);
+      window.visualViewport.addEventListener("scroll", syncStandaloneViewport);
+    }
 
     // Register service worker & auto-refresh once when an older cached version updates
     if ("serviceWorker" in navigator) {
