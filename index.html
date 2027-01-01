@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Audioguía Coliseo de Roma · Foro Romano y Panteón</title>
+  <meta name="description" content="Audioguía interactiva con plano del recorrido para visitar el Coliseo de Roma, el Foro Romano y el Panteón a tu ritmo con amigos." />
+  <meta name="theme-color" content="#9E3A26" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="assets/img/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button id="brandHomeBtn" class="brand" aria-label="Volver al inicio de la audioguía">
+        <span class="brand-monogram" aria-hidden="true">SP</span>
+        <span class="brand-text">
+          <span class="brand-title">Audioguía Roma</span>
+          <span class="brand-sub">Coliseo · Foro · Panteón</span>
+        </span>
+      </button>
+
+      <div class="topbar-actions">
+        <button id="offlineBtn" class="icon-btn" aria-label="Descargar audioguía para usar sin conexión" title="Guardar sin conexión">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span id="offlineBtnLabel" class="btn-label-sm">Offline</span>
+        </button>
+
+        <button id="shareBtn" class="icon-btn" aria-label="Compartir con amigos por enlace o QR" title="Compartir con amigos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3z"/><path d="M20 14v3h-3"/><path d="M14 20h6"/></svg>
+          <span class="btn-label-sm">Compartir</span>
+        </button>
+
+        <button id="themeBtn" class="icon-btn square" aria-label="Cambiar entre modo día y modo noche" title="Modo día / noche">
+          <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- Offline Download Banner -->
+    <div id="offlineBanner" class="offline-banner" role="status" aria-live="polite">
+      <div style="flex:1">
+        <div id="offlineBannerText">Guardando pistas de audio para escuchar sin cobertura…</div>
+        <div class="offline-progress-track">
+          <div id="offlineProgressFill" class="offline-progress-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HOME VIEW (Hero + Interactive Map + Itinerary) -->
+    <section id="homeView">
+      <article class="hero">
+        <div class="hero-media">
+          <img src="assets/img/coliseo-exterior.jpg" alt="Ilustración del Coliseo de Roma al atardecer" />
+          <div class="hero-scrim"></div>
+          <div class="hero-content">
+            <div class="hero-kicker">Visita autoguiada en español</div>
+            <h1>El Coliseo de Roma</h1>
+            <p class="hero-desc">Toca cualquier punto del plano según el sentido de tu visita y escucha a tu ritmo, solo o con tus amigos.</p>
+            <div class="hero-footer">
+              <div class="hero-meta">
+                <span id="heroDuration">9 paradas</span>
+                <span id="heroProgress">0/9 escuchadas</span>
+              </div>
+              <div class="hero-actions">
+                <button id="heroStartBtn" class="btn-primary">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                  <span id="heroStartLabel">Empezar Parada 1</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Route Section Tabs -->
+      <nav class="route-tabs" role="tablist" aria-label="Tramos de la visita">
+        <button class="route-tab active" role="tab" aria-selected="true" data-filter="coliseo">
+          El Coliseo <span class="tab-count">1–5</span>
+        </button>
+        <button class="route-tab" role="tab" aria-selected="false" data-filter="recorrido">
+          Foro y Panteón <span class="tab-count">6–9</span>
+        </button>
+        <button class="route-tab" role="tab" aria-selected="false" data-filter="all">
+          Todo <span class="tab-count">9</span>
+        </button>
+      </nav>
+
+      <!-- Interactive Walking Plan (Plano interactivo según el sentido de la visita) -->
+      <section id="interactiveMapCard" class="map-card" aria-label="Plano interactivo del recorrido">
+        <div class="map-card-header">
+          <div>
+            <h2 id="mapTitle" class="map-card-title">Plano de visita · El Coliseo</h2>
+            <p id="mapHint" class="map-card-hint">Sigue las flechas 1 → 5 o toca cualquier número para escuchar</p>
+          </div>
+          <div class="map-step-nav">
+            <button id="mapPrevBtn" class="map-step-btn" aria-label="Parada anterior en el plano" title="Parada anterior">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button id="mapNextBtn" class="map-step-btn" aria-label="Siguiente parada en el plano" title="Siguiente parada">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="map-canvas-wrap">
+          <div id="mapSvgHost"></div>
+        </div>
+
+        <div class="map-legend">
+          <div class="map-legend-items">
+            <span class="legend-dot"><i class="dot-active"></i> Seleccionada</span>
+            <span class="legend-dot"><i class="dot-done"></i> Escuchada</span>
+            <span class="legend-dot"><i class="dot-pending"></i> Por visitar</span>
+          </div>
+          <span>Sentido de la visita →</span>
+        </div>
+
+        <!-- Instant Quick-Play Dock for the Selected Map Stop -->
+        <div id="mapDock" class="map-dock"></div>
+      </section>
+
+      <!-- Stops List -->
+      <div class="section-heading-row">
+        <h2 id="listHeading" class="section-heading">Paradas del Coliseo</h2>
+        <span id="listMeta" class="section-sub">5 pistas de audio</span>
+      </div>
+      <div id="stopsList" class="stops-list"></div>
+    </section>
+
+    <!-- STOP DETAIL VIEW (Full Reader + Synchronized Audio Player) -->
+    <section id="detailView" class="detail-view hidden" aria-live="polite">
+      <div class="back-row">
+        <button id="backToListBtn" class="back-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          <span>Plano y paradas</span>
+        </button>
+
+        <button id="detailDoneBtn" class="done-toggle-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          <span id="detailDoneLabel">Marcar escuchada</span>
+        </button>
+      </div>
+
+      <div class="detail-hero">
+        <img id="detailImg" src="assets/img/coliseo-exterior.jpg" alt="Ilustración de la parada" />
+        <div class="detail-hero-scrim"></div>
+        <div class="detail-hero-overlay">
+          <div id="detailKicker" class="detail-kicker"></div>
+          <h2 id="detailTitle" class="detail-title"></h2>
+          <p id="detailSubtitle" class="detail-subtitle"></p>
+        </div>
+      </div>
+
+      <div class="stand-callout">
+        <div class="stand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="stand-body">
+          <strong>Dónde pararte</strong>
+          <p id="detailWhere"></p>
+        </div>
+      </div>
+
+      <!-- Inline Full Audio Player -->
+      <div class="player-card">
+        <div class="scrubber-wrap">
+          <input id="scrubber" class="scrubber" type="range" min="0" max="100" value="0" step="0.1" aria-label="Progreso del audio" />
+          <div class="time-row">
+            <span id="currentTimeLabel">0:00</span>
+            <span id="durationTimeLabel">0:00</span>
+          </div>
+        </div>
+
+        <div class="transport-row">
+          <button id="speedBtn" class="speed-btn" aria-label="Cambiar velocidad de narración">1× </button>
+
+          <div class="transport-center">
+            <button id="prevTrackBtn" class="ctrl-btn" aria-label="Parada anterior" title="Parada anterior">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
+            </button>
+            <button id="back15Btn" class="ctrl-btn skip-btn" aria-label="Retroceder 15 segundos" title="-15 segundos">-15s</button>
+            <button id="playPauseBtn" class="ctrl-btn play-main" aria-label="Reproducir o pausar narración">
+              <svg id="playPauseIcon" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
+            </button>
+            <button id="fwd15Btn" class="ctrl-btn skip-btn" aria-label="Avanzar 15 segundos" title="+15 segundos">+15s</button>
+            <button id="nextTrackBtn" class="ctrl-btn" aria-label="Siguiente parada" title="Siguiente parada">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>
+            </button>
+          </div>
+
+          <button id="detailShareBtn" class="ctrl-btn" aria-label="Compartir esta parada" title="Compartir">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          </button>
+        </div>
+
+        <div class="autoplay-row">
+          <span>Al terminar la parada</span>
+          <button id="autoplayToggle" class="switch-btn" role="switch" aria-pressed="false">
+            <span id="autoplayLabel">Pausar para caminar</span>
+            <span class="switch-pill" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Highlights vs Synced Transcript Tabs -->
+      <div class="detail-tabs" role="tablist">
+        <button class="detail-tab active" role="tab" aria-selected="true" data-detail-tab="highlights">Claves para mirar</button>
+        <button class="detail-tab" role="tab" aria-selected="false" data-detail-tab="transcript">Transcripción sincronizada</button>
+      </div>
+
+      <div id="highlightsPanel">
+        <div id="highlightsList" class="highlights-grid"></div>
+        <div id="tagsList" class="tags-row"></div>
+      </div>
+
+      <div id="transcriptPanel" class="transcript-box hidden">
+        <p class="transcript-hint">Toca cualquier frase para saltar directamente a ese instante del audio.</p>
+        <div id="transcriptCues" class="transcript-cues"></div>
+      </div>
+
+      <button id="nextStopCard" class="next-stop-card hidden">
+        <div>
+          <div class="next-stop-label">Siguiente parada del recorrido</div>
+          <div id="nextStopTitle" class="next-stop-title"></div>
+        </div>
+        <span class="next-stop-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </span>
+      </button>
+    </section>
+  </main>
+
+  <!-- Sticky Bottom Mini-Player (visible on Home view when a stop is loaded) -->
+  <aside id="miniPlayer" class="mini-player" aria-label="Reproductor rápido">
+    <div class="mini-progress-bar">
+      <div id="miniProgressFill" class="mini-progress-fill"></div>
+    </div>
+    <div class="mini-body">
+      <button id="miniOpenDetailBtn" class="mini-info-btn">
+        <img id="miniThumb" class="mini-thumb" src="assets/img/coliseo-exterior.jpg" alt="" />
+        <div class="mini-text">
+          <div id="miniKicker" class="mini-kicker">Parada 1</div>
+          <div id="miniTitle" class="mini-title">En la plaza exterior</div>
+        </div>
+      </button>
+      <div class="mini-controls">
+        <button id="miniPlayBtn" class="mini-btn play" aria-label="Reproducir o pausar">
+          <svg id="miniPlayIcon" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
+        </button>
+        <button id="miniNextBtn" class="mini-btn" aria-label="Siguiente parada">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Share & QR Modal for Travel Friends -->
+  <div id="shareModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="shareModalTitle">Escuchar con amigos</h2>
+        <button id="closeShareModal" class="modal-close" aria-label="Cerrar ventana">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <p class="modal-desc">Enseña este QR a tus compañeros de viaje o pásales el enlace para que cada uno escuche la audioguía a su ritmo en su móvil.</p>
+      <div id="qrHost" class="qr-frame"></div>
+      <div id="shareUrlBox" class="share-url-box"></div>
+      <div class="modal-actions">
+        <button id="copyUrlBtn" class="btn-secondary">Copiar enlace</button>
+        <button id="nativeShareBtn" class="btn-primary">Enviar enlace</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Hidden HTML5 Audio Element -->
+  <audio id="audioEl" preload="metadata"></audio>
+
+  <script src="data/tour-data.js"></script>
+  <script src="qr.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

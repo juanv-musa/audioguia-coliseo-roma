@@ -1,0 +1,79 @@
+const CACHE_NAME = "audioguia-roma-v1";
+
+const CORE_ASSETS = [
+  "./",
+  "./index.html",
+  "./styles.css",
+  "./app.js",
+  "./qr.js",
+  "./manifest.json",
+  "./data/tour-data.js",
+  "./assets/img/coliseo-exterior.jpg",
+  "./assets/img/coliseo-bovedas.jpg",
+  "./assets/img/coliseo-hipogeo.jpg",
+  "./assets/img/coliseo-ludus.jpg",
+  "./assets/img/foro-romano.jpg",
+  "./assets/img/panteon-oculo.jpg",
+  "./assets/img/icon-192.png",
+  "./assets/img/icon-512.png"
+];
+
+self.addEventListener("install", (event) => {
+  event.waitUntil(
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS)).then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener("activate", (event) => {
+  event.waitUntil(
+    caches.keys().then((keys) =>
+      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+    ).then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener("fetch", (event) => {
+  const req = event.request;
+  if (req.method !== "GET") return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+
+  // Handle Range requests cleanly for cached MP3 files on iOS/Android
+  if (req.headers.has("range")) {
+    event.respondWith(
+      caches.match(req.url).then(async (cached) => {
+        if (!cached) return fetch(req);
+        const buf = await cached.arrayBuffer();
+        const rangeHeader = req.headers.get("range") || "";
+        const match = /bytes=(\d+)-(\d*)/.exec(rangeHeader);
+        if (!match) return cached;
+        const start = parseInt(match[1], 10);
+        const end = match[2] ? Math.min(parseInt(match[2], 10), buf.byteLength - 1) : buf.byteLength - 1;
+        return new Response(buf.slice(start, end + 1), {
+          status: 206,
+          statusText: "Partial Content",
+          headers: {
+            "Content-Type": cached.headers.get("Content-Type") || "audio/mpeg",
+            "Content-Range": `bytes ${start}-${end}/${buf.byteLength}`,
+            "Accept-Ranges": "bytes",
+            "Content-Length": String(end - start + 1)
+          }
+        });
+      })
+    );
+    return;
+  }
+
+  event.respondWith(
+    caches.match(req).then((cached) => {
+      if (cached) return cached;
+      return fetch(req).then((res) => {
+        if (res && res.status === 200) {
+          const clone = res.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
+        }
+        return res;
+      });
+    })
+  );
+});
