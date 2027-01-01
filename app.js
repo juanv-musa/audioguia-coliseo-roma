@@ -7,7 +7,7 @@
   const STORAGE_DONE = "roma_audioguide_done_v1";
   const STORAGE_THEME = "roma_audioguide_theme_v1";
   const STORAGE_AUTOPLAY = "roma_audioguide_autoplay_v1";
-  const CACHE_NAME = "audioguia-roma-v2";
+  const CACHE_NAME = "audioguia-roma-v3";
 
   // State
   const state = {
@@ -711,7 +711,7 @@
     if (!("mediaSession" in navigator)) return;
     navigator.mediaSession.metadata = new MediaMetadata({
       title: `Parada ${stop.number}: ${stop.shortTitle}`,
-      artist: "Audioguía Roma · Coliseo",
+      artist: "Audioguía Roma · Hecha por Musaraña",
       album: stop.sectionLabel,
       artwork: [
         { src: new URL(stop.image, window.location.href).href, sizes: "1280x720", type: "image/jpeg" },

@@ -1,6 +1,6 @@
 # Audioguía Coliseo de Roma · Foro Romano y Panteón
 
-Audioguía web interactiva para recorrer a tu ritmo (solo o con amigos de viaje) el **Coliseo de Roma**, el **Foro Romano** y el **Panteón**.
+Audioguía web interactiva hecha por **Musaraña** para recorrer a tu ritmo (solo o con amigos de viaje) el **Coliseo de Roma**, el **Foro Romano** y el **Panteón**.
 
 ## Abrir la audioguía
 
