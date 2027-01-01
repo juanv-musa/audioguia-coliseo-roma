@@ -1,9 +1,11 @@
-const CACHE_NAME = "audioguia-roma-v10";
+const CACHE_NAME = "audioguia-roma-v11";
 
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
+  "./vendor/leaflet/leaflet.css",
+  "./vendor/leaflet/leaflet.js",
   "./app.js",
   "./qr.js",
   "./manifest.json",

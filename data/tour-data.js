@@ -1,4 +1,4 @@
-// Datos generados automáticamente para la Audioguía de Roma (46 paradas · 5 zonas caminables)
+// Datos generados automáticamente para la Audioguía de Roma (46 paradas · 5 zonas + GPS)
 window.TOUR_DATA = {
   "title": "Audioguía de Roma",
   "subtitle": "Coliseo · Foro · Panteón · Centro · Vaticano",
@@ -108,7 +108,9 @@ window.TOUR_DATA = {
           "end": 127.99,
           "text": "Y fijaos en los números romanos tallados sobre los ochenta arcos de la planta baja: funcionaban como puertas de estadio para organizar el acceso de cada sector social sin mezclarse."
         }
-      ]
+      ],
+      "lat": 41.89085,
+      "lng": 12.49225
     },
     {
       "id": "parada-02",
@@ -184,7 +186,9 @@ window.TOUR_DATA = {
           "end": 94.32,
           "text": "Para que el emperador pudiera entrar y salir de su palco sin exponerse a la multitud existía el llamado Pasaje de Cómodo: un criptopórtico subterráneo en forma de ese, decorado con mármoles y delicados relieves en estuco."
         }
-      ]
+      ],
+      "lat": 41.89045,
+      "lng": 12.49315
     },
     {
       "id": "parada-03",
@@ -280,7 +284,9 @@ window.TOUR_DATA = {
           "end": 105.07,
           "text": "Y un detalle humano fascinante: la arqueología ha recuperado en los bloques de piedra y mármol auténticos grafitis tallados por espectadores de hace casi dos mil años, con dibujos de gladiadores, fieras y palmas de victoria —la prueba de que la pasión de grada no ha cambiado tanto."
         }
-      ]
+      ],
+      "lat": 41.89015,
+      "lng": 12.49285
     },
     {
       "id": "parada-04",
@@ -366,7 +372,9 @@ window.TOUR_DATA = {
           "end": 114.62,
           "text": "Hoy podéis ver también la apuesta por la puesta en valor: la pasarela inaugurada en dos mil veintiuno permite recorrer por dentro este subsuelo, mientras se estudia instalar una arena ligera y reversible que devuelva la perspectiva exacta de los gladiadores sin dañar la arqueología."
         }
-      ]
+      ],
+      "lat": 41.89021,
+      "lng": 12.49223
     },
     {
       "id": "parada-05",
@@ -486,7 +494,9 @@ window.TOUR_DATA = {
           "end": 202.95,
           "text": "Mientras miráis hacia el sector de gradas de mármol reconstruidas junto a la arena y paseáis por la exposición de bloques inscritos de este mismo segundo piso, imaginaos a los embajadores y comerciantes de Cádiz sentados a pocos metros del emperador, aplaudiendo bajo la sombra del velarium."
         }
-      ]
+      ],
+      "lat": 41.89055,
+      "lng": 12.49265
     },
     {
       "id": "parada-06",
@@ -582,7 +592,9 @@ window.TOUR_DATA = {
           "end": 118.97,
           "text": "Manejar semejante entramado de cuerdas y lonas requería expertos de verdad, así que lo operaba un destacamento de marineros de la flota imperial de Miseno, alojados en un cuartel propio a pocos pasos de aquí."
         }
-      ]
+      ],
+      "lat": 41.8905,
+      "lng": 12.4917
     },
     {
       "id": "parada-07",
@@ -683,7 +695,9 @@ window.TOUR_DATA = {
           "end": 171.17,
           "text": "El saqueo solo se detuvo en el siglo dieciocho, cuando el papa Benedicto catorce lo consagró como lugar sagrado en memoria de los mártires cristianos; desde el siglo diecinueve acoge cada Viernes Santo el Vía Crucis presidido por el Papa, y hoy recibe más de cinco millones de visitantes cada año."
         }
-      ]
+      ],
+      "lat": 41.88995,
+      "lng": 12.4919
     },
     {
       "id": "parada-08",
@@ -774,7 +788,9 @@ window.TOUR_DATA = {
           "end": 126.33,
           "text": "En mil ochocientos siete, Raffaele Stern apuntaló el extremo este con una gran cuña de ladrillo, congelando los arcos tal cual estaban a punto de desplomarse; y en mil ochocientos veintiséis, Giuseppe Valadier reforzó el lado oeste replicando la silueta de los arcos romanos pero en ladrillo bien distinguible. Con aquellas dos intervenciones nació literalmente la teoría moderna de la restauración patrimonial."
         }
-      ]
+      ],
+      "lat": 41.8896,
+      "lng": 12.4923
     },
     {
       "id": "parada-09",
@@ -865,7 +881,9 @@ window.TOUR_DATA = {
           "end": 123.55,
           "text": "Y un dato que casi siempre sorprende: el análisis forense de huesos de gladiadores demostró que seguían una dieta casi vegetariana basada en cebada y legumbres —por eso en Roma les apodaban hordearii, comedores de cebada—, rematada con una bebida de ceniza vegetal riquísima en calcio para soldar fracturas y endurecer el esqueleto."
         }
-      ]
+      ],
+      "lat": 41.8899,
+      "lng": 12.4949
     },
     {
       "id": "parada-10",
@@ -946,7 +964,9 @@ window.TOUR_DATA = {
           "end": 104.4,
           "text": "Cuando os apetezca seguir caminando, pasad a la pestaña de Foro Romano y Panteón para continuar el viaje por el eje imperial de Roma."
         }
-      ]
+      ],
+      "lat": 41.88965,
+      "lng": 12.49125
     },
     {
       "id": "parada-11",
@@ -1042,7 +1062,9 @@ window.TOUR_DATA = {
           "end": 124.83,
           "text": "Sin embargo, los historiadores actuales añaden otra lectura fascinante: al fundir su imagen con la de los mejores emperadores del siglo segundo, Constantino enviaba un mensaje político rotundo al Senado, presentándose como el restaurador legítimo de la edad de oro del Imperio."
         }
-      ]
+      ],
+      "lat": 41.88975,
+      "lng": 12.49065
     },
     {
       "id": "parada-12",
@@ -1118,7 +1140,9 @@ window.TOUR_DATA = {
           "end": 123.02,
           "text": "Al volver a la luz del día, mirad hacia la vecina colina del Celio, justo frente al Palatino: un rincón sereno repleto de antiguas iglesias, casas romanas y joyas del Renacimiento que completan el entorno más auténtico del Coliseo."
         }
-      ]
+      ],
+      "lat": 41.88935,
+      "lng": 12.49745
     },
     {
       "id": "parada-13",
@@ -1199,7 +1223,9 @@ window.TOUR_DATA = {
           "end": 104.38,
           "text": "Al entrar, mirad la gran puerta central de bronce: son las puertas originales de la Curia del Senado que vimos en el Foro Romano, traídas aquí en el siglo diecisiete cuando Francesco Borromini transformó el interior en un teatro barroco luminoso. Y antes de marcharos, cruzad al edificio vecino del Santuario de la Scala Santa: guarda veintiocho escalones de mármol que, según la tradición, Santa Elena trajo desde el pretorio de Pilatos en Jerusalén y que miles de peregrinos suben de rodillas hasta la antigua capilla privada de los papas."
         }
-      ]
+      ],
+      "lat": 41.879,
+      "lng": 12.4924
     },
     {
       "id": "parada-14",
@@ -1295,7 +1321,9 @@ window.TOUR_DATA = {
           "end": 125.76,
           "text": "Como creían estar dentro de grutas subterráneas —grotte en italiano—, llamaron a aquel estilo «grotesco», una palabra que cambió para siempre la historia del arte."
         }
-      ]
+      ],
+      "lat": 41.89185,
+      "lng": 12.49535
     },
     {
       "id": "parada-15",
@@ -1386,7 +1414,9 @@ window.TOUR_DATA = {
           "end": 125.14,
           "text": "Cuenta la leyenda que, al terminar la obra y contemplar un mármol tan vivo que parecía respirar, Miguel Ángel golpeó la rodilla de Moisés con su martillo y le gritó: «¿Por qué no hablas?"
         }
-      ]
+      ],
+      "lat": 41.89385,
+      "lng": 12.49315
     },
     {
       "id": "parada-16",
@@ -1467,7 +1497,9 @@ window.TOUR_DATA = {
           "end": 77.17,
           "text": "Es uno de los poquísimos testimonios visuales contemporáneos de aquel saqueo, cuyo botín ayudó precisamente a financiar el Coliseo."
         }
-      ]
+      ],
+      "lat": 41.8907,
+      "lng": 12.4886
     },
     {
       "id": "parada-17",
@@ -1543,7 +1575,9 @@ window.TOUR_DATA = {
           "end": 74.88,
           "text": "A cambio de un voto estricto de castidad durante treinta años, disfrutaban de privilegios únicos para una mujer en la antigua Roma: tenían autonomía legal y económica, asientos de honor en primera fila del Coliseo, y no dependían ni de un padre ni de un marido."
         }
-      ]
+      ],
+      "lat": 41.89175,
+      "lng": 12.4879
     },
     {
       "id": "parada-18",
@@ -1629,7 +1663,9 @@ window.TOUR_DATA = {
           "end": 85.3,
           "text": "Muy cerca de Los Rostra, bajo una losa de mármol negro, se esconde el Lapis Niger: una piedra con una de las inscripciones en latín más antiguas que conocemos, del siglo sexto antes de Cristo, vinculada tradicionalmente a la tumba o al lugar de desaparición de Rómulo."
         }
-      ]
+      ],
+      "lat": 41.89245,
+      "lng": 12.48535
     },
     {
       "id": "parada-19",
@@ -1700,7 +1736,9 @@ window.TOUR_DATA = {
           "end": 105.18,
           "text": "Y en la ladera vecina del Capitolio tenéis además la última novedad de la ciudad: I Grottoni del Campidoglio, una red de galerías subterráneas abiertas por primera vez al público a finales de dos mil veintiséis que muestra las entrañas geológicas y los cimientos de los templos antiguos."
         }
-      ]
+      ],
+      "lat": 41.89585,
+      "lng": 12.4843
     },
     {
       "id": "parada-20",
@@ -1781,7 +1819,9 @@ window.TOUR_DATA = {
           "end": 124.17,
           "text": "Antes de bajar hacia nuestra siguiente parada, mirad el centro de la plaza: esa estatua ecuestre de bronce —cuyo original se conserva también dentro del museo— representa al emperador filósofo Marco Aurelio y es la única escultura ecuestre romana en bronce que sobrevivió sin ser fundida en la Edad Media, simplemente porque todos pensaron que retrataba a Constantino, el primer emperador cristiano."
         }
-      ]
+      ],
+      "lat": 41.8933,
+      "lng": 12.48295
     },
     {
       "id": "parada-21",
@@ -1857,7 +1897,9 @@ window.TOUR_DATA = {
           "end": 106.71,
           "text": "Después de décadas cerrado, hoy el edificio vive una segunda juventud como sede de la casa de moda Fendi y suele ofrecer exposiciones culturales gratuitas en su planta baja: un cierre arquitectónico fascinante para conectar la Roma milenaria con la del siglo veinte."
         }
-      ]
+      ],
+      "lat": 41.83675,
+      "lng": 12.46525
     },
     {
       "id": "parada-22",
@@ -1938,7 +1980,9 @@ window.TOUR_DATA = {
           "end": 131.47,
           "text": "Ante el Rapto de Proserpina, acercaos al costado derecho: los dedos poderosos de Plutón se hunden en el muslo de Proserpina como si la piedra blanca se hubiera vuelto piel blanda. Y terminad rodeando lentamente Apolo y Dafne: en el instante exacto en que el dios la alcanza, la corteza de árbol sube por las piernas de la ninfa y sus dedos estallan en hojas de laurel talladas tan finas que casi dejan pasar la luz."
         }
-      ]
+      ],
+      "lat": 41.91422,
+      "lng": 12.49215
     },
     {
       "id": "parada-23",
@@ -2029,7 +2073,9 @@ window.TOUR_DATA = {
           "end": 129.05,
           "text": "Y terminad ante Amor Sacro y Amor Profano de Tiziano, donde el mensaje renacentista da la vuelta a lo que esperamos: la mujer desnuda encarna el amor divino, puro y eterno, mientras que la dama ricamente vestida simboliza el amor terrenal."
         }
-      ]
+      ],
+      "lat": 41.91445,
+      "lng": 12.49245
     },
     {
       "id": "parada-24",
@@ -2130,7 +2176,9 @@ window.TOUR_DATA = {
           "end": 134.88,
           "text": "Al atardecer, cuando el sol cae detrás de San Pedro, acabas de ver veinte siglos de historia de un solo vistazo."
         }
-      ]
+      ],
+      "lat": 41.91145,
+      "lng": 12.47815
     },
     {
       "id": "parada-25",
@@ -2226,7 +2274,9 @@ window.TOUR_DATA = {
           "end": 132.6,
           "text": "Dos calles más allá, escucharéis por fin el agua de la Fontana di Trevi."
         }
-      ]
+      ],
+      "lat": 41.9107,
+      "lng": 12.47635
     },
     {
       "id": "parada-26",
@@ -2322,7 +2372,9 @@ window.TOUR_DATA = {
           "end": 138.85,
           "text": "Y en clave de conservación: tanto la escalinata —restaurada a fondo en dos mil dieciséis— como la Barcaccia, cuyo último restauro concluyó en abril de dos mil veinticinco, están protegidas por normas estrictas que impiden sentarse o comer en los peldaños para salvar el travertino de millones de visitantes."
         }
-      ]
+      ],
+      "lat": 41.9057,
+      "lng": 12.48235
     },
     {
       "id": "parada-27",
@@ -2403,7 +2455,9 @@ window.TOUR_DATA = {
           "end": 109.86,
           "text": "Terminad el paseo a cinco minutos en las Termas de Diocleciano, las mayores termas de la antigua Roma, capaces de recibir a tres mil personas a la vez: hoy acogen el Museo Nacional Romano y su inmenso claustro renacentista, junto a la iglesia que un Miguel Ángel de ochenta y seis años supo encajar dentro de las mismísimas bóvedas romanas originales."
         }
-      ]
+      ],
+      "lat": 41.90465,
+      "lng": 12.49425
     },
     {
       "id": "parada-28",
@@ -2494,7 +2548,9 @@ window.TOUR_DATA = {
           "end": 135.33,
           "text": "Y antes de iros, si lanzáis una moneda de espaldas con la mano derecha sobre el hombro izquierdo para asegurar vuestro regreso a Roma, sabed que el millón largo de euros recogido cada año se destina a proyectos solidarios de Cáritas."
         }
-      ]
+      ],
+      "lat": 41.90093,
+      "lng": 12.48331
     },
     {
       "id": "parada-29",
@@ -2580,7 +2636,9 @@ window.TOUR_DATA = {
           "end": 100.9,
           "text": "Y cuatro minutos al sur de San Ignacio os espera la Iglesia del Gesù, la iglesia madre de la Compañía de Jesús y primer gran escenario del Barroco: mirad cómo en el techo pintado por Baciccio las nubes y figuras en relieve se salen de los marcos dorados como si cayeran sobre vosotros, antes de visitar la deslumbrante capilla de lapislázuli que guarda los restos de San Ignacio de Loyola."
         }
-      ]
+      ],
+      "lat": 41.899,
+      "lng": 12.47975
     },
     {
       "id": "parada-30",
@@ -2676,7 +2734,9 @@ window.TOUR_DATA = {
           "end": 133.84,
           "text": "Desde aquí, en solo siete minutos al norte, os espera el Panteón."
         }
-      ]
+      ],
+      "lat": 41.8955,
+      "lng": 12.47695
     },
     {
       "id": "parada-31",
@@ -2802,7 +2862,9 @@ window.TOUR_DATA = {
           "end": 187.19,
           "text": "Antes de marcharos, fijaos en quienes descansan dentro: en el lateral izquierdo reposa el pintor renacentista Rafael Sanzio, que pidió ser enterrado aquí por admiración al mundo clásico; y en las capillas principales están las tumbas de Víctor Manuel segundo y Umberto primero, los primeros reyes de la Italia unificada."
         }
-      ]
+      ],
+      "lat": 41.89861,
+      "lng": 12.47687
     },
     {
       "id": "parada-32",
@@ -2883,7 +2945,9 @@ window.TOUR_DATA = {
           "end": 114.32,
           "text": "Mirad cómo la luz corta la oscuridad en diagonal señalando la mesa de los recaudadores, con un gesto de la mano de Cristo que cita directamente la Creación de Adán de Miguel Ángel en la Capilla Sixtina."
         }
-      ]
+      ],
+      "lat": 41.89916,
+      "lng": 12.47307
     },
     {
       "id": "parada-33",
@@ -2959,7 +3023,9 @@ window.TOUR_DATA = {
           "end": 102.03,
           "text": "Y si hacéis la foto metiendo la mano, recordad la escena de Vacaciones en Roma: Gregory Peck fingió perder la mano sin avisar a Audrey Hepburn, y el susto que vemos en la película fue completamente real."
         }
-      ]
+      ],
+      "lat": 41.89195,
+      "lng": 12.47985
     },
     {
       "id": "parada-34",
@@ -3045,7 +3111,9 @@ window.TOUR_DATA = {
           "end": 130.68,
           "text": "año mil novecientos y que revolucionó la historia de la pintura medieval."
         }
-      ]
+      ],
+      "lat": 41.88755,
+      "lng": 12.47585
     },
     {
       "id": "parada-35",
@@ -3131,7 +3199,9 @@ window.TOUR_DATA = {
           "end": 111.73,
           "text": "Antes de bajar de nuevo al Trastevere, asomaos un minuto al mirador de la plaza exterior: tenéis los tejados y cúpulas de Roma entera tendidos a vuestros pies."
         }
-      ]
+      ],
+      "lat": 41.88945,
+      "lng": 12.46995
     },
     {
       "id": "parada-36",
@@ -3217,7 +3287,9 @@ window.TOUR_DATA = {
           "end": 108.71,
           "text": "Antes de entrar o rodearlo, buscad el largo muro con pasadizo elevado que sale hacia el Vaticano: es el Passetto di Borgo, la vía de escape secreta por la que el papa Clemente séptimo logró huir a la carrera durante el Saqueo de Roma de mil quinientos veintisiete."
         }
-      ]
+      ],
+      "lat": 41.90306,
+      "lng": 12.46628
     },
     {
       "id": "parada-37",
@@ -3328,7 +3400,9 @@ window.TOUR_DATA = {
           "end": 166.2,
           "text": "Antes de entrar hacia la basílica y contemplar la gran cúpula de Miguel Ángel, recordad que bajo el pavimento se conserva un tesoro arqueológico extraordinario: la Necrópolis Vaticana, una auténtica calle de mausoleos romanos de los siglos primero y segundo excavada bajo la iglesia, mientras aquí fuera la sombra del obelisco sigue marcando los solsticios sobre la rosa de los vientos del suelo."
         }
-      ]
+      ],
+      "lat": 41.9022,
+      "lng": 12.4572
     },
     {
       "id": "parada-38",
@@ -3429,7 +3503,9 @@ window.TOUR_DATA = {
           "end": 140.61,
           "text": "Tenéis la suerte de contemplarlo recién salido de su primera gran restauración en doscientos cincuenta años, culminada en octubre de dos mil veinticuatro para el Jubileo, que ha devuelto el oro y el detalle originales a cada hoja de laurel y cada ángel."
         }
-      ]
+      ],
+      "lat": 41.90218,
+      "lng": 12.4547
     },
     {
       "id": "parada-39",
@@ -3525,7 +3601,9 @@ window.TOUR_DATA = {
           "end": 129.11,
           "text": "Y un último detalle antes de salir: fijaos de cerca en los grandes cuadros de los altares laterales; la mayoría no son óleos, sino mosaicos microscópicos creados por el Taller Vaticano para resistir la humedad durante siglos."
         }
-      ]
+      ],
+      "lat": 41.90218,
+      "lng": 12.45335
     },
     {
       "id": "parada-40",
@@ -3616,7 +3694,9 @@ window.TOUR_DATA = {
           "end": 117.99,
           "text": "Tanto este Caravaggio como la Transfiguración fueron requisados por las tropas de Napoleón y llevados al Louvre de París, hasta que regresaron a Roma tras su derrota en mil ochocientos dieciséis para fundar esta Pinacoteca."
         }
-      ]
+      ],
+      "lat": 41.9061,
+      "lng": 12.4534
     },
     {
       "id": "parada-41",
@@ -3702,7 +3782,9 @@ window.TOUR_DATA = {
           "end": 111.98,
           "text": "Si os acercáis a su coraza veréis una inscripción grabada en lengua umbra con alfabeto etrusco: un hombre llamado Ahal Trutitis ofreció esta estatua como exvoto antes de la batalla."
         }
-      ]
+      ],
+      "lat": 41.9065,
+      "lng": 12.4546
     },
     {
       "id": "parada-42",
@@ -3808,7 +3890,9 @@ window.TOUR_DATA = {
           "end": 128.23,
           "text": "Fijaos en la potencia de su espalda retorcida: dentro de unos minutos reconoceréis exactamente esa anatomía en el techo de la Capilla Sixtina."
         }
-      ]
+      ],
+      "lat": 41.90675,
+      "lng": 12.45495
     },
     {
       "id": "parada-43",
@@ -3894,7 +3978,9 @@ window.TOUR_DATA = {
           "end": 136.52,
           "text": "Y un detalle que cambia para siempre cómo miramos Roma: los laboratorios del Vaticano detectaron restos microscópicos de bermellón, azul egipcio y ocre, demostrando que esta estatua —como casi todo el mármol antiguo— brillaba originalmente pintada a todo color."
         }
-      ]
+      ],
+      "lat": 41.9063,
+      "lng": 12.45515
     },
     {
       "id": "parada-44",
@@ -3980,7 +4066,9 @@ window.TOUR_DATA = {
           "end": 118.57,
           "text": "En una época en que Italia estaba dividida en muchos estados distintos, esta galería proclamaba su unidad cultural y espiritual para que el papa pudiera pasear por toda Italia sin salir de palacio."
         }
-      ]
+      ],
+      "lat": 41.90495,
+      "lng": 12.4548
     },
     {
       "id": "parada-45",
@@ -4081,7 +4169,9 @@ window.TOUR_DATA = {
           "end": 132.32,
           "text": "Antes de pasar a la Sixtina, fijaros en la sala siguiente en El Incendio del Borgo: al fondo aparece pintada la fachada medieval de la antigua basílica de San Pedro, un testimonio único de cómo era antes de ser demolida."
         }
-      ]
+      ],
+      "lat": 41.90365,
+      "lng": 12.45555
     },
     {
       "id": "parada-46",
@@ -4187,7 +4277,9 @@ window.TOUR_DATA = {
           "end": 155.69,
           "text": "Son en realidad dos espirales entrelazadas como una doble hélice para que quienes subían y bajaban nunca se cruzaran —una joya arquitectónica que inspiró incluso al museo Guggenheim de Nueva York."
         }
-      ]
+      ],
+      "lat": 41.90295,
+      "lng": 12.45448
     }
   ]
 };

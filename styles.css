@@ -468,6 +468,89 @@ img {
 }
 
 /* ==========================================================================
+   Minimalist Instant Search Bar
+   ========================================================================== */
+
+.search-bar-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 14px;
+  width: 16px;
+  height: 16px;
+  color: var(--ink-soft);
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  height: 42px;
+  padding: 0 38px 0 40px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  outline: none;
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  -webkit-appearance: none;
+}
+
+.search-input::placeholder {
+  color: var(--ink-soft);
+}
+
+.search-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+
+.search-clear {
+  position: absolute;
+  right: 8px;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  color: var(--ink-muted);
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  line-height: 1;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.search-clear:hover {
+  background: var(--border-strong);
+  color: var(--ink);
+}
+
+.search-empty {
+  text-align: center;
+  padding: 28px 18px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--ink-muted);
+  font-size: 14px;
+}
+
+.search-empty p {
+  margin: 0 0 12px;
+}
+
+/* ==========================================================================
    Route Tabs
    ========================================================================== */
 
@@ -479,7 +562,7 @@ img {
   border-radius: 14px;
   background: var(--bg-subtle);
   border: 1px solid var(--border);
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
 .route-tab {
@@ -508,7 +591,7 @@ img {
 }
 
 /* ==========================================================================
-   Interactive Colosseum Schematic Map
+   Interactive Map Card (Plano SVG + Real GPS OpenStreetMap)
    ========================================================================== */
 
 .map-card {
@@ -525,7 +608,7 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 15px 16px 10px;
+  padding: 15px 16px 8px;
 }
 
 .map-card-title {
@@ -540,6 +623,201 @@ img {
   font-size: 12px;
   color: var(--ink-soft);
   margin: 2px 0 0;
+}
+
+.map-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 16px 12px;
+  flex-wrap: wrap;
+}
+
+.map-mode-switch {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.map-mode-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.map-mode-btn svg {
+  width: 13px;
+  height: 13px;
+}
+
+.map-mode-btn.active {
+  background: var(--bg-elevated);
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+}
+
+.gps-locate-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-inset);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.gps-locate-btn svg {
+  width: 13px;
+  height: 13px;
+  color: var(--accent);
+}
+
+.gps-locate-btn:hover {
+  border-color: var(--accent);
+}
+
+.gps-locate-btn.is-active {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  color: var(--accent);
+}
+
+.gps-locate-btn.is-loading svg {
+  animation: gpsSpin 1s linear infinite;
+}
+
+@keyframes gpsSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.real-map-host {
+  width: 100%;
+  height: 332px;
+  position: relative;
+  z-index: 1;
+  background: var(--bg-subtle);
+}
+
+.real-map-host .leaflet-tile-pane {
+  filter: sepia(0.14) saturate(0.88) contrast(0.98);
+}
+
+[data-theme="dark"] .real-map-host .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.92) sepia(0.12);
+}
+
+.real-map-host .leaflet-control-attribution {
+  font-size: 9px;
+  background: color-mix(in srgb, var(--bg-elevated) 82%, transparent);
+  color: var(--ink-soft);
+}
+
+.real-map-host .leaflet-control-attribution a {
+  color: var(--ink-muted);
+}
+
+.real-map-host .leaflet-bar a {
+  background: var(--bg-elevated);
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+/* Custom Minimalist Numbered Pins on Leaflet Map */
+.gps-pin-wrap {
+  background: transparent;
+  border: none;
+}
+
+.gps-pin {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 3px 10px rgba(24, 18, 12, 0.25);
+  transition: transform 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+}
+
+.gps-pin.is-done {
+  border-color: var(--olive);
+  color: var(--olive);
+}
+
+.gps-pin.is-selected,
+.gps-pin.is-active {
+  background: var(--accent);
+  border-color: #fffaf3;
+  color: #fffaf3;
+  transform: scale(1.18);
+  box-shadow: 0 4px 14px rgba(158, 58, 38, 0.45);
+}
+
+.gps-user-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: #2563eb;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.24), 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.dist-chip {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.sort-nearby-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  color: var(--ink-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.sort-nearby-btn.active {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  color: var(--accent);
+}
+
+.map-route-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-left: 6px;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .map-step-nav {

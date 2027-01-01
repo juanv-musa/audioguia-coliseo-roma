@@ -21,7 +21,8 @@ Audioguía web interactiva hecha por **Musaraña** para recorrer Roma a tu ritmo
 
 ## Funciones para el viaje
 
-- **5 planos interactivos caminables** siguiendo el sentido real de la visita: toca un número y dale al play al instante.
+- **Buscador instantáneo (100 % offline)**: encuentra al vuelo cualquier monumento, obra, artista o curiosidad (*Santa Teresa*, *Gadir*, *Caravaggio*, *César*, *Moisés*…).
+- **5 planos interactivos + Mapa real GPS (OpenStreetMap)**: alterna entre los planos de visita (ideales para interiores) y el mapa real de calles de Roma con tu ubicación azul (**Mi ubicación**) y enlace directo *Cómo llegar*.
 - **Historias, curiosidades, arquitectura y transcripción sincronizada** clicable frase a frase.
 - **Modo sin conexión (PWA)**: botón **Offline** para guardar las 46 pistas MP3 antes de entrar a monumentos sin cobertura.
 - **Compartir con código QR** integrado para que tus amigos abran la audioguía en segundos.

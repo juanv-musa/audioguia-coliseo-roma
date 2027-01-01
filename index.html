@@ -16,6 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -94,8 +95,15 @@
         </div>
       </article>
 
+      <!-- Minimalist Instant Search -->
+      <div class="search-bar-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="searchInput" class="search-input" type="search" placeholder="Buscar lugar, obra o artista…" autocomplete="off" spellcheck="false" aria-label="Buscar paradas de la audioguía" />
+        <button id="searchClearBtn" class="search-clear hidden" type="button" aria-label="Borrar búsqueda">&times;</button>
+      </div>
+
       <!-- Route Section Tabs -->
-      <nav class="route-tabs" role="tablist" aria-label="Zonas de la visita">
+      <nav id="routeTabs" class="route-tabs" role="tablist" aria-label="Zonas de la visita">
         <button class="route-tab active" role="tab" aria-selected="true" data-filter="coliseo">
           Coliseo <span class="tab-count">1–11</span>
         </button>
@@ -116,8 +124,8 @@
         </button>
       </nav>
 
-      <!-- Interactive Walking Plan (Plano interactivo según el sentido de la visita) -->
-      <section id="interactiveMapCard" class="map-card" aria-label="Plano interactivo del recorrido">
+      <!-- Interactive Walking Plan + Real OpenStreetMap GPS View -->
+      <section id="interactiveMapCard" class="map-card" aria-label="Plano y mapa GPS del recorrido">
         <div class="map-card-header">
           <div>
             <h2 id="mapTitle" class="map-card-title">Plano de visita · El Coliseo</h2>
@@ -133,8 +141,27 @@
           </div>
         </div>
 
+        <div class="map-toolbar">
+          <div class="map-mode-switch" role="tablist" aria-label="Modo de mapa">
+            <button id="modePlanBtn" class="map-mode-btn active" role="tab" aria-selected="true" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+              <span>Plano</span>
+            </button>
+            <button id="modeGpsBtn" class="map-mode-btn" role="tab" aria-selected="false" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Mapa GPS</span>
+            </button>
+          </div>
+
+          <button id="locateMeBtn" class="gps-locate-btn" type="button" title="Ver mi ubicación real en el mapa de Roma">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg>
+            <span id="locateMeLabel">Mi ubicación</span>
+          </button>
+        </div>
+
         <div class="map-canvas-wrap">
           <div id="mapSvgHost"></div>
+          <div id="realMapHost" class="real-map-host hidden" aria-label="Mapa real de calles de Roma con OpenStreetMap"></div>
         </div>
 
         <div class="map-legend">
@@ -143,7 +170,7 @@
             <span class="legend-dot"><i class="dot-done"></i> Escuchada</span>
             <span class="legend-dot"><i class="dot-pending"></i> Por visitar</span>
           </div>
-          <span>Sentido de la visita →</span>
+          <span id="mapLegendRight">Sentido de la visita →</span>
         </div>
 
         <!-- Instant Quick-Play Dock for the Selected Map Stop -->
@@ -316,6 +343,7 @@
 
   <script src="data/tour-data.js"></script>
   <script src="qr.js"></script>
+  <script src="vendor/leaflet/leaflet.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

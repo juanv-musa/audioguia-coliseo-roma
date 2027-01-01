@@ -7,12 +7,15 @@
   const STORAGE_DONE = "roma_audioguide_done_v1";
   const STORAGE_THEME = "roma_audioguide_theme_v1";
   const STORAGE_AUTOPLAY = "roma_audioguide_autoplay_v1";
-  const CACHE_NAME = "audioguia-roma-v10";
+  const CACHE_NAME = "audioguia-roma-v11";
 
   // State
   const state = {
     view: "home", // "home" | "detail"
     filter: "coliseo", // "coliseo" | "recorrido" | "ciudad" | "tiber" | "vaticano" | "all"
+    mapMode: "plan", // "plan" | "gps"
+    searchQuery: "",
+    userCoords: null, // { lat, lng } once located via GPS
     selectedStopId: STOPS[0].id, // highlighted on the map & dock
     currentStopId: null, // loaded in audio element
     detailStopId: STOPS[0].id,
@@ -26,12 +29,30 @@
     offlineReady: false,
   };
 
+  // Leaflet runtime handles (lazily initialized on first Mapa GPS open)
+  let leafletMap = null;
+  let leafletTileLayer = null;
+  let leafletMarkersLayer = null;
+  let leafletUserMarker = null;
+  let leafletRouteLine = null;
+  let lastGpsFilterKey = null;
+
   // DOM References
   const $ = (id) => document.getElementById(id);
   const audioEl = $("audioEl");
   const homeView = $("homeView");
   const detailView = $("detailView");
+  const searchInput = $("searchInput");
+  const searchClearBtn = $("searchClearBtn");
+  const routeTabsEl = $("routeTabs");
+  const interactiveMapCard = $("interactiveMapCard");
   const mapSvgHost = $("mapSvgHost");
+  const realMapHost = $("realMapHost");
+  const modePlanBtn = $("modePlanBtn");
+  const modeGpsBtn = $("modeGpsBtn");
+  const locateMeBtn = $("locateMeBtn");
+  const locateMeLabel = $("locateMeLabel");
+  const mapLegendRight = $("mapLegendRight");
   const mapDock = $("mapDock");
   const mapTitle = $("mapTitle");
   const mapHint = $("mapHint");
@@ -97,6 +118,33 @@
   const ICON_SUN = '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>';
 
   // Helpers
+  function normalizeText(str) {
+    return String(str || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase();
+  }
+
+  // Precomputed offline search index across titles, places, artists, tags & stories
+  const SEARCH_INDEX = new Map(
+    STOPS.map((s) => {
+      const parts = [
+        String(s.number),
+        s.title,
+        s.shortTitle,
+        s.subtitle,
+        s.sectionLabel,
+        s.themeBadge,
+        s.whereToStand,
+        ...(s.tags || []),
+        ...(s.highlights || []).flatMap((h) => [h.label, h.text]),
+        s.funFact ? s.funFact.title : "",
+        s.funFact ? s.funFact.text : "",
+      ];
+      return [s.id, normalizeText(parts.join(" "))];
+    })
+  );
+
   function formatTime(seconds) {
     if (!Number.isFinite(seconds) || seconds < 0) return "0:00";
     const s = Math.floor(seconds);
@@ -120,6 +168,15 @@
     if (state.filter === "tiber") return STOPS.filter((s) => s.section === "tiber");
     if (state.filter === "vaticano") return STOPS.filter((s) => s.section === "vaticano");
     return STOPS;
+  }
+
+  function getSearchMatches(query) {
+    const tokens = normalizeText(query).trim().split(/\s+/).filter(Boolean);
+    if (tokens.length === 0) return [];
+    return STOPS.filter((s) => {
+      const hay = SEARCH_INDEX.get(s.id) || "";
+      return tokens.every((tok) => hay.includes(tok));
+    });
   }
 
   function escapeHtml(str) {
@@ -161,6 +218,7 @@
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) metaTheme.setAttribute("content", theme === "dark" ? "#15120F" : "#9E3A26");
     localStorage.setItem(STORAGE_THEME, theme);
+    updateLeafletTheme(theme);
   }
 
   // Header stats
@@ -652,9 +710,220 @@
     `;
   }
 
-  function renderInteractiveMap() {
+  // =========================================================================
+  // REAL OPENSTREETMAP / LEAFLET GPS MAP (LAZILY INITIALIZED)
+  // =========================================================================
+
+  function updateLeafletTheme() {
+    // OpenStreetMap tiles adapt seamlessly to Warm Travertine / Obsidian Night via CSS .leaflet-tile-pane filters
+  }
+
+  function ensureLeafletMap() {
+    if (leafletMap || !window.L) return;
+    leafletMap = window.L.map(realMapHost, {
+      center: [41.896, 12.482],
+      zoom: 14,
+      zoomControl: true,
+      attributionControl: true,
+    });
+    leafletTileLayer = window.L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
+    }).addTo(leafletMap);
+    leafletMarkersLayer = window.L.layerGroup().addTo(leafletMap);
+  }
+
+  function renderRealGpsMap(fitView = false) {
+    if (!window.L) {
+      showToast("Mapa GPS no disponible ahora mismo");
+      return;
+    }
+    ensureLeafletMap();
+    const stops = getFilteredStops().filter((s) => Number.isFinite(s.lat) && Number.isFinite(s.lng));
+    leafletMarkersLayer.clearLayers();
+    if (leafletRouteLine) {
+      leafletMap.removeLayer(leafletRouteLine);
+      leafletRouteLine = null;
+    }
+
+    // Subtle dashed walking cue connecting sequential stops inside a single zone
+    if (state.filter !== "all" && stops.length > 1) {
+      const latlngs = stops.map((s) => [s.lat, s.lng]);
+      leafletRouteLine = window.L.polyline(latlngs, {
+        color: "#9E3A26",
+        weight: 2,
+        opacity: 0.42,
+        dashArray: "5, 7",
+      }).addTo(leafletMap);
+    }
+
+    stops.forEach((s) => {
+      const isSelected = state.selectedStopId === s.id;
+      const isCurrent = state.currentStopId === s.id;
+      const isDone = state.doneIds.has(s.id);
+      const cls = [
+        "gps-pin",
+        isSelected ? "is-selected" : "",
+        isCurrent ? "is-active" : "",
+        isDone ? "is-done" : "",
+      ]
+        .filter(Boolean)
+        .join(" ");
+
+      const icon = window.L.divIcon({
+        className: "gps-pin-wrap",
+        html: `<div class="${cls}" title="${escapeHtml(s.number + ". " + s.shortTitle)}">${s.number}</div>`,
+        iconSize: [28, 28],
+        iconAnchor: [14, 14],
+      });
+
+      const marker = window.L.marker([s.lat, s.lng], {
+        icon,
+        zIndexOffset: isSelected ? 600 : isCurrent ? 400 : 100,
+      }).addTo(leafletMarkersLayer);
+
+      marker.on("click", () => {
+        if (state.selectedStopId === s.id) {
+          togglePlayForStop(s.id);
+        } else {
+          state.selectedStopId = s.id;
+          renderRealGpsMap(false);
+          renderMapDock();
+        }
+      });
+    });
+
+    // Draw user's live blue GPS dot if active
+    if (state.userCoords) {
+      const userIcon = window.L.divIcon({
+        className: "gps-pin-wrap",
+        html: '<div class="gps-user-dot" title="Tu ubicación actual"></div>',
+        iconSize: [16, 16],
+        iconAnchor: [8, 8],
+      });
+      if (leafletUserMarker) {
+        leafletUserMarker.setLatLng([state.userCoords.lat, state.userCoords.lng]);
+      } else {
+        leafletUserMarker = window.L.marker([state.userCoords.lat, state.userCoords.lng], {
+          icon: userIcon,
+          zIndexOffset: 900,
+        }).addTo(leafletMap);
+      }
+    }
+
+    setTimeout(() => {
+      if (!leafletMap) return;
+      leafletMap.invalidateSize();
+      const filterKey = `${state.filter}:${stops.length}`;
+      if (fitView || lastGpsFilterKey !== filterKey) {
+        lastGpsFilterKey = filterKey;
+        if (stops.length > 0) {
+          const bounds = window.L.latLngBounds(stops.map((s) => [s.lat, s.lng]));
+          leafletMap.fitBounds(bounds, { padding: [30, 30], maxZoom: 17 });
+        }
+      }
+    }, 60);
+  }
+
+  function isInsideRomeArea(lat, lng) {
+    // Generous bounding box covering Greater Rome + EUR + Vatican
+    return lat >= 41.78 && lat <= 42.02 && lng >= 12.35 && lng <= 12.62;
+  }
+
+  function setMapMode(mode) {
+    state.mapMode = mode;
+    const isGps = mode === "gps";
+    modePlanBtn.classList.toggle("active", !isGps);
+    modePlanBtn.setAttribute("aria-selected", String(!isGps));
+    modeGpsBtn.classList.toggle("active", isGps);
+    modeGpsBtn.setAttribute("aria-selected", String(isGps));
+    mapSvgHost.classList.toggle("hidden", isGps);
+    realMapHost.classList.toggle("hidden", !isGps);
+    mapLegendRight.textContent = isGps ? "Calles reales · OpenStreetMap" : "Sentido de la visita →";
+    renderInteractiveMap(isGps);
+  }
+
+  function locateUserOnMap() {
+    if (!("geolocation" in navigator)) {
+      showToast("Tu navegador no tiene acceso a ubicación GPS");
+      return;
+    }
+    if (state.mapMode !== "gps") {
+      setMapMode("gps");
+    }
+    locateMeBtn.classList.add("is-loading");
+    locateMeLabel.textContent = "Localizando…";
+
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        locateMeBtn.classList.remove("is-loading");
+        locateMeBtn.classList.add("is-active");
+        locateMeLabel.textContent = "Ubicado";
+        const { latitude, longitude } = pos.coords;
+        state.userCoords = { lat: latitude, lng: longitude };
+
+        // Switch to "Todo" so the user sees every nearby Rome stop on their street
+        if (isInsideRomeArea(latitude, longitude)) {
+          if (state.filter !== "all") {
+            state.filter = "all";
+            document.querySelectorAll(".route-tab").forEach((t) => {
+              const active = t.getAttribute("data-filter") === "all";
+              t.classList.toggle("active", active);
+              t.setAttribute("aria-selected", String(active));
+            });
+            renderStopsList();
+          }
+          renderRealGpsMap(false);
+          if (leafletMap) {
+            leafletMap.setView([latitude, longitude], 16, { animate: true });
+          }
+          showToast("Ubicación activa · Toca cualquier parada cercana");
+        } else {
+          renderRealGpsMap(true);
+          showToast("GPS activo (fuera de Roma) · Mostrando el mapa de Roma");
+        }
+      },
+      (err) => {
+        locateMeBtn.classList.remove("is-loading");
+        locateMeLabel.textContent = "Mi ubicación";
+        if (err && err.code === 1) {
+          showToast("Permite el acceso a ubicación en tu navegador para verte en el mapa");
+        } else {
+          showToast("No se pudo obtener tu posición GPS ahora mismo");
+        }
+      },
+      { enableHighAccuracy: true, timeout: 10000, maximumAge: 30000 }
+    );
+  }
+
+  function renderInteractiveMap(fitGpsBounds = false) {
     const selectedStop = getStop(state.selectedStopId);
     const mode = state.filter === "all" ? selectedStop.section : state.filter;
+
+    if (state.mapMode === "gps") {
+      if (state.filter === "all") {
+        mapTitle.textContent = "Mapa real de Roma · 46 paradas";
+        mapHint.textContent = "Toca un número sobre las calles reales o pulsa «Mi ubicación»";
+      } else if (mode === "recorrido") {
+        mapTitle.textContent = "Mapa GPS · Foros y Roma Antigua";
+        mapHint.textContent = "Paradas 12–21 sobre calles reales · Toca un número";
+      } else if (mode === "ciudad") {
+        mapTitle.textContent = "Mapa GPS · Centro y Borghese";
+        mapHint.textContent = "Paradas 22–32 sobre calles reales · Toca un número";
+      } else if (mode === "tiber") {
+        mapTitle.textContent = "Mapa GPS · Tíber y Trastevere";
+        mapHint.textContent = "Paradas 33–36 sobre calles reales · Toca un número";
+      } else if (mode === "vaticano") {
+        mapTitle.textContent = "Mapa GPS · Ciudad del Vaticano";
+        mapHint.textContent = "Paradas 37–46 · Para el interior, usa el modo «Plano»";
+      } else {
+        mapTitle.textContent = "Mapa GPS · El Coliseo";
+        mapHint.textContent = "Paradas 1–11 · Para el interior, usa el modo «Plano»";
+      }
+      renderRealGpsMap(fitGpsBounds);
+      renderMapDock();
+      return;
+    }
 
     if (mode === "recorrido") {
       mapTitle.textContent = "Plano del eje · Foros y Roma Antigua";
@@ -709,6 +978,10 @@
     const isDone = state.doneIds.has(stop.id);
     const playLabel = isThisPlaying ? `Pausar Parada ${stop.number}` : `Escuchar Parada ${stop.number}`;
     const playIcon = isThisPlaying ? ICON_PAUSE : ICON_PLAY;
+    const routeLinkHtml =
+      state.mapMode === "gps" && Number.isFinite(stop.lat) && Number.isFinite(stop.lng)
+        ? ` <a class="map-route-link" href="https://www.google.com/maps/dir/?api=1&destination=${stop.lat},${stop.lng}&travelmode=walking" target="_blank" rel="noopener">Cómo llegar ↗</a>`
+        : "";
 
     mapDock.innerHTML = `
       <div class="map-dock-top">
@@ -722,7 +995,7 @@
           <h3 class="map-dock-title">${escapeHtml(stop.title)}</h3>
         </div>
       </div>
-      <p class="map-dock-where"><strong>Dónde pararte</strong>${escapeHtml(stop.whereToStand)}</p>
+      <p class="map-dock-where"><strong>Dónde pararte</strong>${escapeHtml(stop.whereToStand)}${routeLinkHtml}</p>
       <div class="map-dock-actions">
         <button id="dockPlayBtn" class="btn-primary">
           <svg viewBox="0 0 24 24" fill="currentColor">${playIcon}</svg>
@@ -737,12 +1010,22 @@
   }
 
   // =========================================================================
-  // STOPS LIST RENDERING
+  // STOPS LIST RENDERING (+ INSTANT OFFLINE SEARCH)
   // =========================================================================
 
   function renderStopsList() {
-    const items = getFilteredStops();
-    if (state.filter === "coliseo") {
+    const query = state.searchQuery.trim();
+    const isSearching = query.length > 0;
+    searchClearBtn.classList.toggle("hidden", !isSearching);
+    routeTabsEl.classList.toggle("hidden", isSearching);
+    interactiveMapCard.classList.toggle("hidden", isSearching);
+
+    const items = isSearching ? getSearchMatches(query) : getFilteredStops();
+
+    if (isSearching) {
+      listHeading.textContent = `Resultados para «${query}»`;
+      listMeta.textContent = `${items.length} ${items.length === 1 ? "parada encontrada" : "paradas encontradas"}`;
+    } else if (state.filter === "coliseo") {
       listHeading.textContent = "Las 11 paradas del Coliseo";
       listMeta.textContent = "Interior, Mirador + Gadir, juegos y entorno";
     } else if (state.filter === "recorrido") {
@@ -760,6 +1043,22 @@
     } else {
       listHeading.textContent = "Recorrido completo de Roma";
       listMeta.textContent = `${STOPS.length} paradas narradas`;
+    }
+
+    if (isSearching && items.length === 0) {
+      stopsList.innerHTML = `
+        <div class="search-empty">
+          <p>No hemos encontrado ninguna parada con «<strong>${escapeHtml(query)}</strong>».</p>
+          <button id="resetSearchBtn" class="btn-secondary" type="button">Ver todas las paradas</button>
+        </div>
+      `;
+      $("resetSearchBtn").addEventListener("click", () => {
+        state.searchQuery = "";
+        searchInput.value = "";
+        renderStopsList();
+        renderInteractiveMap();
+      });
+      return;
     }
 
     stopsList.innerHTML = items
@@ -1160,6 +1459,8 @@
         "./",
         "./index.html",
         "./styles.css",
+        "./vendor/leaflet/leaflet.css",
+        "./vendor/leaflet/leaflet.js",
         "./app.js",
         "./qr.js",
         "./data/tour-data.js",
@@ -1223,6 +1524,37 @@
       openStopDetail(next.id, true);
     });
 
+    // Minimalist instant offline search
+    searchInput.addEventListener("input", () => {
+      state.searchQuery = searchInput.value;
+      renderStopsList();
+      if (!state.searchQuery.trim()) {
+        renderInteractiveMap();
+      }
+    });
+
+    searchInput.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && state.searchQuery) {
+        state.searchQuery = "";
+        searchInput.value = "";
+        renderStopsList();
+        renderInteractiveMap();
+      }
+    });
+
+    searchClearBtn.addEventListener("click", () => {
+      state.searchQuery = "";
+      searchInput.value = "";
+      renderStopsList();
+      renderInteractiveMap();
+      searchInput.focus();
+    });
+
+    // Map mode switch (Plano SVG vs Mapa GPS real) & Mi ubicación
+    modePlanBtn.addEventListener("click", () => setMapMode("plan"));
+    modeGpsBtn.addEventListener("click", () => setMapMode("gps"));
+    locateMeBtn.addEventListener("click", locateUserOnMap);
+
     // Route filter tabs
     document.querySelectorAll(".route-tab").forEach((tab) => {
       tab.addEventListener("click", () => {
@@ -1237,7 +1569,7 @@
         if (!filtered.some((s) => s.id === state.selectedStopId)) {
           state.selectedStopId = filtered[0].id;
         }
-        renderInteractiveMap();
+        renderInteractiveMap(state.mapMode === "gps");
         renderStopsList();
       });
     });
@@ -1248,7 +1580,13 @@
       const idx = filtered.findIndex((s) => s.id === state.selectedStopId);
       const nextIdx = (idx - 1 + filtered.length) % filtered.length;
       state.selectedStopId = filtered[nextIdx].id;
-      renderInteractiveMap();
+      renderInteractiveMap(false);
+      if (state.mapMode === "gps" && leafletMap) {
+        const s = getStop(state.selectedStopId);
+        if (Number.isFinite(s.lat) && Number.isFinite(s.lng)) {
+          leafletMap.panTo([s.lat, s.lng], { animate: true });
+        }
+      }
     });
 
     $("mapNextBtn").addEventListener("click", () => {
@@ -1256,7 +1594,13 @@
       const idx = filtered.findIndex((s) => s.id === state.selectedStopId);
       const nextIdx = (idx + 1) % filtered.length;
       state.selectedStopId = filtered[nextIdx].id;
-      renderInteractiveMap();
+      renderInteractiveMap(false);
+      if (state.mapMode === "gps" && leafletMap) {
+        const s = getStop(state.selectedStopId);
+        if (Number.isFinite(s.lat) && Number.isFinite(s.lng)) {
+          leafletMap.panTo([s.lat, s.lng], { animate: true });
+        }
+      }
     });
 
     // Detail controls
