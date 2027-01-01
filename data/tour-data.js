@@ -1,4 +1,4 @@
-// Datos generados automáticamente para la Audioguía de Roma (24 paradas)
+// Datos generados automáticamente para la Audioguía de Roma (29 paradas)
 window.TOUR_DATA = {
   "title": "Audioguía de Roma",
   "subtitle": "Coliseo · Foro · Panteón · Centro · Vaticano",
@@ -469,6 +469,107 @@ window.TOUR_DATA = {
       "number": 6,
       "section": "coliseo",
       "sectionLabel": "El Coliseo",
+      "themeBadge": "Coliseo · Juegos y Ocaso",
+      "shortTitle": "Naumaquias, ritos y ocaso",
+      "title": "Naumaquias, gladiadores y el fin de los juegos",
+      "subtitle": "Batallas navales de 1,5 metros, retiarios, «morituri te salutant», cantera y el Vía Crucis",
+      "image": "assets/img/coliseo-naumaquias.jpg",
+      "whereToStand": "Mirando hacia el óvalo de la arena y los graderíos (ima, media y summa cavea), antes de bajar hacia el anillo sur.",
+      "tags": [
+        "189 × 156 × 48 m",
+        "Naumaquias (1,5 m)",
+        "Retiarios (Borghese)",
+        "Benedicto XIV"
+      ],
+      "highlights": [
+        {
+          "label": "Escala colosal y retrato exacto de la sociedad romana",
+          "text": "Con 189 metros de largo, 156 de ancho y 48 de alto, traído por una carretera propia desde las canteras de Tívoli, sus 80 arcos y 160 vomitoria evacuaban a entre 50.000 y 90.000 espectadores en unos diez minutos. La cávea se dividía en ima, media, summa y un balcón superior para mujeres, esclavos y pobres; abajo, en la orquesta, se sentaban los senadores con toga blanca bordada en púrpura, seguidos de caballeros (equites), plebe y sectores reservados a soldados, escribas, estudiantes con tutores y dignatarios extranjeros."
+        },
+        {
+          "label": "Naumaquias, tipos de gladiadores y el saludo célebre",
+          "text": "Antes de construir el hipogeo definitivo, un circuito hidráulico permitía inundar la arena hasta 1,5 metros para batallas navales (naumaquias) y drenarla luego a las cloacas. Los gladiadores luchaban en categorías especializadas: pesados con escudo y espada, ligeros con dagas, o retiarios con red y tridente como los del famoso mosaico de la Galería Borghese. Aunque se popularizó el saludo «Ave, Imperator, morituri te salutant», sobrevivir solía significar volver a combatir: solo los más afortunados ganaban la corona de laurel o la espada de madera para retirarse."
+        },
+        {
+          "label": "Del ocaso cristiano a cantera y Vía Crucis papal",
+          "text": "Las estimaciones divulgativas hablan de hasta 400.000 personas y un millón de animales caídos en su arena a lo largo de siglos. Con el auge del cristianismo, los últimos combates de gladiadores terminaron a inicios del siglo V (las cacerías duraron unos cien años más). Tras el terremoto de 1349, durante 400 años sirvió de cantera para edificios como el Palazzo Venezia y la nueva Basílica de San Pedro, hasta que el papa Benedicto XIV (1740–1758) lo declaró lugar sagrado. Desde el siglo XIX acoge el Vía Crucis de Viernes Santo y hoy supera los cinco millones de visitantes anuales."
+        }
+      ],
+      "funFact": {
+        "badge": "Rigor histórico · Mito y realidad",
+        "title": "El «pulgar arriba» y las cifras de la arena",
+        "text": "Ni el pulgar hacia arriba significaba siempre perdón —los textos latinos hablan de «pulgar vuelto» (pollice verso) y de esconderlo en el puño para salvar la vida— ni el saludo «morituri te salutant» era obligatorio cada tarde: Suetonio lo recoge en una naumaquia del emperador Claudio, pero quedó grabado para siempre en nuestra memoria del Coliseo."
+      },
+      "audio": "assets/audio/parada-06.mp3",
+      "duration": 171,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 12.16,
+          "text": "Deteneos un instante contemplando el óvalo entero de la arena y las gradas, porque las cifras y rituales de este edificio explican mejor que ningún libro tanto la brillantez como la brutalidad de Roma."
+        },
+        {
+          "start": 12.16,
+          "end": 25.13,
+          "text": "El Anfiteatro Flavio medía ciento ochenta y nueve metros de largo, ciento cincuenta y seis de ancho y cuarenta y ocho de altura, levantado con travertino traído desde Tívoli por una carretera construida solo para esta obra."
+        },
+        {
+          "start": 25.13,
+          "end": 36.2,
+          "text": "Sus ochenta arcos de entrada y ciento sesenta pasadizos llamados vomitoria permitían evacuar una multitud de entre cincuenta mil y casi noventa mil personas en apenas diez minutos."
+        },
+        {
+          "start": 36.2,
+          "end": 47.53,
+          "text": "Cada asiento reflejaba el lugar exacto de cada persona en el Imperio: la cávea se dividía en ima, media y summa, coronada por un balcón superior para mujeres, esclavos y pobres."
+        },
+        {
+          "start": 47.53,
+          "end": 65.03,
+          "text": "En cambio, junto a la arena se sentaban la familia imperial, las vestales y los senadores con sus togas blancas bordadas en rojo púrpura, seguidos de los caballeros, la plebe y sectores por profesiones: soldados, escribas, estudiantes con sus tutores y dignatarios extranjeros."
+        },
+        {
+          "start": 65.02,
+          "end": 78.34,
+          "text": "La jornada seguía un guion implacable: cacerías de fieras por la mañana, ejecuciones públicas al mediodía y combates de gladiadores por la tarde, sobre un suelo de madera cubierto de arena para absorber la sangre y los olores."
+        },
+        {
+          "start": 78.35,
+          "end": 90.02,
+          "text": "Incluso en sus primeros años, gracias a un sistema de canales y desagües hacia las cloacas, se inundó la arena hasta un metro y medio de profundidad para representar batallas navales o naumaquias."
+        },
+        {
+          "start": 90.01,
+          "end": 111.6,
+          "text": "Los gladiadores, reclutados entre prisioneros, esclavos y condenados, se agrupaban en estilos muy distintos: unos luchaban con armadura pesada, espada y escudo; otros llevaban dagas y brazos protegidos; y los ágiles retiarios combatían solo con red y tridente, exactamente como los veréis en los célebres mosaicos del suelo de la Galería Borghese."
+        },
+        {
+          "start": 111.6,
+          "end": 126.73,
+          "text": "A menudo se recuerda el saludo «Ave, Imperator, morituri te salutant», aunque sobrevivir a un combate o ganarse el favor del público casi siempre significaba volver a luchar otro día: solo unos pocos alcanzaban la corona de laurel y la libertad."
+        },
+        {
+          "start": 126.73,
+          "end": 136.74,
+          "text": "Con el avance del cristianismo, los combates de gladiadores terminaron a comienzos del siglo quinto, mientras que las cacerías de animales resistieron unos cien años más."
+        },
+        {
+          "start": 136.74,
+          "end": 153.8,
+          "text": "Luego llegó el abandono, el violento terremoto de mil trescientos cuarenta y nueve que derrumbó el extremo sur y cuatrocientos años en los que el Coliseo fue saqueado como cantera de mármol y travertino para levantar palacios como el Palazzo Venezia e incluso la nueva Basílica de San Pedro."
+        },
+        {
+          "start": 153.8,
+          "end": 171.17,
+          "text": "El saqueo solo se detuvo en el siglo dieciocho, cuando el papa Benedicto catorce lo consagró como lugar sagrado en memoria de los mártires cristianos; desde el siglo diecinueve acoge cada Viernes Santo el Vía Crucis presidido por el Papa, y hoy recibe más de cinco millones de visitantes cada año."
+        }
+      ]
+    },
+    {
+      "id": "parada-07",
+      "number": 7,
+      "section": "coliseo",
+      "sectionLabel": "El Coliseo",
       "themeBadge": "Historia y restauración",
       "shortTitle": "Pared rota, Flora y contrafuertes",
       "title": "La «Pared Rota», el Jardín Secreto y Stern",
@@ -500,7 +601,7 @@ window.TOUR_DATA = {
         "title": "Fíjate en la diferencia entre Stern y Valadier",
         "text": "En el extremo este, Raffaele Stern (1806–1807) levantó una gran cuña lisa de ladrillo «congelando» los arcos inclinados tal como estaban a punto de caer. En el oeste, Giuseppe Valadier (1826) continuó el ritmo de los arcos romanos pero en ladrillo en vez de travertino, para que cualquiera distinguiera a simple vista lo original de lo restaurado."
       },
-      "audio": "assets/audio/parada-06.mp3",
+      "audio": "assets/audio/parada-07.mp3",
       "duration": 126,
       "cues": [
         {
@@ -556,8 +657,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-07",
-      "number": 7,
+      "id": "parada-08",
+      "number": 8,
       "section": "coliseo",
       "sectionLabel": "El Coliseo",
       "themeBadge": "Personajes y mitos",
@@ -591,7 +692,7 @@ window.TOUR_DATA = {
         "title": "Atletas «comedores de cebada» y gladiadoras",
         "text": "Estudios antropológicos demostraron que su dieta rica en carbohidratos les daba una capa protectora de grasa subcutánea frente a cortes superficiales, mientras la bebida de ceniza vegetal reponía calcio. Además, fuentes e inscripciones confirman que también existieron mujeres gladiadoras (gladiatrices), aunque fueron poco frecuentes."
       },
-      "audio": "assets/audio/parada-07.mp3",
+      "audio": "assets/audio/parada-08.mp3",
       "duration": 124,
       "cues": [
         {
@@ -647,8 +748,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-08",
-      "number": 8,
+      "id": "parada-09",
+      "number": 9,
       "section": "coliseo",
       "sectionLabel": "El Coliseo",
       "themeBadge": "Puesta en valor y siglo XXI",
@@ -682,7 +783,7 @@ window.TOUR_DATA = {
         "title": "Qué buscar en el museo del segundo nivel",
         "text": "Si entráis al espacio expositivo del segundo anillo, no os perdáis tres tesoros de los que acabamos de hablar: el bloque original con la «inscripción fantasma» de Tito, los fragmentos de bancos de mármol con nombres de senadores tallados y los grafitis originales de cacerías y gladiadores."
       },
-      "audio": "assets/audio/parada-08.mp3",
+      "audio": "assets/audio/parada-09.mp3",
       "duration": 104,
       "cues": [
         {
@@ -728,10 +829,369 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-09",
-      "number": 9,
+      "id": "parada-10",
+      "number": 10,
+      "section": "coliseo",
+      "sectionLabel": "El Coliseo",
+      "themeBadge": "Coliseo · Entorno Imperial",
+      "shortTitle": "Coloso de Nerón y Arco Constantino",
+      "title": "Coloso de Nerón y Arco de Constantino",
+      "subtitle": "La base marcada por cinco árboles, el dios Sol y el mayor arco triunfal de Roma (315 d. C.)",
+      "image": "assets/img/arco-constantino.jpg",
+      "whereToStand": "En la explanada entre el lado oeste del Coliseo, el Templo de Venus y Roma (busca el cuadrado con 5 árboles) y el Arco de Constantino.",
+      "tags": [
+        "Coloso (5 árboles)",
+        "Dios Sol",
+        "Arco Constantino (315)",
+        "Spolia imperiales"
+      ],
+      "highlights": [
+        {
+          "label": "El origen real del nombre «Coliseo» y los 5 árboles",
+          "text": "Muchos creen que «Coliseo» viene de su tamaño monumental, pero los historiadores señalan a la colosal estatua de bronce de más de 30 metros que se alzaba justo a su lado. Hoy todavía puedes identificar el lugar exacto de su pedestal cuadrado entre el Coliseo y el Templo de Venus y Roma: está señalado por cinco árboles plantados sobre su huella."
+        },
+        {
+          "label": "Corrección política en la Roma de los Flavios",
+          "text": "La estatua original representaba al odiado emperador Nerón. En un genial acto de pragmatismo político, los Flavios no la destruyeron: modificaron su rostro, añadieron una corona de rayos solares alrededor de la cabeza, cambiaron la inscripción y la reconvirtieron en el dios Sol. Permaneció en pie hasta comienzos de la Edad Media, cuando fue retirada y probablemente fundida."
+        },
+        {
+          "label": "Arco de Constantino (315 d. C.): ¿decadencia o propaganda?",
+          "text": "Con 21 metros de altura y casi 26 de ancho, es el mayor arco de triunfo conservado de Roma, erigido tras la victoria de Constantino sobre su cuñado y predecesor Majencio en el Puente Milvio (312). Su decoración reutiliza esculturas (spolia) de monumentos de Trajano, Adriano y Marco Aurelio —retallando los rostros con el de Constantino—, lo que le valió el apodo de «la corneja de Esopo» y abrió el debate entre decadencia técnica y manifiesto político para vincularse con la edad de oro del Imperio."
+        }
+      ],
+      "funFact": {
+        "badge": "Detalle oculto · Mira al suelo",
+        "title": "La «corneja de Esopo» y la huella del gigante",
+        "text": "Si comparas los relieves del Arco de Constantino, notarás dos mundos en la misma piedra: los medallones circulares de Adriano y los paneles de Marco Aurelio tienen volumen clásico sereno, mientras que el friso alargado del propio Constantino (justo encima de los arcos laterales) muestra figuras alineadas y frontales que ya anuncian el arte medieval."
+      },
+      "audio": "assets/audio/parada-10.mp3",
+      "duration": 125,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 9.82,
+          "text": "Al salir del Coliseo hacia la explanada que mira al Foro Romano, fijaos en dos pistas gigantescas que mucha gente pasa de largo sin saber lo que tiene delante."
+        },
+        {
+          "start": 9.82,
+          "end": 19.21,
+          "text": "Primero, mirad entre el Coliseo y la gran plataforma del Templo de Venus y Roma: veréis un pequeño espacio cuadrado delimitado por cinco árboles."
+        },
+        {
+          "start": 19.2,
+          "end": 26.95,
+          "text": "Ese punto marca exactamente la base de la colosal estatua de bronce que dio al anfiteatro su nombre popular de Coliseo."
+        },
+        {
+          "start": 26.95,
+          "end": 33.34,
+          "text": "La escultura, de más de treinta metros de altura, representaba originalmente al emperador Nerón."
+        },
+        {
+          "start": 33.34,
+          "end": 48.84,
+          "text": "Pero cuando los Flavios tomaron el poder, aplicaron una brillante operación de corrección política: en lugar de derribarla, le cambiaron los rasgos, le colocaron rayos de sol alrededor de la cabeza, sustituyeron la inscripción y la transformaron en el dios Sol."
+        },
+        {
+          "start": 48.84,
+          "end": 58.47,
+          "text": "El gigante de bronce siguió saludando a los romanos hasta comienzos de la Edad Media, cuando acabó desapareciendo, probablemente fundido por su valioso metal."
+        },
+        {
+          "start": 58.47,
+          "end": 71.7,
+          "text": "A pocos pasos de ese pedestal se alza imponente el Arco de Constantino, inaugurado en el año trescientos quince para celebrar la victoria de Constantino sobre su cuñado y predecesor Majencio en la batalla del Puente Milvio."
+        },
+        {
+          "start": 71.7,
+          "end": 78.78,
+          "text": "Con veintiún metros de alto y casi veintiséis de ancho, es el arco de triunfo más grande conservado en toda Roma."
+        },
+        {
+          "start": 78.79,
+          "end": 95.83,
+          "text": "Pero acercaos y mirad sus relieves con ojo de detective: la mayoría no fueron esculpidos para Constantino, sino arrancados de monumentos anteriores de grandes emperadores como Trajano, Adriano y Marco Aurelio, a cuyas estatuas incluso les retallaron la cara para poner la del vencedor."
+        },
+        {
+          "start": 95.83,
+          "end": 108.15,
+          "text": "Durante siglos muchos críticos vieron en este collage —al que los romanos apodaron burlonamente «la corneja de Esopo», el pájaro vestido con plumas ajenas— un síntoma de la decadencia artística de Roma."
+        },
+        {
+          "start": 108.15,
+          "end": 124.83,
+          "text": "Sin embargo, los historiadores actuales añaden otra lectura fascinante: al fundir su imagen con la de los mejores emperadores del siglo segundo, Constantino enviaba un mensaje político rotundo al Senado, presentándose como el restaurador legítimo de la edad de oro del Imperio."
+        }
+      ]
+    },
+    {
+      "id": "parada-11",
+      "number": 11,
       "section": "recorrido",
-      "sectionLabel": "Foro Romano",
+      "sectionLabel": "Foro y Alrededores",
+      "themeBadge": "Entorno · Roma en Capas",
+      "shortTitle": "San Clemente y el Celio",
+      "title": "Basílica de San Clemente y Colina del Celio",
+      "subtitle": "Tres ciudades superpuestas en 20 metros, el primer cómic en italiano y un Mitreo subterráneo",
+      "image": "assets/img/san-clemente.jpg",
+      "whereToStand": "A 5 minutos a pie al este del Coliseo por Via di San Giovanni in Laterano, junto a la ladera de la colina del Celio.",
+      "tags": [
+        "3 niveles (s. XII, IV y I)",
+        "Mosaico Árbol de la Cruz",
+        "Fresco de Sisinio",
+        "Mitreo y Celio"
+      ],
+      "highlights": [
+        {
+          "label": "Nivel superior (siglo XII): el Triunfo de la Cruz",
+          "text": "Levantada tras la destrucción normanda de 1084 sobre los escombros de la iglesia anterior, conserva un pavimento cosmatesco deslumbrante, la capilla renacentista de Masolino da Panicale y uno de los mosaicos medievales más bellos de Roma: la Cruz convertida en Árbol de la Vida con doce palomas blancas sobre fondo de oro."
+        },
+        {
+          "label": "Nivel intermedio (siglo IV): el primer cómic en italiano",
+          "text": "Descendiendo bajo el altar entras en la basílica paleocristiana dedicada al papa San Clemente (martirizado bajo Trajano), excavada en el siglo XIX por el padre irlandés Joseph Mullooly. Allí reposa San Cirilo (creador del alfabeto cirílico) y brilla el célebre fresco de Sisinio (hacia 1100), donde el prefecto pagano insulta a sus siervos en italiano vulgar («Fili de le pute, traite!») mientras el santo le responde en latín culto."
+        },
+        {
+          "label": "Nivel inferior (siglo I) y la Colina del Celio",
+          "text": "Aún más abajo caminas por un callejón romano del siglo I entre un gran edificio imperial y un Mitreo subterráneo del siglo II–III con el altar de Mitra sacrificando al toro, mientras se oye correr el agua viva de un antiguo desagüe romano. Al salir, la colina del Celio —frente al Palatino— guarda joyas paleocristianas y renacentistas lejos de las multitudes."
+        }
+      ],
+      "funFact": {
+        "badge": "Tesoro lingüístico · Siglo XI",
+        "title": "Un insulto medieval pintado en la pared",
+        "text": "En el fresco subterráneo de Sisinio, los siervos intentan arrestar a San Clemente pero un milagro los ciega y acaban arrastrando una pesada columna de piedra. El pintor escribió los diálogos junto a cada personaje: el latín solemne para el santo y el dialecto romano callejero —con insulto incluido— para los perseguidores, creando uno de los textos más antiguos del idioma italiano."
+      },
+      "audio": "assets/audio/parada-11.mp3",
+      "duration": 123,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 13.45,
+          "text": "Si queréis entender de verdad por qué a Roma la llaman una ciudad construida sobre sí misma, caminad apenas cinco minutos desde el Coliseo hacia San Juan de Letrán hasta entrar en la Basílica de San Clemente, al pie de la colina del Celio."
+        },
+        {
+          "start": 13.45,
+          "end": 25.57,
+          "text": "Desde fuera parece una iglesia tranquila y elegante, pero bajo vuestros pies esconde una auténtica máquina del tiempo con veinte metros de profundidad y tres épocas distintas apiladas una sobre otra."
+        },
+        {
+          "start": 25.57,
+          "end": 46.55,
+          "text": "Al entrar en la iglesia superior, reconstruida a comienzos del siglo doce después de que las tropas normandas arrasaran la zona en el siglo once, levantad la vista hacia el ábside: os deslumbrará un mosaico dorado del siglo doce donde la cruz de Cristo florece como el Árbol de la Vida rodeado de doce palomas blancas, vides y animales simbólicos."
+        },
+        {
+          "start": 46.55,
+          "end": 51.62,
+          "text": "Pero la verdadera magia empieza cuando bajáis las escaleras hacia el subsuelo."
+        },
+        {
+          "start": 51.61,
+          "end": 91.36,
+          "text": "De golpe aparecéis dentro de una iglesia entera del siglo cuarto, dedicada al papa San Clemente, martirizado durante el reinado de Trajano, que fue rellenada con escombros para servir de cimiento a la iglesia de arriba y redescubierta en el siglo diecinueve. Aquí abajo se venera la tumba de San Cirilo, uno de los hermanos creadores del alfabeto cirílico, y se esconde el famoso fresco de Sisinio, considerado una especie de primer cómic en lengua italiana: el prefecto pagano, cegado por un milagro mientras sus siervos arrastran una columna creyendo que es el santo, les grita un sonoro insulto en dialecto romano callejero escrito junto a su boca, mientras San Clemente le contesta en latín perfecto."
+        },
+        {
+          "start": 91.37,
+          "end": 108.87,
+          "text": "Y si seguís descendiendo un nivel más hasta el siglo primero después de Cristo, pisaréis un callejón romano original junto a un Mitreo pagano subterráneo con su altar del dios Mitra sacrificando al toro, mientras escucháis correr en la penumbra el agua de un antiguo canal romano que nunca ha dejado de fluir."
+        },
+        {
+          "start": 108.87,
+          "end": 123.02,
+          "text": "Al volver a la luz del día, mirad hacia la vecina colina del Celio, justo frente al Palatino: un rincón sereno repleto de antiguas iglesias, casas romanas y joyas del Renacimiento que completan el entorno más auténtico del Coliseo."
+        }
+      ]
+    },
+    {
+      "id": "parada-12",
+      "number": 12,
+      "section": "recorrido",
+      "sectionLabel": "Foro y Alrededores",
+      "themeBadge": "Entorno · Palacio de Nerón",
+      "shortTitle": "Domus Aurea de Nerón",
+      "title": "La Domus Aurea: El palacio dorado de Nerón",
+      "subtitle": "El gran incendio del año 64, la Sala Octogonal y el nacimiento de la palabra «grotesco»",
+      "image": "assets/img/domus-aurea.jpg",
+      "whereToStand": "En el parque de la Colina del Oppio (Colle Oppio), justo enfrente del lado norte del Coliseo.",
+      "tags": [
+        "Incendio del 64 d. C.",
+        "Sala Octogonal",
+        "Arte «grotesco»",
+        "Split y Roma"
+      ],
+      "highlights": [
+        {
+          "label": "Un palacio imperial nacido del gran incendio del año 64",
+          "text": "Cuando el devastador incendio del año 64 arrasó tres de los catorce distritos de Roma y dañó otros siete, Nerón aprovechó los solares calcinados para levantar un complejo palaciego colosal —comparable en ambición al palacio de Diocleciano en Split (Croacia)— con pórticos, viñedos, bosques, fauna exótica y el gran lago artificial donde luego se construiría el Coliseo."
+        },
+        {
+          "label": "La revolucionaria Sala Octogonal de hormigón",
+          "text": "Sus arquitectos Severo y Céler diseñaron un prodigio técnico: una sala de ocho lados coronada por una cúpula de hormigón con un óculo cenital que inundaba de luz las estancias vecinas, anticipando en medio siglo la ingeniería del Panteón. Las crónicas de Suetonio hablan incluso de un comedor circular que giraba día y noche imitando el movimiento del cosmos."
+        },
+        {
+          "label": "De ruina enterrada al origen de la palabra «grotesco»",
+          "text": "Tras la muerte de Nerón, los emperadores posteriores borraron su memoria y Trajano enterró estas salas intactas para usarlas como cimientos de sus termas. Hacia 1480 un joven cayó por un agujero en la colina y artistas como Rafael, Pinturicchio y Miguel Ángel bajaron con cuerdas y antorchas a copiar los delicados frescos romanos de aquellas «grutas» (grotte): así nació el estilo y la palabra «grotesco»."
+        }
+      ],
+      "funFact": {
+        "badge": "Hallazgo renacentista · 1480",
+        "title": "Las firmas de artistas en las bóvedas enterradas",
+        "text": "Cuando los maestros del Renacimiento se descolgaban por los huecos del techo de la Domus Aurea creyendo estar en cuevas antiguas, dejaron sus nombres garabateados en las bóvedas con el humo de las antorchas. Hoy el yacimiento combina conservación arqueológica de alta precisión con experiencias de realidad virtual para ver sus mármoles y pan de oro originales."
+      },
+      "audio": "assets/audio/parada-12.mp3",
+      "duration": 126,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 6.39,
+          "text": "Crucemos ahora justo al otro lado del Coliseo, hacia los jardines elevados de la colina del Oppio."
+        },
+        {
+          "start": 6.34,
+          "end": 20.61,
+          "text": "Bajo estos pinos y céspedes se oculta una de las residencias imperiales más asombrosas que han sobrevivido de la Antigüedad, comparable en escala solo al palacio de Diocleciano en Split, Croacia: la Domus Aurea, la Casa Dorada de Nerón."
+        },
+        {
+          "start": 20.61,
+          "end": 30.73,
+          "text": "Su historia arranca con la gran catástrofe del año sesenta y cuatro después de Cristo, cuando un incendio feroz arrasó por completo tres de los catorce distritos de Roma."
+        },
+        {
+          "start": 30.73,
+          "end": 51.53,
+          "text": "Sobre aquel terreno despejado en pleno corazón de la ciudad, Nerón encargó a los brillantes arquitectos Severo y Céler un palacio que parecía una finca rural de ensueño: kilómetros de pórticos, jardines, bosques, pabellones revestidos de mármol y pan de oro, y en el valle el lago artificial que después Vespasiano drenaría para levantar el Coliseo."
+        },
+        {
+          "start": 51.52,
+          "end": 60.4,
+          "text": "Aunque la propaganda posterior retrató a Nerón solo como un tirano extravagante, la Domus Aurea fue un laboratorio arquitectónico revolucionario."
+        },
+        {
+          "start": 60.4,
+          "end": 74.09,
+          "text": "Su joya, la Sala Octogonal, utilizó el hormigón romano para sostener una cúpula de ocho lados abierta en el centro por un óculo luminoso, un experimento genial que cincuenta años después haría posible la cúpula del Panteón."
+        },
+        {
+          "start": 74.09,
+          "end": 83.88,
+          "text": "Suetonio incluso describió un comedor giratorio movido por mecanismos hidráulicos y techos de marfil desde los que llovían flores y perfumes sobre los invitados."
+        },
+        {
+          "start": 83.88,
+          "end": 94.61,
+          "text": "Tras la caída de Nerón, Roma quiso borrar su recuerdo y el emperador Trajano sepultó este pabellón bajo toneladas de tierra para construir encima sus gigantescas termas."
+        },
+        {
+          "start": 94.61,
+          "end": 103.92,
+          "text": "Pero ese entierro lo salvó: hacia mil cuatrocientos ochenta, un joven cayó por una grieta del terreno y descubrió las salas pintadas bajo tierra."
+        },
+        {
+          "start": 103.92,
+          "end": 115.67,
+          "text": "Pronto, genios del Renacimiento como Rafael, Pinturicchio y Miguel Ángel se descolgaron con cuerdas y antorchas para estudiar aquellos frescos fantásticos de seres alados y guirnaldas."
+        },
+        {
+          "start": 115.66,
+          "end": 125.76,
+          "text": "Como creían estar dentro de grutas subterráneas —grotte en italiano—, llamaron a aquel estilo «grotesco», una palabra que cambió para siempre la historia del arte."
+        }
+      ]
+    },
+    {
+      "id": "parada-13",
+      "number": 13,
+      "section": "recorrido",
+      "sectionLabel": "Foro y Alrededores",
+      "themeBadge": "Entorno · Renacimiento",
+      "shortTitle": "San Pietro in Vincoli (Moisés)",
+      "title": "San Pietro in Vincoli: El Moisés de Miguel Ángel",
+      "subtitle": "La Basílica Eudoxiana, las cadenas de san Pedro y el enigma de los «cuernos» de Moisés",
+      "image": "assets/img/san-pietro-vincoli-moises.jpg",
+      "whereToStand": "Subiendo a la Piazza di San Pietro in Vincoli (a 5 minutos del Coliseo y la Domus Aurea), frente al transepto derecho dentro de la basílica.",
+      "tags": [
+        "Moisés (1513–1515)",
+        "Basílica Eudoxiana",
+        "Cadenas de San Pedro",
+        "Tumba de Julio II"
+      ],
+      "highlights": [
+        {
+          "label": "La Basílica Eudoxiana y las cadenas de san Pedro",
+          "text": "Construida en el siglo V por iniciativa de la emperatriz Licinia Eudoxia (por eso se llamó Basílica Eudoxiana), nació para custodiar las cadenas que ataron a san Pedro en Jerusalén y en la cárcel romana. Según la tradición, al acercarlas se fundieron milagrosamente en una sola cadena, que hoy puedes ver expuesta en un relicario bajo el altar mayor."
+        },
+        {
+          "label": "El Moisés de Miguel Ángel y la «tragedia de la sepultura»",
+          "text": "Es la pieza central del monumento funerario del papa Julio II, un proyecto que atormentó a Miguel Ángel durante cuarenta años (de más de 40 estatuas previstas a una versión reducida). Tallado hacia 1513–1515 en mármol de Carrara, Moisés aparece en tensión contenida al bajar del Sinaí con las Tablas de la Ley y descubrir la idolatría del becerro de oro."
+        },
+        {
+          "label": "El misterio de los «cuernos» y «¿Por qué no hablas?»",
+          "text": "Los dos pequeños cuernos de la cabeza de Moisés proceden de la traducción latina de San Jerónimo del verbo hebreo qaran, que significa tanto «irradiar rayos de luz» como «tener cuernos». Cuenta la leyenda que al ver la perfección anatómica de sus venas y músculos, el propio Miguel Ángel golpeó la rodilla de la estatua con su cincel gritando: «Perché non parli?» (¿Por qué no hablas?)."
+        }
+      ],
+      "funFact": {
+        "badge": "Detalle anatómico · Ojo clínico",
+        "title": "Un músculo del antebrazo que solo aparece al mover el meñique",
+        "text": "Fíjate en el antebrazo derecho de Moisés: Miguel Ángel esculpió un diminuto músculo extensor que en el cuerpo humano real únicamente se contrae cuando levantamos el dedo meñique, exactamente el gesto que está haciendo Moisés al sujetar un mechón de su barba."
+      },
+      "audio": "assets/audio/parada-13.mp3",
+      "duration": 125,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 14.53,
+          "text": "A menos de cinco minutos cuesta arriba desde la Domus Aurea y el Coliseo os espera una plaza escondida que guarda una de las esculturas más sobrecogedoras jamás talladas en mármol: la basílica de San Pietro in Vincoli, San Pedro Encadenado."
+        },
+        {
+          "start": 14.53,
+          "end": 21.38,
+          "text": "Antes de buscar a Miguel Ángel, acercaos un segundo al altar mayor para entender el origen de esta iglesia."
+        },
+        {
+          "start": 21.38,
+          "end": 34.18,
+          "text": "Conocida originalmente como Basílica Eudoxiana, fue levantada en el siglo quinto por la emperatriz Eudoxia para custodiar una reliquia extraordinaria: las cadenas que apresaron al apóstol san Pedro en Jerusalén."
+        },
+        {
+          "start": 34.18,
+          "end": 48.88,
+          "text": "Según la tradición romana, cuando el papa León primero acercó aquellas cadenas a las que habían atado a Pedro en Roma, ambos hierros se fundieron milagrosamente en una sola cadena, que todavía hoy se expone en una urna de cristal y bronce bajo el altar."
+        },
+        {
+          "start": 48.88,
+          "end": 55.47,
+          "text": "Ahora girad hacia el transepto derecho y preparaos para quedar sin aliento frente al Moisés de Miguel Ángel."
+        },
+        {
+          "start": 55.47,
+          "end": 69.86,
+          "text": "Esta estatua formaba parte del ambicioso mausoleo que el papa Julio segundo le encargó en mil quinientos cinco, un proyecto interrumpido mil veces que Miguel Ángel llegó a llamar «la tragedia de la sepultura» porque le robó cuarenta años de vida."
+        },
+        {
+          "start": 69.86,
+          "end": 82.24,
+          "text": "Moisés está capturado en un instante de energía eléctrica a punto de estallar: acaba de descender del monte Sinaí con las Tablas de la Ley bajo el brazo y descubre a su pueblo adorando al becerro de oro."
+        },
+        {
+          "start": 82.24,
+          "end": 94.27,
+          "text": "Observad la torsión poderosa de la cabeza, las venas tensas en los brazos, los pliegues casi líquidos de la barba y la célebre pregunta que se hace todo el mundo: ¿por qué tiene dos cuernos en la frente?"
+        },
+        {
+          "start": 94.27,
+          "end": 114.14,
+          "text": "No es un capricho demoníaco, sino una curiosa cuestión filológica: al traducir el Éxodo del hebreo al latín, San Jerónimo tradujo el verbo qaran —que puede significar tanto «irradiar rayos de luz» como «tener cuernos»— como cornutus, y los artistas durante siglos representaron así el resplandor divino del profeta."
+        },
+        {
+          "start": 114.14,
+          "end": 125.14,
+          "text": "Cuenta la leyenda que, al terminar la obra y contemplar un mármol tan vivo que parecía respirar, Miguel Ángel golpeó la rodilla de Moisés con su martillo y le gritó: «¿Por qué no hablas?"
+        }
+      ]
+    },
+    {
+      "id": "parada-14",
+      "number": 14,
+      "section": "recorrido",
+      "sectionLabel": "Foro y Alrededores",
       "themeBadge": "Eje Imperial",
       "shortTitle": "Vía Sacra y Arco de Tito",
       "title": "Foro Romano: Vía Sacra y Arco de Tito",
@@ -763,7 +1223,7 @@ window.TOUR_DATA = {
         "title": "El mismo botín que pagó el Coliseo",
         "text": "El relieve interior del Arco de Tito muestra en piedra el mismísimo tesoro de Jerusalén —con la gran Menorá de oro— que financió la construcción del Anfiteatro Flavio que acabáis de dejar atrás."
       },
-      "audio": "assets/audio/parada-09.mp3",
+      "audio": "assets/audio/parada-14.mp3",
       "duration": 77,
       "cues": [
         {
@@ -809,10 +1269,10 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-10",
-      "number": 10,
+      "id": "parada-15",
+      "number": 15,
       "section": "recorrido",
-      "sectionLabel": "Foro Romano",
+      "sectionLabel": "Foro y Alrededores",
       "themeBadge": "Arquitectura y culto",
       "shortTitle": "Basílica de Majencio y Vestales",
       "title": "Basílica de Majencio y Casa de las Vestales",
@@ -844,7 +1304,7 @@ window.TOUR_DATA = {
         "title": "Asientos de honor junto al emperador",
         "text": "Las seis sacerdotisas vestales tenían reservada su propia tribuna de mármol en primera fila del Coliseo, justo frente al palco imperial, como símbolo máximo de su prestigio en Roma."
       },
-      "audio": "assets/audio/parada-10.mp3",
+      "audio": "assets/audio/parada-15.mp3",
       "duration": 75,
       "cues": [
         {
@@ -885,10 +1345,10 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-11",
-      "number": 11,
+      "id": "parada-16",
+      "number": 16,
       "section": "recorrido",
-      "sectionLabel": "Foro Romano",
+      "sectionLabel": "Foro y Alrededores",
       "themeBadge": "Poder y oratoria",
       "shortTitle": "El corazón político del Foro",
       "title": "El corazón político: César, Senado y Rostra",
@@ -920,7 +1380,7 @@ window.TOUR_DATA = {
         "title": "De Rómulo a flores frescas hoy",
         "text": "En apenas cien metros cuadrados se condensan casi mil años de historia: desde la piedra arcaica del Lapis Niger vinculada a los orígenes míticos de Roma hasta las flores que los visitantes aún depositan hoy sobre el altar de Julio César."
       },
-      "audio": "assets/audio/parada-11.mp3",
+      "audio": "assets/audio/parada-16.mp3",
       "duration": 85,
       "cues": [
         {
@@ -971,10 +1431,10 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-12",
-      "number": 12,
+      "id": "parada-17",
+      "number": 17,
       "section": "recorrido",
-      "sectionLabel": "Panteón",
+      "sectionLabel": "Foro y Alrededores",
       "themeBadge": "Geometría e ingeniería",
       "shortTitle": "Campo de Marte y el Panteón",
       "title": "El Panteón: La esfera perfecta",
@@ -1006,7 +1466,7 @@ window.TOUR_DATA = {
         "title": "«Lo que no hicieron los bárbaros, lo hicieron los Barberini»",
         "text": "Al arrancar el bronce del pórtico del Panteón para fundirlo en el baldaquino de San Pedro y en cañones del Castel Sant'Angelo, el papa Urbano VIII Barberini provocó una de las sátiras más famosas de la historia de Roma."
       },
-      "audio": "assets/audio/parada-12.mp3",
+      "audio": "assets/audio/parada-17.mp3",
       "duration": 187,
       "cues": [
         {
@@ -1097,8 +1557,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-13",
-      "number": 13,
+      "id": "parada-18",
+      "number": 18,
       "section": "ciudad",
       "sectionLabel": "Centro Barroco",
       "themeBadge": "Barroco y arqueología",
@@ -1132,7 +1592,7 @@ window.TOUR_DATA = {
         "title": "Cómo lanzar la moneda y adónde va el dinero",
         "text": "La tradición manda lanzarla de espaldas, con la mano derecha por encima del hombro izquierdo: una moneda asegura volver a Roma. Cada año se recogen más de un millón de euros en monedas del fondo de la fuente, destinados íntegramente a proyectos sociales de Cáritas Roma."
       },
-      "audio": "assets/audio/parada-13.mp3",
+      "audio": "assets/audio/parada-18.mp3",
       "duration": 135,
       "cues": [
         {
@@ -1188,8 +1648,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-14",
-      "number": 14,
+      "id": "parada-19",
+      "number": 19,
       "section": "ciudad",
       "sectionLabel": "Centro Barroco",
       "themeBadge": "Historia, arte y anécdotas",
@@ -1223,7 +1683,7 @@ window.TOUR_DATA = {
         "title": "Un «país» en la plaza y otro en la colina",
         "text": "En el siglo XVII el entorno del Palacio de España gozaba de inmunidad territorial española: ningún guardia papal podía entrar a arrestar a alguien allí, y los romanos evitaban pasear demasiado cerca por miedo a ser reclutados a la fuerza para los ejércitos de la Corona."
       },
-      "audio": "assets/audio/parada-14.mp3",
+      "audio": "assets/audio/parada-19.mp3",
       "duration": 139,
       "cues": [
         {
@@ -1284,8 +1744,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-15",
-      "number": 15,
+      "id": "parada-20",
+      "number": 20,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Óptica, historia y arqueología",
@@ -1319,7 +1779,7 @@ window.TOUR_DATA = {
         "title": "Haz la prueba del disco blanco con tus amigos",
         "text": "Caminad entre el obelisco y cualquiera de las dos fuentes (la de Carlo Maderno al norte o la gemela de Bernini al sur) hasta encontrar la placa circular «Centro del Colonnato». Desde ese punto exacto las 284 columnas desaparecen unas detrás de otras como si el pórtico tuviera una sola fila."
       },
-      "audio": "assets/audio/parada-15.mp3",
+      "audio": "assets/audio/parada-20.mp3",
       "duration": 166,
       "cues": [
         {
@@ -1395,8 +1855,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-16",
-      "number": 16,
+      "id": "parada-21",
+      "number": 21,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Basílica · Arte y poder",
@@ -1430,7 +1890,7 @@ window.TOUR_DATA = {
         "title": "El parto escondido en los pedestales del Baldaquino",
         "text": "Si rodeas con calma las bases de mármol blanco del Baldaquino de Bernini verás ocho escudos de la familia Barberini coronados por un rostro femenino que cambia progresivamente de expresión: la tradición romana cuenta que Bernini esculpió las distintas fases del dolor de un parto hasta culminar en el rostro sereno de un recién nacido."
       },
-      "audio": "assets/audio/parada-16.mp3",
+      "audio": "assets/audio/parada-21.mp3",
       "duration": 141,
       "cues": [
         {
@@ -1496,8 +1956,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-17",
-      "number": 17,
+      "id": "parada-22",
+      "number": 22,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Basílica · Cúpula y simbolismo",
@@ -1531,7 +1991,7 @@ window.TOUR_DATA = {
         "title": "Por qué casi todos los «cuadros» de San Pedro son mosaicos",
         "text": "Si te acercas a los grandes retablos de los altares laterales descubrirás un secreto asombroso: casi ninguno es pintura al óleo. La humedad de la basílica estropeaba los lienzos, así que el Taller de Mosaico del Vaticano reprodujo las obras maestras con miles de diminutas teselas de vidrio coloreado imposibles de distinguir de la pintura a pocos metros."
       },
-      "audio": "assets/audio/parada-17.mp3",
+      "audio": "assets/audio/parada-22.mp3",
       "duration": 129,
       "cues": [
         {
@@ -1592,8 +2052,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-18",
-      "number": 18,
+      "id": "parada-23",
+      "number": 23,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Pinacoteca",
@@ -1627,7 +2087,7 @@ window.TOUR_DATA = {
         "title": "El San Jerónimo cortado y hallado en un anticuario",
         "text": "La tabla de Leonardo estuvo desaparecida durante siglos hasta que el cardenal Joseph Fesch (tío de Napoleón) halló primero el cuerpo en una tienda de Roma y años después —según la célebre historia— la cabeza recortada sirviendo de tapa en un cajón de zapatero, logrando reunir el cuadro que hoy guarda el Vaticano."
       },
-      "audio": "assets/audio/parada-18.mp3",
+      "audio": "assets/audio/parada-23.mp3",
       "duration": 118,
       "cues": [
         {
@@ -1683,8 +2143,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-19",
-      "number": 19,
+      "id": "parada-24",
+      "number": 24,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Egipto y Etruria",
@@ -1718,7 +2178,7 @@ window.TOUR_DATA = {
         "title": "Por qué los etruscos están en el ADN de Roma",
         "text": "De los etruscos heredaron los romanos el arco de medio punto, la toga, las luchas funerarias que dieron origen a los gladiadores e incluso los primeros reyes de la ciudad. Al ver el refinamiento del oro de Regolini-Galassi entiendes por qué Roma admiró e imitó a esta cultura misteriosa."
       },
-      "audio": "assets/audio/parada-19.mp3",
+      "audio": "assets/audio/parada-24.mp3",
       "duration": 112,
       "cues": [
         {
@@ -1769,8 +2229,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-20",
-      "number": 20,
+      "id": "parada-25",
+      "number": 25,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Arqueología y escultura",
@@ -1804,7 +2264,7 @@ window.TOUR_DATA = {
         "title": "La Piña de bronce de 4 metros y Dante",
         "text": "Antes de entrar al Patio Octogonal pasaréis por el Patio de la Piña: esa piña de bronce romana de casi cuatro metros era una fuente antigua junto al Panteón, trasladada en la Edad Media al atrio de San Pedro. Impresionó tanto a Dante Alighieri que la usó en la Divina Comedia para describir el tamaño de la cabeza del gigante Nemrod."
       },
-      "audio": "assets/audio/parada-20.mp3",
+      "audio": "assets/audio/parada-25.mp3",
       "duration": 128,
       "cues": [
         {
@@ -1875,8 +2335,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-21",
-      "number": 21,
+      "id": "parada-26",
+      "number": 26,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Imperio Romano",
@@ -1910,7 +2370,7 @@ window.TOUR_DATA = {
         "title": "Las estatuas romanas NO eran blancas",
         "text": "El blanco puro que asociamos con Grecia y Roma es en realidad un malentendido del tiempo: la lluvia y los siglos borraron los pigmentos. En el Augusto de Prima Porta, los científicos del Vaticano hallaron restos microscópicos de púrpura, azul egipcio, ocre y bermellón, reconstruyendo cómo brillaba a todo color."
       },
-      "audio": "assets/audio/parada-21.mp3",
+      "audio": "assets/audio/parada-26.mp3",
       "duration": 137,
       "cues": [
         {
@@ -1961,8 +2421,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-22",
-      "number": 22,
+      "id": "parada-27",
+      "number": 27,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Tapices y ciencia",
@@ -1996,7 +2456,7 @@ window.TOUR_DATA = {
         "title": "Fíjate en la losa de piedra mientras caminas",
         "text": "El secreto del tapiz de la Resurrección no es magia, sino dominio absoluto de la perspectiva renacentista tejida hilo a hilo: al caminar de izquierda a derecha, el borde horizontal del sepulcro y la mirada frontal de Cristo crean la ilusión de que toda la escena pivota contigo."
       },
-      "audio": "assets/audio/parada-22.mp3",
+      "audio": "assets/audio/parada-27.mp3",
       "duration": 119,
       "cues": [
         {
@@ -2047,8 +2507,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-23",
-      "number": 23,
+      "id": "parada-28",
+      "number": 28,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Estancias de Rafael",
@@ -2082,7 +2542,7 @@ window.TOUR_DATA = {
         "title": "El homenaje de Rafael a su rival más celoso",
         "text": "El cartón preparatorio original de La Escuela de Atenas (en Milán) muestra las escaleras centrales vacías. Cuando Bramante dejó entrar a escondidas a Rafael a ver la primera mitad de la bóveda Sixtina, Rafael quedó tan impactado que picó el yeso fresco y añadió a Miguel Ángel solitario, pintado con su propio estilo musculoso."
       },
-      "audio": "assets/audio/parada-23.mp3",
+      "audio": "assets/audio/parada-28.mp3",
       "duration": 132,
       "cues": [
         {
@@ -2148,8 +2608,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-24",
-      "number": 24,
+      "id": "parada-29",
+      "number": 29,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Sixtina y salida · Momo",
@@ -2183,7 +2643,7 @@ window.TOUR_DATA = {
         "title": "La respuesta de Pablo III y la doble hélice sin cruces",
         "text": "Cuando Biagio da Cesena suplicó al papa que lo borrara del infierno, Pablo III respondió con ironía que en el infierno no tenía jurisdicción. Y al salir, fijaos bien al bajar por la famosa escalera en espiral de Giuseppe Momo (1932): en realidad son dos hélices independientes entrelazadas como un ADN para separar subidas y bajadas."
       },
-      "audio": "assets/audio/parada-24.mp3",
+      "audio": "assets/audio/parada-29.mp3",
       "duration": 156,
       "cues": [
         {

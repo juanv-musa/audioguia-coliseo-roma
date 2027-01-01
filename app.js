@@ -7,7 +7,7 @@
   const STORAGE_DONE = "roma_audioguide_done_v1";
   const STORAGE_THEME = "roma_audioguide_theme_v1";
   const STORAGE_AUTOPLAY = "roma_audioguide_autoplay_v1";
-  const CACHE_NAME = "audioguia-roma-v6";
+  const CACHE_NAME = "audioguia-roma-v7";
 
   // State
   const state = {
@@ -181,20 +181,22 @@
   }
 
   // =========================================================================
-  // INTERACTIVE ARCHITECTURAL WALKING MAPS (COLISEO 1-8 & FORO-PANTEÓN 9-12)
+  // INTERACTIVE ARCHITECTURAL WALKING MAPS (COLISEO 1-10, FORO 11-17, CENTRO 18-19, VATICANO 20-29)
   // =========================================================================
 
   function buildColosseumSvg() {
     const colStops = STOPS.filter((s) => s.section === "coliseo");
     const coords = {
-      "parada-01": { x: 232, y: 54, label: "1. Plaza Norte", lx: 232, ly: 22, lw: 96 },
-      "parada-02": { x: 354, y: 102, label: "2. Puertas y Cómodo", lx: 446, ly: 82, lw: 128 },
-      "parada-03": { x: 324, y: 176, label: "3. Bóvedas", lx: 324, ly: 146, lw: 78 },
-      "parada-04": { x: 232, y: 182, label: "4. Hipogeo", lx: 232, ly: 214, lw: 78 },
-      "parada-05": { x: 144, y: 142, label: "5. Gradas y Velarium", lx: 100, ly: 104, lw: 122 },
-      "parada-06": { x: 232, y: 286, label: "6. Pared sur y Stern", lx: 232, ly: 256, lw: 122 },
-      "parada-07": { x: 482, y: 186, label: "7. Ludus Magnus", lx: 482, ly: 226, lw: 108 },
-      "parada-08": { x: 74, y: 256, label: "8. Coliseo hoy", lx: 78, ly: 294, lw: 96 },
+      "parada-01": { x: 258, y: 52, label: "1. Plaza Norte", lx: 258, ly: 22, lw: 94 },
+      "parada-02": { x: 380, y: 100, label: "2. Puertas y Cómodo", lx: 468, ly: 82, lw: 126 },
+      "parada-03": { x: 348, y: 168, label: "3. Bóvedas", lx: 348, ly: 140, lw: 76 },
+      "parada-04": { x: 258, y: 174, label: "4. Hipogeo", lx: 258, ly: 146, lw: 74 },
+      "parada-05": { x: 168, y: 134, label: "5. Gradas y Velarium", lx: 110, ly: 96, lw: 122 },
+      "parada-06": { x: 216, y: 224, label: "6. Naumaquias", lx: 216, ly: 250, lw: 96 },
+      "parada-07": { x: 258, y: 294, label: "7. Pared sur y Stern", lx: 258, ly: 328, lw: 120 },
+      "parada-08": { x: 492, y: 194, label: "8. Ludus Magnus", lx: 492, ly: 236, lw: 108 },
+      "parada-09": { x: 108, y: 286, label: "9. Coliseo hoy", lx: 108, ly: 324, lw: 96 },
+      "parada-10": { x: 62, y: 196, label: "10. Coloso y Arco", lx: 72, ly: 158, lw: 112 },
     };
 
     const pinsMarkup = colStops
@@ -222,14 +224,14 @@
             <text class="map-pin-text" x="${p.x}" y="${p.y}">${s.number}</text>
             <rect class="map-pin-label-bg" x="${p.lx - p.lw / 2}" y="${p.ly - 9.5}" width="${p.lw}" height="19" rx="9.5" />
             <text class="map-pin-label" x="${p.lx}" y="${p.ly}">${p.label}</text>
-            <circle class="map-pin-hit" cx="${p.x}" cy="${p.y}" r="26" />
+            <circle class="map-pin-hit" cx="${p.x}" cy="${p.y}" r="25" />
           </g>
         `;
       })
       .join("");
 
     return `
-      <svg class="colosseum-svg" viewBox="0 0 560 348" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo de las 8 paradas del Coliseo de Roma">
+      <svg class="colosseum-svg" viewBox="0 0 560 356" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo de las 10 paradas del Coliseo de Roma">
         <defs>
           <marker id="arrowTerracotta" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--accent)" />
@@ -237,86 +239,95 @@
         </defs>
 
         <!-- Subtle archaeological axis lines -->
-        <line x1="20" y1="182" x2="540" y2="182" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="3 5" />
-        <line x1="232" y1="16" x2="232" y2="334" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="3 5" />
+        <line x1="20" y1="184" x2="540" y2="184" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="3 5" />
+        <line x1="258" y1="16" x2="258" y2="342" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="3 5" />
 
         <!-- Compass Rose -->
-        <g transform="translate(524, 34)" opacity="0.72">
-          <circle cx="0" cy="0" r="14" fill="none" stroke="var(--border-strong)" stroke-width="1" />
-          <path d="M 0 -10 L 3 -2 L 0 -4 L -3 -2 Z" fill="var(--accent)" />
-          <path d="M 0 10 L 2.5 2 L 0 4 L -2.5 2 Z" fill="var(--ink-soft)" />
-          <text x="0" y="-17" text-anchor="middle" font-family="var(--font-mono)" font-size="9" font-weight="700" fill="var(--ink-muted)">N</text>
+        <g transform="translate(532, 32)" opacity="0.72">
+          <circle cx="0" cy="0" r="13" fill="none" stroke="var(--border-strong)" stroke-width="1" />
+          <path d="M 0 -9 L 2.8 -2 L 0 -3.5 L -2.8 -2 Z" fill="var(--accent)" />
+          <path d="M 0 9 L 2.2 2 L 0 3.5 L -2.2 2 Z" fill="var(--ink-soft)" />
+          <text x="0" y="-16" text-anchor="middle" font-family="var(--font-mono)" font-size="9" font-weight="700" fill="var(--ink-muted)">N</text>
         </g>
 
-        <!-- Arco de Constantino (Southwest landmark near Stop 8) -->
-        <g transform="translate(42, 204)">
-          <rect x="-16" y="-10" width="32" height="20" rx="3" fill="var(--bg-subtle)" stroke="var(--border-strong)" stroke-width="1.3" />
-          <line x1="-6" y1="-10" x2="-6" y2="10" stroke="var(--border-strong)" stroke-width="1" />
-          <line x1="6" y1="-10" x2="6" y2="10" stroke="var(--border-strong)" stroke-width="1" />
-          <text class="map-landmark-text" x="0" y="-26" text-anchor="middle" style="font-size:8.5px">Arco de</text>
-          <text class="map-landmark-text" x="0" y="-15" text-anchor="middle" style="font-size:8.5px">Constantino</text>
+        <!-- Arco de Constantino & Base del Coloso (5 árboles) near Stop 10 -->
+        <g transform="translate(50, 234)">
+          <rect x="-15" y="-9" width="30" height="18" rx="3" fill="var(--bg-subtle)" stroke="var(--border-strong)" stroke-width="1.3" />
+          <line x1="-5" y1="-9" x2="-5" y2="9" stroke="var(--border-strong)" stroke-width="1" />
+          <line x1="5" y1="-9" x2="5" y2="9" stroke="var(--border-strong)" stroke-width="1" />
+        </g>
+        <!-- Five trees marking the Colossus of Nero pedestal -->
+        <g transform="translate(96, 196)" opacity="0.82">
+          <rect x="-11" y="-11" width="22" height="22" rx="3" fill="var(--bg-subtle)" stroke="var(--olive)" stroke-width="1" stroke-dasharray="2 2" />
+          <circle cx="-6" cy="-6" r="2.2" fill="var(--olive)" />
+          <circle cx="6" cy="-6" r="2.2" fill="var(--olive)" />
+          <circle cx="-6" cy="6" r="2.2" fill="var(--olive)" />
+          <circle cx="6" cy="6" r="2.2" fill="var(--olive)" />
+          <circle cx="0" cy="0" r="2.2" fill="var(--olive)" />
         </g>
 
         <!-- Ghost footprint of missing south outer ring -->
-        <ellipse cx="232" cy="182" rx="148" ry="104" fill="none" stroke="var(--border-strong)" stroke-width="1.4" stroke-dasharray="4 4" />
+        <ellipse cx="258" cy="184" rx="144" ry="100" fill="none" stroke="var(--border-strong)" stroke-width="1.4" stroke-dasharray="4 4" />
 
         <!-- Intact North Outer Wall (thick travertine arc) -->
-        <path d="M 89 208 A 148 104 0 1 1 375 208" fill="none" stroke="var(--gold)" stroke-width="11" stroke-linecap="butt" opacity="0.28" />
-        <path d="M 89 208 A 148 104 0 1 1 375 208" fill="none" stroke="var(--ink-muted)" stroke-width="2.2" />
+        <path d="M 119 210 A 144 100 0 1 1 397 210" fill="none" stroke="var(--gold)" stroke-width="11" stroke-linecap="butt" opacity="0.28" />
+        <path d="M 119 210 A 144 100 0 1 1 397 210" fill="none" stroke="var(--ink-muted)" stroke-width="2.2" />
 
         <!-- Stern (East) & Valadier (West) iconic brick restoration buttresses -->
-        <polygon points="370,196 382,216 364,218" fill="var(--accent)" opacity="0.65" />
-        <polygon points="94,196 82,216 100,218" fill="var(--accent)" opacity="0.65" />
+        <polygon points="392,198 404,218 386,220" fill="var(--accent)" opacity="0.65" />
+        <polygon points="124,198 112,218 130,220" fill="var(--accent)" opacity="0.65" />
 
         <!-- Inner Structural Ambulatory Ring & Cavea -->
-        <ellipse cx="232" cy="182" rx="122" ry="84" fill="var(--bg-subtle)" fill-opacity="0.65" stroke="var(--border-strong)" stroke-width="1.5" />
-        <ellipse cx="232" cy="182" rx="96" ry="64" fill="none" stroke="var(--border)" stroke-width="1" stroke-dasharray="2 3" />
+        <ellipse cx="258" cy="184" rx="118" ry="80" fill="var(--bg-subtle)" fill-opacity="0.65" stroke="var(--border-strong)" stroke-width="1.5" />
+        <ellipse cx="258" cy="184" rx="92" ry="60" fill="none" stroke="var(--border)" stroke-width="1" stroke-dasharray="2 3" />
 
         <!-- Radial Vomitoria Lines -->
         <g stroke="var(--border)" stroke-width="0.9" opacity="0.8">
-          <line x1="232" y1="98" x2="232" y2="138" />
-          <line x1="232" y1="226" x2="232" y2="266" />
-          <line x1="110" y1="182" x2="164" y2="182" />
-          <line x1="300" y1="182" x2="354" y2="182" />
-          <line x1="146" y1="124" x2="182" y2="150" />
-          <line x1="318" y1="124" x2="282" y2="150" />
-          <line x1="146" y1="240" x2="182" y2="214" />
-          <line x1="318" y1="240" x2="282" y2="214" />
+          <line x1="258" y1="104" x2="258" y2="144" />
+          <line x1="258" y1="224" x2="258" y2="264" />
+          <line x1="140" y1="184" x2="194" y2="184" />
+          <line x1="322" y1="184" x2="376" y2="184" />
+          <line x1="176" y1="128" x2="210" y2="152" />
+          <line x1="340" y1="128" x2="306" y2="152" />
+          <line x1="176" y1="240" x2="210" y2="216" />
+          <line x1="340" y1="240" x2="306" y2="216" />
         </g>
 
         <!-- Arena & Exposed Underground Hypogeum Labyrinth -->
-        <ellipse cx="232" cy="182" rx="68" ry="42" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.8" />
-        <path d="M 264 145 A 68 42 0 0 1 264 219 Z" fill="var(--gold)" fill-opacity="0.22" />
+        <ellipse cx="258" cy="184" rx="64" ry="39" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.8" />
+        <path d="M 288 149 A 64 39 0 0 1 288 219 Z" fill="var(--gold)" fill-opacity="0.22" />
         <g stroke="var(--accent)" stroke-width="1.2" opacity="0.45">
-          <line x1="178" y1="168" x2="258" y2="168" />
-          <line x1="172" y1="177" x2="262" y2="177" />
-          <line x1="172" y1="187" x2="262" y2="187" />
-          <line x1="178" y1="196" x2="258" y2="196" />
+          <line x1="206" y1="171" x2="282" y2="171" />
+          <line x1="200" y1="180" x2="286" y2="180" />
+          <line x1="200" y1="189" x2="286" y2="189" />
+          <line x1="206" y1="198" x2="282" y2="198" />
         </g>
 
         <!-- Underground Tunnel to Ludus Magnus -->
-        <path d="M 354 184 L 434 186" stroke="var(--gold)" stroke-width="4" stroke-dasharray="3 4" opacity="0.65" />
-        <text class="map-landmark-text" x="406" y="172" text-anchor="middle" style="font-size:8px">Túnel</text>
+        <path d="M 376 190 L 446 194" stroke="var(--gold)" stroke-width="4" stroke-dasharray="3 4" opacity="0.65" />
+        <text class="map-landmark-text" x="418" y="178" text-anchor="middle" style="font-size:8px">Túnel</text>
 
         <!-- Ludus Magnus Excavated Mini-Arena (East / Via Labicana) -->
-        <g transform="translate(482, 186)">
-          <rect x="-46" y="-32" width="92" height="64" rx="10" fill="var(--bg-subtle)" fill-opacity="0.7" stroke="var(--border-strong)" stroke-width="1.3" stroke-dasharray="3 2" />
-          <ellipse cx="0" cy="0" rx="28" ry="17" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.3" />
-          <text class="map-landmark-text" x="0" y="-40" text-anchor="middle">Via Labicana</text>
+        <g transform="translate(492, 194)">
+          <rect x="-44" y="-30" width="88" height="60" rx="10" fill="var(--bg-subtle)" fill-opacity="0.7" stroke="var(--border-strong)" stroke-width="1.3" stroke-dasharray="3 2" />
+          <ellipse cx="0" cy="0" rx="26" ry="15" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.3" />
+          <text class="map-landmark-text" x="0" y="-38" text-anchor="middle">Via Labicana</text>
         </g>
 
         <!-- Landmark Callouts -->
-        <text class="map-landmark-text" x="128" y="62" text-anchor="middle">Fachada Norte (4 pisos)</text>
-        <text class="map-landmark-text" x="462" y="294" text-anchor="middle">Via Celio Vibenna</text>
+        <text class="map-landmark-text" x="150" y="62" text-anchor="middle">Fachada Norte (4 pisos)</text>
+        <text class="map-landmark-text" x="466" y="306" text-anchor="middle">Via Celio Vibenna</text>
 
-        <!-- Directional Walking Path (Sentido de la visita 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8) -->
-        <path class="route-flow-line" d="M 248 56 C 296 60, 326 74, 342 88" marker-end="url(#arrowTerracotta)" />
-        <path class="route-flow-line" d="M 348 118 C 342 134, 336 146, 331 159" marker-end="url(#arrowTerracotta)" />
-        <path class="route-flow-line" d="M 308 178 C 284 180, 266 181, 250 182" marker-end="url(#arrowTerracotta)" />
-        <path class="route-flow-line" d="M 216 176 C 194 166, 176 156, 160 148" marker-end="url(#arrowTerracotta)" />
-        <path class="route-flow-line" d="M 145 158 C 148 214, 176 258, 215 278" marker-end="url(#arrowTerracotta)" />
-        <path class="route-flow-line" d="M 250 284 C 350 278, 424 252, 467 202" marker-end="url(#arrowTerracotta)" />
-        <path class="route-flow-line" d="M 464 202 C 398 332, 168 346, 92 270" marker-end="url(#arrowTerracotta)" opacity="0.48" />
+        <!-- Directional Walking Path (Sentido de la visita 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10) -->
+        <path class="route-flow-line" d="M 274 54 C 322 58, 352 72, 368 86" marker-end="url(#arrowTerracotta)" />
+        <path class="route-flow-line" d="M 374 116 C 368 130, 361 142, 356 152" marker-end="url(#arrowTerracotta)" />
+        <path class="route-flow-line" d="M 332 170 C 310 172, 292 173, 276 174" marker-end="url(#arrowTerracotta)" />
+        <path class="route-flow-line" d="M 242 168 C 218 158, 200 148, 184 140" marker-end="url(#arrowTerracotta)" />
+        <path class="route-flow-line" d="M 176 149 C 186 178, 196 196, 206 210" marker-end="url(#arrowTerracotta)" />
+        <path class="route-flow-line" d="M 228 238 C 238 258, 245 270, 250 278" marker-end="url(#arrowTerracotta)" />
+        <path class="route-flow-line" d="M 276 292 C 368 286, 438 260, 478 210" marker-end="url(#arrowTerracotta)" />
+        <path class="route-flow-line" d="M 476 210 C 424 316, 212 318, 126 292" marker-end="url(#arrowTerracotta)" opacity="0.46" />
+        <path class="route-flow-line" d="M 96 274 C 80 256, 70 236, 65 214" marker-end="url(#arrowTerracotta)" />
 
         <!-- Interactive Numbered Pins -->
         ${pinsMarkup}
@@ -327,10 +338,13 @@
   function buildImperialRouteSvg() {
     const recStops = STOPS.filter((s) => s.section === "recorrido");
     const coords = {
-      "parada-09": { x: 392, y: 206, label: "9. Vía Sacra y Tito", lx: 392, ly: 239, lw: 112 },
-      "parada-10": { x: 294, y: 156, label: "10. Majencio y Vestales", lx: 334, ly: 122, lw: 132 },
-      "parada-11": { x: 196, y: 184, label: "11. Corazón del Foro", lx: 192, ly: 218, lw: 120 },
-      "parada-12": { x: 96, y: 74, label: "12. El Panteón", lx: 96, ly: 114, lw: 96 },
+      "parada-11": { x: 494, y: 270, label: "11. San Clemente", lx: 474, ly: 306, lw: 112 },
+      "parada-12": { x: 486, y: 144, label: "12. Domus Aurea", lx: 468, ly: 178, lw: 112 },
+      "parada-13": { x: 408, y: 74, label: "13. Moisés (Vincoli)", lx: 422, ly: 38, lw: 126 },
+      "parada-14": { x: 300, y: 248, label: "14. Vía Sacra y Tito", lx: 286, ly: 286, lw: 120 },
+      "parada-15": { x: 232, y: 168, label: "15. Majencio y Vestales", lx: 232, ly: 132, lw: 134 },
+      "parada-16": { x: 158, y: 218, label: "16. Corazón del Foro", lx: 148, ly: 254, lw: 122 },
+      "parada-17": { x: 82, y: 70, label: "17. El Panteón", lx: 168, ly: 70, lw: 96 },
     };
 
     const pinsMarkup = recStops
@@ -352,63 +366,71 @@
 
         return `
           <g class="${cls}" data-pin-id="${s.id}" role="button" tabindex="0" aria-label="Parada ${s.number}: ${escapeHtml(s.shortTitle)}">
-            <circle class="map-pin-pulse" cx="${p.x}" cy="${p.y}" r="15" />
-            <circle class="map-pin-shadow" cx="${p.x}" cy="${p.y + 3}" r="15.5" />
-            <circle class="map-pin-circle" cx="${p.x}" cy="${p.y}" r="15" />
+            <circle class="map-pin-pulse" cx="${p.x}" cy="${p.y}" r="14" />
+            <circle class="map-pin-shadow" cx="${p.x}" cy="${p.y + 3}" r="14.5" />
+            <circle class="map-pin-circle" cx="${p.x}" cy="${p.y}" r="14" />
             <text class="map-pin-text" x="${p.x}" y="${p.y}">${s.number}</text>
             <rect class="map-pin-label-bg" x="${p.lx - p.lw / 2}" y="${p.ly - 9.5}" width="${p.lw}" height="19" rx="9.5" />
             <text class="map-pin-label" x="${p.lx}" y="${p.ly}">${p.label}</text>
-            <circle class="map-pin-hit" cx="${p.x}" cy="${p.y}" r="28" />
+            <circle class="map-pin-hit" cx="${p.x}" cy="${p.y}" r="25" />
           </g>
         `;
       })
       .join("");
 
     return `
-      <svg class="colosseum-svg" viewBox="0 0 560 296" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo del recorrido desde el Coliseo al Foro Romano y el Panteón">
+      <svg class="colosseum-svg" viewBox="0 0 560 356" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo del entorno del Coliseo, el Foro Romano y el Panteón (paradas 11 a 17)">
         <defs>
-          <marker id="arrowImperial" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+          <marker id="arrowImperial" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--accent)" />
           </marker>
         </defs>
 
-        <!-- Zone backdrops -->
-        <rect x="148" y="98" width="298" height="162" rx="22" fill="var(--bg-subtle)" fill-opacity="0.48" stroke="var(--border)" stroke-width="1" stroke-dasharray="4 4" />
-        <text class="map-landmark-text" x="296" y="278" text-anchor="middle">Área del Foro Romano y Palatino</text>
+        <!-- Zone 1: Colosseum Surroundings (Celio, Oppio, Esquilino) -->
+        <rect x="352" y="16" width="190" height="314" rx="20" fill="var(--gold)" fill-opacity="0.06" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4" />
+        <text class="map-landmark-text" x="446" y="344" text-anchor="middle">Entorno Coliseo · Celio y Oppio</text>
 
-        <path d="M 24 20 L 252 20 L 218 130 L 24 130 Z" fill="var(--gold)" fill-opacity="0.08" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4" />
-        <text class="map-landmark-text" x="186" y="42" text-anchor="middle">Campo de Marte</text>
+        <!-- Zone 2: Roman Forum & Palatine -->
+        <rect x="122" y="114" width="214" height="216" rx="20" fill="var(--bg-subtle)" fill-opacity="0.48" stroke="var(--border)" stroke-width="1" stroke-dasharray="4 4" />
+        <text class="map-landmark-text" x="228" y="344" text-anchor="middle">Foro Romano y Palatino</text>
+
+        <!-- Zone 3: Campo de Marte (Pantheon) -->
+        <path d="M 20 16 L 236 16 L 222 106 L 20 106 Z" fill="var(--gold)" fill-opacity="0.08" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4" />
+        <text class="map-landmark-text" x="172" y="38" text-anchor="middle">Campo de Marte</text>
 
         <!-- Compass Rose -->
-        <g transform="translate(520, 40)" opacity="0.72">
-          <circle cx="0" cy="0" r="15" fill="none" stroke="var(--border-strong)" stroke-width="1" />
-          <path d="M 0 -11 L 3.2 -2 L 0 -4 L -3.2 -2 Z" fill="var(--accent)" />
-          <path d="M 0 11 L 2.5 2 L 0 4 L -2.5 2 Z" fill="var(--ink-soft)" />
-          <text x="0" y="-18" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="var(--ink-muted)">N</text>
+        <g transform="translate(534, 34)" opacity="0.72">
+          <circle cx="0" cy="0" r="12" fill="none" stroke="var(--border-strong)" stroke-width="1" />
+          <path d="M 0 -8 L 2.5 -2 L 0 -3 L -2.5 -2 Z" fill="var(--accent)" />
+          <path d="M 0 8 L 2 2 L 0 3 L -2 2 Z" fill="var(--ink-soft)" />
+          <text x="0" y="-15" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" font-weight="700" fill="var(--ink-muted)">N</text>
         </g>
 
-        <!-- Colosseum starting silhouette (Bottom-Right) -->
-        <g transform="translate(496, 214)" opacity="0.82">
-          <ellipse cx="0" cy="0" rx="34" ry="24" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="2" />
-          <ellipse cx="0" cy="0" rx="18" ry="11" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1" />
-          <text class="map-landmark-text" x="0" y="38" text-anchor="middle">Inicio: Coliseo</text>
+        <!-- Colosseum reference silhouette (Starting anchor) -->
+        <g transform="translate(404, 228)" opacity="0.84">
+          <ellipse cx="0" cy="0" rx="30" ry="20" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="2" />
+          <ellipse cx="0" cy="0" rx="16" ry="9" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1" />
+          <text class="map-landmark-text" x="0" y="33" text-anchor="middle">Coliseo</text>
         </g>
 
         <!-- Pantheon architectural circular plan (Top-Left) -->
-        <g transform="translate(96, 74)" opacity="0.82">
-          <circle cx="0" cy="0" r="30" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="2" />
-          <circle cx="0" cy="0" r="22" fill="none" stroke="var(--border-strong)" stroke-width="1" stroke-dasharray="2 2" />
-          <rect x="-14" y="-39" width="28" height="11" rx="2" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="1.3" />
+        <g transform="translate(82, 70)" opacity="0.84">
+          <circle cx="0" cy="0" r="28" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="2" />
+          <circle cx="0" cy="0" r="20" fill="none" stroke="var(--border-strong)" stroke-width="1" stroke-dasharray="2 2" />
+          <rect x="-13" y="-36" width="26" height="10" rx="2" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="1.3" />
         </g>
 
         <!-- Capitolio hill cue -->
-        <text class="map-landmark-text" x="108" y="186" text-anchor="middle">Capitolio</text>
+        <text class="map-landmark-text" x="68" y="218" text-anchor="middle">Capitolio</text>
 
-        <!-- Directional walking path Coliseo -> 9 -> 10 -> 11 -> 12 -->
-        <path class="route-flow-line" d="M 460 212 C 440 210, 426 209, 412 208" marker-end="url(#arrowImperial)" />
-        <path class="route-flow-line" d="M 378 197 C 350 181, 330 171, 312 164" marker-end="url(#arrowImperial)" />
-        <path class="route-flow-line" d="M 276 162 C 252 170, 234 176, 215 181" marker-end="url(#arrowImperial)" />
-        <path class="route-flow-line" d="M 183 170 C 148 140, 128 115, 110 92" marker-end="url(#arrowImperial)" />
+        <!-- Directional walking path: Coliseo -> 11 -> 12 -> 13 -> 14 -> 15 -> 16 -> 17 -->
+        <path class="route-flow-line" d="M 434 238 C 454 246, 466 254, 478 262" marker-end="url(#arrowImperial)" />
+        <path class="route-flow-line" d="M 494 252 C 492 218, 490 192, 488 162" marker-end="url(#arrowImperial)" />
+        <path class="route-flow-line" d="M 476 130 C 458 108, 442 94, 424 83" marker-end="url(#arrowImperial)" />
+        <path class="route-flow-line" d="M 392 84 C 350 116, 326 172, 308 230" marker-end="url(#arrowImperial)" opacity="0.72" />
+        <path class="route-flow-line" d="M 288 234 C 270 212, 256 196, 244 182" marker-end="url(#arrowImperial)" />
+        <path class="route-flow-line" d="M 216 178 C 198 188, 186 198, 174 207" marker-end="url(#arrowImperial)" />
+        <path class="route-flow-line" d="M 148 202 C 122 162, 102 128, 90 92" marker-end="url(#arrowImperial)" />
 
         <!-- Interactive Numbered Pins -->
         ${pinsMarkup}
@@ -419,8 +441,8 @@
   function buildCentroBarrocoSvg() {
     const cityStops = STOPS.filter((s) => s.section === "ciudad");
     const coords = {
-      "parada-13": { x: 356, y: 210, label: "13. Fontana di Trevi", lx: 356, ly: 248, lw: 126 },
-      "parada-14": { x: 220, y: 96, label: "14. Plaza de España", lx: 220, ly: 56, lw: 126 },
+      "parada-18": { x: 356, y: 210, label: "18. Fontana di Trevi", lx: 356, ly: 248, lw: 126 },
+      "parada-19": { x: 220, y: 96, label: "19. Plaza de España", lx: 220, ly: 56, lw: 126 },
     };
 
     const pinsMarkup = cityStops
@@ -497,7 +519,7 @@
         <text class="map-landmark-text" x="96" y="88" text-anchor="middle" style="font-size:8px">← Hacia el Tíber</text>
         <text class="map-landmark-text" x="96" y="99" text-anchor="middle" style="font-size:8px">y el Vaticano</text>
 
-        <!-- Directional walking path 13 -> 14 -->
+        <!-- Directional walking path 18 -> 19 -->
         <path class="route-flow-line" d="M 342 195 C 310 158, 272 132, 238 110" marker-end="url(#arrowCentro)" />
 
         <!-- Interactive Numbered Pins -->
@@ -509,16 +531,16 @@
   function buildVaticanSvg() {
     const vatStops = STOPS.filter((s) => s.section === "vaticano");
     const coords = {
-      "parada-15": { x: 454, y: 324, label: "15. Plaza San Pedro", lx: 454, ly: 366, lw: 126 },
-      "parada-16": { x: 318, y: 324, label: "16. Piedad y Baldaquino", lx: 318, ly: 366, lw: 134 },
-      "parada-17": { x: 190, y: 324, label: "17. Cúpula y Cátedra", lx: 178, ly: 366, lw: 126 },
-      "parada-18": { x: 98, y: 76, label: "18. Pinacoteca", lx: 98, ly: 38, lw: 98 },
-      "parada-19": { x: 226, y: 76, label: "19. Egipto y Etruria", lx: 226, ly: 38, lw: 118 },
-      "parada-20": { x: 362, y: 76, label: "20. Laocoonte", lx: 362, ly: 38, lw: 94 },
-      "parada-21": { x: 476, y: 76, label: "21. Augusto", lx: 476, ly: 38, lw: 86 },
-      "parada-22": { x: 436, y: 174, label: "22. Tapices y Mapas", lx: 436, ly: 212, lw: 122 },
-      "parada-23": { x: 284, y: 174, label: "23. Estancias Rafael", lx: 284, ly: 212, lw: 120 },
-      "parada-24": { x: 136, y: 174, label: "24. Sixtina y Momo", lx: 136, ly: 212, lw: 120 },
+      "parada-20": { x: 454, y: 324, label: "20. Plaza San Pedro", lx: 454, ly: 366, lw: 126 },
+      "parada-21": { x: 318, y: 324, label: "21. Piedad y Baldaquino", lx: 318, ly: 366, lw: 134 },
+      "parada-22": { x: 190, y: 324, label: "22. Cúpula y Cátedra", lx: 178, ly: 366, lw: 126 },
+      "parada-23": { x: 98, y: 76, label: "23. Pinacoteca", lx: 98, ly: 38, lw: 98 },
+      "parada-24": { x: 226, y: 76, label: "24. Egipto y Etruria", lx: 226, ly: 38, lw: 118 },
+      "parada-25": { x: 362, y: 76, label: "25. Laocoonte", lx: 362, ly: 38, lw: 94 },
+      "parada-26": { x: 476, y: 76, label: "26. Augusto", lx: 476, ly: 38, lw: 86 },
+      "parada-27": { x: 436, y: 174, label: "27. Tapices y Mapas", lx: 436, ly: 212, lw: 122 },
+      "parada-28": { x: 284, y: 174, label: "28. Estancias Rafael", lx: 284, ly: 212, lw: 120 },
+      "parada-29": { x: 136, y: 174, label: "29. Sixtina y Momo", lx: 136, ly: 212, lw: 120 },
     };
 
     const pinsMarkup = vatStops
@@ -553,14 +575,14 @@
       .join("");
 
     return `
-      <svg class="colosseum-svg" viewBox="0 0 560 396" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo del Vaticano: Basílica de San Pedro (15-17) y Museos Vaticanos con Capilla Sixtina (18-24)">
+      <svg class="colosseum-svg" viewBox="0 0 560 396" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo del Vaticano: Basílica de San Pedro (20-22) y Museos Vaticanos con Capilla Sixtina (23-29)">
         <defs>
           <marker id="arrowVat" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--accent)" />
           </marker>
         </defs>
 
-        <!-- Upper Zone: Museos Vaticanos & Capilla Sixtina (18 -> 24) -->
+        <!-- Upper Zone: Museos Vaticanos & Capilla Sixtina (23 -> 29) -->
         <rect x="52" y="14" width="474" height="222" rx="20" fill="var(--bg-subtle)" fill-opacity="0.44" stroke="var(--border)" stroke-width="1" stroke-dasharray="4 4" />
         <text class="map-landmark-text" x="288" y="128" text-anchor="middle">Museos Vaticanos · Salas, Galerías y Capilla Sixtina</text>
 
@@ -570,10 +592,10 @@
         <!-- Sistine Chapel highlighted box -->
         <rect x="96" y="152" width="80" height="44" rx="6" fill="var(--gold)" fill-opacity="0.16" stroke="var(--gold)" stroke-width="1.6" />
 
-        <!-- Lower Zone: St. Peter's Basilica & Bernini Colonnade (15 -> 17) -->
+        <!-- Lower Zone: St. Peter's Basilica & Bernini Colonnade (20 -> 22) -->
         <rect x="52" y="252" width="474" height="132" rx="20" fill="var(--gold)" fill-opacity="0.06" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4" />
 
-        <!-- Basilica architectural cross plan (Stops 16 & 17) -->
+        <!-- Basilica architectural cross plan (Stops 21 & 22) -->
         <g opacity="0.88">
           <rect x="150" y="300" width="222" height="48" rx="6" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="1.6" />
           <rect x="168" y="278" width="46" height="92" rx="14" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="1.5" />
@@ -581,7 +603,7 @@
           <line x1="372" y1="294" x2="372" y2="354" stroke="var(--ink-muted)" stroke-width="2.4" />
         </g>
 
-        <!-- Bernini Elliptical Colonnade (Stop 15) -->
+        <!-- Bernini Elliptical Colonnade (Stop 20) -->
         <g transform="translate(454, 324)" opacity="0.88">
           <ellipse cx="0" cy="0" rx="46" ry="34" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="2.2" />
           <ellipse cx="0" cy="0" rx="35" ry="23" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1" stroke-dasharray="2 2" />
@@ -599,7 +621,7 @@
         <!-- Perimeter walk label from Basilica to Vatican Museums entrance -->
         <text class="map-landmark-text" x="22" y="200" text-anchor="middle" transform="rotate(-90 22 200)" style="font-size:8px">Murallas · Acceso Museos</text>
 
-        <!-- Directional walking path: 15 -> 16 -> 17 -> (walls) -> 18 -> 19 -> 20 -> 21 -> 22 -> 23 -> 24 -->
+        <!-- Directional walking path: 20 -> 21 -> 22 -> (walls) -> 23 -> 24 -> 25 -> 26 -> 27 -> 28 -> 29 -->
         <path class="route-flow-line" d="M 436 324 L 336 324" marker-end="url(#arrowVat)" />
         <path class="route-flow-line" d="M 300 324 L 209 324" marker-end="url(#arrowVat)" />
         <path class="route-flow-line" d="M 172 324 C 66 324, 38 274, 38 198 C 38 122, 54 78, 79 76" marker-end="url(#arrowVat)" opacity="0.58" />
@@ -621,20 +643,20 @@
     const mode = state.filter === "all" ? selectedStop.section : state.filter;
 
     if (mode === "recorrido") {
-      mapTitle.textContent = "Plano del eje · Foro Romano y Panteón";
-      mapHint.textContent = "Del Coliseo al Panteón (9 → 12) · Toca un número y dale al play";
+      mapTitle.textContent = "Plano del eje · Foro, Entorno y Panteón";
+      mapHint.textContent = "Entorno del Coliseo (11–13) → Foro y Panteón (14–17) · Toca un número";
       mapSvgHost.innerHTML = buildImperialRouteSvg();
     } else if (mode === "ciudad") {
       mapTitle.textContent = "Plano de paseo · Centro Barroco";
-      mapHint.textContent = "Fontana di Trevi → Plaza de España (13 → 14) · Toca un número";
+      mapHint.textContent = "Fontana di Trevi → Plaza de España (18 → 19) · Toca un número";
       mapSvgHost.innerHTML = buildCentroBarrocoSvg();
     } else if (mode === "vaticano") {
       mapTitle.textContent = "Plano de visita · Ciudad del Vaticano";
-      mapHint.textContent = "San Pedro (15–17) → Museos y Sixtina (18–24) · Toca un número";
+      mapHint.textContent = "San Pedro (20–22) → Museos y Sixtina (23–29) · Toca un número";
       mapSvgHost.innerHTML = buildVaticanSvg();
     } else {
       mapTitle.textContent = "Plano de visita · El Coliseo";
-      mapHint.textContent = "Sigue el sentido de la visita (1 → 8) o toca cualquier número";
+      mapHint.textContent = "Sigue el sentido de la visita (1 → 10) o toca cualquier número";
       mapSvgHost.innerHTML = buildColosseumSvg();
     }
 
@@ -703,11 +725,11 @@
   function renderStopsList() {
     const items = getFilteredStops();
     if (state.filter === "coliseo") {
-      listHeading.textContent = "Las 8 paradas del Coliseo";
-      listMeta.textContent = "Historia, arqueología y restauración";
+      listHeading.textContent = "Las 10 paradas del Coliseo";
+      listMeta.textContent = "Historia, juegos, arqueología y entorno";
     } else if (state.filter === "recorrido") {
-      listHeading.textContent = "Foro Romano y Panteón";
-      listMeta.textContent = "Eje imperial · 4 paradas";
+      listHeading.textContent = "Foro, Entorno del Coliseo y Panteón";
+      listMeta.textContent = "Celio, Domus Aurea, Moisés, Foro y Panteón · 7 paradas";
     } else if (state.filter === "ciudad") {
       listHeading.textContent = "Centro Barroco";
       listMeta.textContent = "Trevi y Plaza de España · 2 paradas";

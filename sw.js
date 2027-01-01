@@ -1,4 +1,4 @@
-const CACHE_NAME = "audioguia-roma-v6";
+const CACHE_NAME = "audioguia-roma-v7";
 
 const CORE_ASSETS = [
   "./",
@@ -12,8 +12,13 @@ const CORE_ASSETS = [
   "./assets/img/coliseo-pasaje.jpg",
   "./assets/img/coliseo-bovedas.jpg",
   "./assets/img/coliseo-hipogeo.jpg",
+  "./assets/img/coliseo-naumaquias.jpg",
   "./assets/img/coliseo-restauracion.jpg",
   "./assets/img/coliseo-ludus.jpg",
+  "./assets/img/arco-constantino.jpg",
+  "./assets/img/san-clemente.jpg",
+  "./assets/img/domus-aurea.jpg",
+  "./assets/img/san-pietro-vincoli-moises.jpg",
   "./assets/img/foro-romano.jpg",
   "./assets/img/panteon-oculo.jpg",
   "./assets/img/fontana-trevi.jpg",
