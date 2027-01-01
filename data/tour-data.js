@@ -1,111 +1,112 @@
-// Datos generados automáticamente a partir de la Guía de visita Roma
+// Datos generados automáticamente para la Audioguía Coliseo de Roma (12 paradas)
 window.TOUR_DATA = {
   "title": "Audioguía de Roma",
   "subtitle": "Coliseo · Foro Romano · Panteón",
-  "narrator": "Voz en español · Guía de viaje",
+  "narrator": "Voz en español · Guía de viaje ampliada",
   "stops": [
     {
       "id": "parada-01",
       "number": 1,
       "section": "coliseo",
       "sectionLabel": "El Coliseo",
-      "shortTitle": "Plaza exterior y fachada",
-      "title": "En la plaza exterior (antes de entrar)",
-      "subtitle": "La máquina de propaganda de los Flavios y los órdenes clásicos",
+      "themeBadge": "Historia y arquitectura",
+      "shortTitle": "Plaza Norte y el Coloso",
+      "title": "Plaza Norte: De Nerón a los Flavios",
+      "subtitle": "La inscripción fantasma de Tito, los 100 días de juegos y los órdenes clásicos",
       "image": "assets/img/coliseo-exterior.jpg",
-      "mapPin": {
-        "x": 212,
-        "y": 44,
-        "label": "Plaza Norte"
-      },
-      "whereToStand": "En la explanada entre la fachada norte —la parte mejor conservada, de cuatro pisos— y el Arco de Constantino, donde puedas ver el alzado completo.",
+      "whereToStand": "En la explanada entre la fachada norte —la parte mejor conservada, de cuatro pisos— y el Arco de Constantino, abarcando todo el alzado.",
       "tags": [
-        "Anfiteatro Flavio",
-        "Órdenes clásicos",
-        "80 arcos",
-        "Domus Aurea"
+        "Vespasiano y Tito",
+        "Inscripción fantasma",
+        "Coloso de Nerón",
+        "80 arcos"
       ],
       "highlights": [
         {
-          "label": "Por qué está ahí",
-          "text": "Vespasiano drenó el lago artificial de la Domus Aurea de Nerón para devolver ese espacio al pueblo. Su nombre real es Anfiteatro Flavio; el apodo «Coliseo» llegó siglos después por el Coloso de Nerón, cuya base aún se aprecia en la plaza."
+          "label": "Propaganda sobre el lago de Nerón",
+          "text": "Vespasiano drenó el lago artificial de la Domus Aurea de Nerón para devolver el espacio al pueblo: «lo que Nerón os quitó, los Flavios os lo devuelven». Su nombre real es Anfiteatro Flavio; el apodo «Coliseo» llegó siglos después por el Coloso de Nerón —una estatua de bronce de más de 30 metros que el emperador Adriano llegó a trasladar usando 24 elefantes— cuya base aún se aprecia en la plaza."
         },
         {
-          "label": "Cómo leer la fachada",
-          "text": "De abajo arriba cambian los órdenes arquitectónicos: toscano o dórico en la planta baja (sensación de fuerza), jónico en el segundo piso, corintio en el tercero y pilastras planas en el cuarto nivel."
+          "label": "La «inscripción fantasma» y los 100 días",
+          "text": "En 1995 el epigrafista Géza Alföldy descifró la dedicatoria original analizando solo los agujeros de clavos de bronce de un bloque reutilizado: el edificio se financió ex manubiis, con botín de guerra (como el saqueo de Jerusalén). Tito lo inauguró en el año 80 d. C. con 100 días ininterrumpidos de espectáculos —una lectura arqueológica que hoy se sigue afinando con escaneos láser 3D."
         },
         {
-          "label": "El detalle clave",
-          "text": "Los números romanos tallados sobre los 80 arcos de la planta baja funcionaban como puertas de estadio: cada sector social sabía exactamente por qué arco entrar sin mezclarse con el resto."
+          "label": "Cómo leer la fachada y sus 80 arcos",
+          "text": "De abajo arriba cambian los órdenes arquitectónicos: toscano o dórico en la planta baja (solidez), jónico en el segundo piso, corintio en el tercero y pilastras planas en el cuarto. Los números romanos sobre los 80 arcos eran puertas de estadio para que cada grupo social entrara sin mezclarse."
         }
       ],
+      "funFact": {
+        "badge": "¿Sabías que…? · Naumaquias",
+        "title": "¿Se inundó el Coliseo para hacer batallas navales?",
+        "text": "Autores contemporáneos como Marcial y Dion Casio relataron que, en los juegos inaugurales del año 80, la arena se inundó para recrear batallas navales (naumaquias) antes de que Domiciano construyera el hipogeo subterráneo. Hoy los arqueólogos siguen estudiando el sistema hidráulico antiguo para confirmar cómo entraba y salía tal volumen de agua."
+      },
       "audio": "assets/audio/parada-01.mp3",
-      "duration": 108,
+      "duration": 128,
       "cues": [
         {
           "start": 0.1,
-          "end": 4.7,
-          "text": "Bienvenidos a la primera parada de nuestra visita al Coliseo de Roma."
+          "end": 4.75,
+          "text": "Bienvenidos a la primera parada de nuestra audioguía del Coliseo de Roma."
         },
         {
-          "start": 4.65,
-          "end": 16.16,
-          "text": "Colocaos en la explanada entre la fachada norte —la parte mejor conservada, con sus cuatro pisos completos— y el Arco de Constantino, para abarcar todo el alzado de un vistazo."
+          "start": 4.7,
+          "end": 16.39,
+          "text": "Colocaos en la explanada entre la fachada norte —la parte mejor conservada, con sus cuatro pisos completos— y el Arco de Constantino, donde podéis ver todo el alzado de un vistazo."
         },
         {
-          "start": 16.16,
-          "end": 26.56,
-          "text": "Antes de entrar, fijaos en el contraste entre lo que veis hoy y lo que era en su origen: lo que falta no se lo llevó solo el paso del tiempo, sino siglos de saqueo sistemático."
-        },
-        {
-          "start": 26.56,
-          "end": 30.15,
+          "start": 16.39,
+          "end": 20.01,
           "text": "Vespasiano no eligió este lugar por casualidad."
         },
         {
-          "start": 30.16,
-          "end": 41.55,
+          "start": 20.01,
+          "end": 31.4,
           "text": "Tras la muerte de Nerón, su gigantesco palacio privado, la Domus Aurea, ocupaba gran parte del centro de Roma, incluido un enorme lago artificial justo donde estamos mirando."
         },
         {
-          "start": 41.55,
-          "end": 50.34,
+          "start": 31.4,
+          "end": 40.19,
           "text": "Drenarlo y levantar aquí el mayor anfiteatro del mundo fue un mensaje político directo: lo que Nerón os quitó, los Flavios os lo devuelven."
         },
         {
-          "start": 50.34,
-          "end": 54.11,
+          "start": 40.19,
+          "end": 43.96,
           "text": "Por eso su verdadero nombre es Anfiteatro Flavio."
         },
         {
-          "start": 54.11,
-          "end": 66.3,
-          "text": "El apodo de Coliseo llegó siglos después, debido a una estatua colosal de bronce —el Coloso de Nerón— que se alzaba justo al lado y cuya base todavía puede apreciarse aquí, en la plaza exterior."
+          "start": 43.97,
+          "end": 60.44,
+          "text": "El apodo de Coliseo llegó siglos después, por una estatua colosal de bronce de más de treinta metros —el Coloso de Nerón— cuya base todavía se distingue en la plaza, y que décadas más tarde el emperador Adriano mandó mover de sitio tirando de ella con veinticuatro elefantes."
         },
         {
-          "start": 66.3,
-          "end": 69.89,
-          "text": "Ahora, leed la fachada de abajo hacia arriba."
+          "start": 60.44,
+          "end": 63.17,
+          "text": "Y cómo pagaron semejante obra?"
         },
         {
-          "start": 69.89,
-          "end": 86.49,
-          "text": "Veréis la famosa superposición de órdenes arquitectónicos que marcó toda la arquitectura occidental: semicolumnas toscanas o dóricas en la planta baja para transmitir solidez y fuerza; jónicas en el segundo piso; corintias en el tercero, y pilastras planas en el cuarto nivel."
+          "start": 63.18,
+          "end": 82.83,
+          "text": "Durante siglos faltó la placa dedicatoria, hasta que en mil novecientos noventa y cinco el epigrafista Géza Alföldy descifró la llamada inscripción fantasma estudiando únicamente los agujeros de clavos de bronce sobre un mármol reutilizado: leía que fue construido ex manubiis, es decir, con el botín de guerra traído de Jerusalén."
         },
         {
-          "start": 86.5,
-          "end": 93.26,
-          "text": "Y fijaos en un detalle clave sobre los arcos de la planta baja: los números romanos tallados en la piedra."
+          "start": 82.82,
+          "end": 89.55,
+          "text": "Hoy incluso se aplican escaneos láser de alta resolución sobre esa piedra para seguir afinando cada letra."
         },
         {
-          "start": 93.25,
-          "end": 97.74,
-          "text": "Los ochenta arcos numerados eran auténticas puertas de estadio."
+          "start": 89.56,
+          "end": 104.29,
+          "text": "Tito inauguró el Coliseo en el año ochenta después de Cristo con cien días seguidos de juegos —en los que cronistas como Marcial y Dion Casio aseguran que la arena llegó a inundarse para recrear batallas navales antes de que existieran los subterráneos."
         },
         {
-          "start": 97.75,
-          "end": 108.04,
-          "text": "Servían para segmentar a la sociedad romana desde la calle: cada ciudadano entraba por su arco correspondiente y subía directamente a su sector sin mezclarse con los demás."
+          "start": 104.28,
+          "end": 117.38,
+          "text": "Ahora leed la fachada de abajo hacia arriba: semicolumnas toscanas o dóricas en la planta baja para dar sensación de fuerza; jónicas en el segundo piso; corintias en el tercero y pilastras planas en el cuarto nivel."
+        },
+        {
+          "start": 117.38,
+          "end": 127.99,
+          "text": "Y fijaos en los números romanos tallados sobre los ochenta arcos de la planta baja: funcionaban como puertas de estadio para organizar el acceso de cada sector social sin mezclarse."
         }
       ]
     },
@@ -114,88 +115,74 @@ window.TOUR_DATA = {
       "number": 2,
       "section": "coliseo",
       "sectionLabel": "El Coliseo",
-      "shortTitle": "Pasillos, bóvedas y vomitoria",
-      "title": "En los pasillos y bóvedas (subiendo a las gradas)",
-      "subtitle": "La ingeniería oculta del travertino y cómo evacuar a 50.000 personas",
-      "image": "assets/img/coliseo-bovedas.jpg",
-      "mapPin": {
-        "x": 318,
-        "y": 92,
-        "label": "Ambulatorio"
-      },
-      "whereToStand": "Al cruzar los arcos de entrada y caminar por el anillo interior (ambulatorio), justo antes de asomarte a la arena.",
+      "themeBadge": "Personajes y arqueología",
+      "shortTitle": "Puertas y Pasaje de Cómodo",
+      "title": "La Puerta de la Muerte y el Pasaje de Cómodo",
+      "subtitle": "Accesos rituales sin número, un emperador gladiador y un túnel secreto reabierto",
+      "image": "assets/img/coliseo-pasaje.jpg",
+      "whereToStand": "Rodeando el perímetro exterior hacia los ejes principales (este/oeste y flanco sur), fijándote en los arcos que no llevan número romano.",
       "tags": [
-        "Travertino",
-        "Vomitoria",
-        "50.000 personas",
-        "15 minutos"
+        "Porta Triumphalis",
+        "Porta Libitinaria",
+        "Emperador Cómodo",
+        "Criptopórtico"
       ],
       "highlights": [
         {
-          "label": "Ingeniería oculta",
-          "text": "Los pilares de carga son de travertino, una piedra muy resistente, unidos originalmente mediante grapas de hierro bañadas en plomo. Los agujeros cuadrados que ves en la piedra son las marcas de cuando se robó ese metal en la Edad Media."
+          "label": "Las 4 entradas sin número",
+          "text": "De los 80 arcos de la planta baja, 76 estaban numerados para el público y 4 quedaban sin numerar en los ejes principales: el oeste era la Puerta Triunfal (por donde desfilaba el cortejo inaugural y entraban los gladiadores), el este era la Puerta Libitinaria (bautizada por Libitina, diosa de los funerales, por donde sacaban los cuerpos caídos), y los ejes norte y sur se reservaban al emperador y altos magistrados."
         },
         {
-          "label": "El truco de los vomitoria",
-          "text": "Fíjate en la inclinación de las escaleras y los pasillos radiales. Se llaman vomitoria no por la comida, sino porque «vomitaban» multitudes hacia fuera al acabar el espectáculo."
+          "label": "Cómodo, el emperador que bajaba a la arena",
+          "text": "Hijo del filósofo Marco Aurelio, Cómodo (180–192 d. C.) se creía la reencarnación de Hércules. Escandalizó al Senado bajando a combatir en el Coliseo —abatiendo fieras desde plataformas elevadas y venciendo en duelos preparados— y exigiendo sumas desorbitadas del tesoro público por cada aparición."
         },
         {
-          "label": "Flujos sin cuellos de botella",
-          "text": "Combinados con los 80 arcos de entrada, permitían mover y evacuar a cerca de 50.000 espectadores en unos 15 minutos con una precisión propia de un estadio moderno."
+          "label": "El Pasaje de Cómodo: puesta en valor",
+          "text": "Un corredor subterráneo privado revestido de mármol y estucos en bóveda permitía al emperador llegar directo a su palco sin cruzar entre la multitud. Tras una delicada restauración del Parco Archeologico del Colosseo, este pasaje secreto se ha abierto recientemente a visitas especiales."
         }
       ],
+      "funFact": {
+        "badge": "Anécdota histórica · Intento de magnicidio",
+        "title": "La emboscada en el túnel secreto",
+        "text": "Las fuentes antiguas narran que Cómodo sufrió un atentado precisamente en un pasillo estrecho y oscuro del anfiteatro, cuando un senador enviado en una conjura palaciega le gritó «¡Esto te envía el Senado!» antes de ser reducido. Aunque sobrevivió aquella vez, años después acabaría asesinado en su propio baño."
+      },
       "audio": "assets/audio/parada-02.mp3",
-      "duration": 79,
+      "duration": 94,
       "cues": [
         {
           "start": 0.1,
-          "end": 2.25,
-          "text": "Ya estamos dentro."
+          "end": 20.27,
+          "text": "Antes de sumergiros en los pasillos interiores, fijaos en un detalle que casi todos los visitantes pasan por alto: de los ochenta arcos de la planta baja, setenta y seis llevaban números romanos para el público, pero cuatro —situados exactamente en los cuatro puntos cardinales— carecían de número porque tenían un uso ritual o imperial."
         },
         {
-          "start": 2.2,
-          "end": 10.86,
-          "text": "Deteneos al cruzar los arcos y caminad con calma por este anillo interior, llamado ambulatorio, antes de asomaros todavía a la arena."
+          "start": 20.27,
+          "end": 31.17,
+          "text": "Por el extremo oeste se abría la Puerta Triunfal, la Porta Triumphalis, por donde entraban la música, el cortejo oficial y los gladiadores desfilando con sus mejores armaduras."
         },
         {
-          "start": 10.86,
-          "end": 16.0,
-          "text": "Lo que tenéis alrededor es la ingeniería oculta que sostiene todo el coloso."
+          "start": 31.17,
+          "end": 44.57,
+          "text": "En el lado opuesto, al este, estaba la siniestra Porta Libitinaria, llamada así por Libitina, la diosa romana de los funerales: por ella salían las camillas con los luchadores caídos y los cadáveres de las fieras."
         },
         {
-          "start": 16.0,
-          "end": 24.1,
-          "text": "Fijaos en los enormes pilares de carga: están construidos en travertino, una piedra caliza romana sumamente resistente."
+          "start": 44.57,
+          "end": 53.48,
+          "text": "Y en los ejes norte y sur se reservaban los accesos más exclusivos, destinados a las vestales, los magistrados y el propio emperador."
         },
         {
-          "start": 24.1,
-          "end": 31.86,
-          "text": "Para que resistieran terremotos y cargas gigantescas sin mortero, los bloques se unían con grapas de hierro bañadas en plomo."
+          "start": 53.48,
+          "end": 62.09,
+          "text": "Es aquí donde aparece uno de los personajes más excéntricos que pisaron esta arena: Cómodo, hijo del sabio emperador Marco Aurelio."
         },
         {
-          "start": 31.86,
-          "end": 44.01,
-          "text": "Si miráis de cerca los muros, veréis cientos de agujeros cuadrados repartidos por toda la piedra: son las cicatrices de la Edad Media, cuando se picaron las juntas para robar ese hierro y fundirlo de nuevo."
+          "start": 62.08,
+          "end": 80.7,
+          "text": "Obsesionado con la idea de ser la reencarnación de Hércules, Cómodo escandalizó a la aristocracia romana bajando él mismo al ruedo: abatía leones y avestruces desde pasarelas protegidas y participaba en combates amañados donde nunca corría peligro real, haciéndose pagar sumas astronómicas por cada actuación."
         },
         {
-          "start": 44.01,
-          "end": 49.88,
-          "text": "Ahora observad la inclinación de las escaleras y los pasillos radiales que suben hacia las gradas."
-        },
-        {
-          "start": 49.88,
-          "end": 52.94,
-          "text": "Estos accesos se llaman vomitoria."
-        },
-        {
-          "start": 52.94,
-          "end": 62.37,
-          "text": "Aunque hoy la palabra nos suene extraña, no tenía nada que ver con la comida: en latín significa simplemente salidas que vomitaban a la multitud hacia fuera."
-        },
-        {
-          "start": 62.37,
-          "end": 78.57,
-          "text": "Gracias a esta red de pasillos y a los ochenta arcos numerados de la planta baja, cada grupo social llegaba directamente a su anillo y, al terminar el espectáculo, todo el recinto podía evacuar a cerca de cincuenta mil personas en apenas quince minutos, sin cuellos de botella."
+          "start": 80.7,
+          "end": 94.32,
+          "text": "Para que el emperador pudiera entrar y salir de su palco sin exponerse a la multitud existía el llamado Pasaje de Cómodo: un criptopórtico subterráneo en forma de ese, decorado con mármoles y delicados relieves en estuco."
         }
       ]
     },
@@ -204,93 +191,94 @@ window.TOUR_DATA = {
       "number": 3,
       "section": "coliseo",
       "sectionLabel": "El Coliseo",
-      "shortTitle": "Hipogeo, gradas y velarium",
-      "title": "En la terraza del anillo medio (mirando al centro)",
-      "subtitle": "El laberinto subterráneo de efectos especiales y la jerarquía de Roma",
-      "image": "assets/img/coliseo-hipogeo.jpg",
-      "mapPin": {
-        "x": 212,
-        "y": 140,
-        "label": "Anillo Medio"
-      },
-      "whereToStand": "En el balcón interior del segundo nivel —la pasarela más despejada—, con la arena reconstruida a un lado y todo el subterráneo al descubierto.",
+      "themeBadge": "Ingeniería y grafitis",
+      "shortTitle": "Pasillos, bóvedas y vomitoria",
+      "title": "Pasillos, bóvedas y grafitis antiguos",
+      "subtitle": "300 toneladas de hierro robado, evacuación récord y dibujos de los espectadores",
+      "image": "assets/img/coliseo-bovedas.jpg",
+      "whereToStand": "Al cruzar los arcos de entrada y caminar por el anillo interior (ambulatorio), justo antes de asomarte a la arena.",
       "tags": [
-        "Hipogeo",
-        "Domiciano",
-        "Cavea",
-        "Velarium (240 mástiles)"
+        "Travertino",
+        "300 t de grapas",
+        "Vomitoria",
+        "Grafitis antiguos"
       ],
       "highlights": [
         {
-          "label": "El hipogeo y los efectos especiales",
-          "text": "Añadido por Domiciano poco después de la inauguración, este laberinto de ladrillo estaba oculto bajo un suelo de madera con arena. Albergaba jaulas y decenas de montacargas manuales con poleas, contrapesos y trampillas sincronizados con silbatos para hacer surgir leones, osos, bosques o barcos de golpe."
+          "label": "Ingeniería por pesos y grapas de metal",
+          "text": "Se emplearon unos 100.000 metros cúbicos de travertino de Tívoli unidos en seco con 300 toneladas de grapas de hierro bañadas en plomo (de ahí los miles de agujeros cuadrados del saqueo medieval). Para aligerar la altura, usaron travertino abajo, toba y ladrillo en niveles medios, y hormigón ligero arriba."
         },
         {
-          "label": "La jerarquía de la cavea",
-          "text": "Abajo, junto al podio, se sentaban el emperador, los senadores y las vestales en mármol. Al subir bajaba el estatus, hasta el pórtico superior de madera reservado a mujeres, esclavos y clases humildes."
+          "label": "Vomitoria: 50.000 personas en 15 minutos",
+          "text": "Las escaleras y pasillos radiales se llaman vomitoria no por la comida, sino porque «vomitaban» multitudes hacia fuera. Combinados con los 80 arcos, permitían llenar y evacuar el estadio sin cuellos de botella."
         },
         {
-          "label": "El velarium",
-          "text": "Arriba del muro intacto sobresalen las ménsulas de piedra donde encajaban 240 mástiles de madera para el gran toldo de lino, maniobrado por marineros de la flota imperial de Miseno."
+          "label": "Grafitis hechos por el público hace 1.900 años",
+          "text": "En bloques de piedra y mármol conservados en el monumento y su museo se descubrieron grafitis grabados por espectadores aburridos o entusiastas: figuras de gladiadores, escenas de caza de fieras, palmas de victoria y nombres de sus ídolos."
         }
       ],
+      "funFact": {
+        "badge": "Logística imperial · Obra en tiempo récord",
+        "title": "Levantado en menos de 10 años como una cadena de montaje",
+        "text": "Los arqueólogos detectaron sutiles variaciones de estilo entre los distintos sectores del Coliseo: la obra (70–80 d. C.) se dividió en cuatro cuadrantes independientes que avanzaban simultáneamente con equipos estandarizados, logrando terminar el mayor estadio de la Antigüedad en menos de una década."
+      },
       "audio": "assets/audio/parada-03.mp3",
       "duration": 105,
       "cues": [
         {
           "start": 0.1,
-          "end": 11.21,
-          "text": "Asomaos ahora desde el balcón interior del segundo nivel, en la pasarela más despejada, con la arena parcialmente reconstruida a un lado y todo el corazón subterráneo al descubierto."
+          "end": 2.25,
+          "text": "Ya estamos dentro."
         },
         {
-          "start": 11.21,
-          "end": 15.74,
-          "text": "Ese laberinto de muros de ladrillo que veis en el fondo es el hipogeo."
+          "start": 2.2,
+          "end": 10.79,
+          "text": "Deteneos al cruzar los arcos y caminad sin prisa por este anillo abovedado, el ambulatorio, antes de asomaros todavía a la arena."
         },
         {
-          "start": 15.74,
-          "end": 25.18,
-          "text": "En tiempos del Imperio, el público jamás lo veía: estaba completamente cubierto por una plataforma de madera tapizada de arena para absorber la sangre."
+          "start": 10.79,
+          "end": 17.0,
+          "text": "Estáis rodeados de la ingeniería oculta que mantuvo en pie el coloso durante casi dos milenios."
         },
         {
-          "start": 25.18,
-          "end": 33.07,
-          "text": "Lo mandó construir el emperador Domiciano poco después de la inauguración, y funcionaba como un auténtico backstage teatral."
+          "start": 17.0,
+          "end": 25.89,
+          "text": "Para levantar el esqueleto se trajeron desde las canteras de Tívoli cerca de cien mil metros cúbicos de travertino, una piedra caliza muy resistente."
         },
         {
-          "start": 33.07,
-          "end": 42.72,
-          "text": "Allí abajo había pasillos estrechos, jaulas y decenas de montacargas manuales movidos por poleas y contrapesos, conectados a trampillas en el suelo."
+          "start": 25.9,
+          "end": 36.54,
+          "text": "Los bloques no se pegaban solo con mortero: se cosían entre sí con unas trescientas toneladas de grapas de hierro bañadas en plomo para absorber vibraciones y terremotos."
         },
         {
-          "start": 42.72,
-          "end": 54.92,
-          "text": "Los operarios se sincronizaban mediante silbatos o señales para que leones, osos o escenografías enteras —como bosques o barcos— aparecieran de golpe en mitad de la arena para asombro del público."
+          "start": 36.53,
+          "end": 47.16,
+          "text": "Todos esos agujeros cuadrados que veis picados a lo largo de los pilares son las heridas de la Edad Media, cuando se perforó la piedra para arrancar y refundir aquel metal valiosísimo."
         },
         {
-          "start": 54.92,
-          "end": 62.6,
-          "text": "Si miráis ahora la inclinación de las gradas, la llamada cavea, veréis reflejada toda la pirámide social de Roma."
+          "start": 47.16,
+          "end": 58.55,
+          "text": "También sorprende cómo dosificaron el peso: travertino macizo en la base, toba volcánica y ladrillo en los niveles intermedios, y hormigón romano mucho más ligero en las bóvedas altas."
         },
         {
-          "start": 62.6,
-          "end": 71.23,
-          "text": "Abajo del todo, junto al muro del podio, estaban el emperador, los senadores y las sacerdotisas vestales en asientos de mármol."
+          "start": 58.55,
+          "end": 68.86,
+          "text": "Y lo más asombroso es que terminaron todo esto en menos de diez años, dividiendo el anillo en cuatro cuadrantes de obra que trabajaban en paralelo como una cadena de montaje."
         },
         {
-          "start": 71.23,
-          "end": 82.48,
-          "text": "A medida que subía la grada, bajaba el estatus, hasta llegar al último piso —el pórtico superior—, reservado a mujeres, esclavos y las clases más pobres sobre bancos de madera."
+          "start": 68.87,
+          "end": 74.47,
+          "text": "Ahora mirad la inclinación de las escaleras y pasillos radiales que suben hacia las gradas."
         },
         {
-          "start": 82.48,
-          "end": 87.4,
-          "text": "Por último, levantad la vista hacia el borde más alto del muro intacto."
+          "start": 74.47,
+          "end": 88.27,
+          "text": "Se llaman vomitoria: no tienen nada que ver con banquetes ni comida, sino con la palabra latina que describe cómo vomitaban multitudes hacia las salidas, permitiendo evacuar a cerca de cincuenta mil personas en unos quince minutos."
         },
         {
-          "start": 87.41,
-          "end": 105.03,
-          "text": "Fijaos en las pequeñas ménsulas de piedra que sobresalen en hilera: allí se encajaban doscientos cuarenta mástiles de madera que sostenían el velarium, el gigantesco toldo de lino que daba sombra al estadio, maniobrado como las velas de un barco por un destacamento de marineros de la flota imperial de Miseno."
+          "start": 88.27,
+          "end": 105.07,
+          "text": "Y un detalle humano fascinante: la arqueología ha recuperado en los bloques de piedra y mármol auténticos grafitis tallados por espectadores de hace casi dos mil años, con dibujos de gladiadores, fieras y palmas de victoria —la prueba de que la pasión de grada no ha cambiado tanto."
         }
       ]
     },
@@ -299,78 +287,84 @@ window.TOUR_DATA = {
       "number": 4,
       "section": "coliseo",
       "sectionLabel": "El Coliseo",
-      "shortTitle": "La «pared rota» (lado sur)",
-      "title": "Mirando hacia la «pared rota» (el lado sur)",
-      "subtitle": "Terremotos, cantera de la Roma renacentista y fortaleza medieval",
-      "image": "assets/img/coliseo-exterior.jpg",
-      "mapPin": {
-        "x": 212,
-        "y": 236,
-        "label": "Pared Sur"
-      },
-      "whereToStand": "Desde el mismo anillo interior mirando al sur, o al salir hacia el lado que da a Via Celio Vibenna, observando el corte limpio de la fachada.",
+      "themeBadge": "Arqueología subterránea",
+      "shortTitle": "Hipogeo, trampillas y cloacas",
+      "title": "El Hipogeo: Efectos especiales y cloacas",
+      "subtitle": "28 montacargas ocultos, robots en los desagües y huesos de perros salchicha",
+      "image": "assets/img/coliseo-hipogeo.jpg",
+      "whereToStand": "En la terraza interior del anillo medio (la pasarela más despejada), con la arena parcial a un lado y todo el laberinto subterráneo al descubierto.",
       "tags": [
-        "Terremoto 1349",
-        "Cantera oficial",
-        "Frangipani",
-        "Benedicto XIV"
+        "Domiciano",
+        "28 montacargas",
+        "Cloacas (2022)",
+        "Pasarela 2021"
       ],
       "highlights": [
         {
-          "label": "Por qué falta medio anillo",
-          "text": "El terremoto de 1349 provocó un gran derrumbe en el lado sur, pero el resto lo hizo la historia: la parte caída se convirtió durante siglos en la gran cantera oficial de Roma para palacios renacentistas, iglesias y partes de San Pedro."
+          "label": "El backstage de Domiciano",
+          "text": "Añadido poco después de la inauguración y oculto bajo un suelo de madera tapizado de arena, el hipogeo albergaba jaulas, corredores y 28 montacargas manuales con cabrestantes, contrapesos y trampillas. Sincronizados con silbatos, hacían emerger de golpe leones, osos, bosques o barcos en mitad de la arena."
         },
         {
-          "label": "Sus otras vidas",
-          "text": "En la Edad Media no era un monumento, sino una fortaleza nobiliaria de la familia Frangipani, además de acoger viviendas, talleres y hasta huertos en su interior."
+          "label": "El gran hallazgo en las cloacas (2021–2022)",
+          "text": "Con robots guiados por cable en 70 metros de desagües sellados desde el año 523 d. C., los arqueólogos recuperaron huesos de osos, leones, leopardos y hasta perros pequeños de tipo teckel (salchicha) usados en números de caza, además de 50 monedas de bronce, una moneda de plata de Marco Aurelio (171 d. C.), dados y horquillas de hueso."
         },
         {
-          "label": "Qué lo salvó",
-          "text": "Evitó la desaparición total en el siglo XVIII cuando el papa Benedicto XIV lo consagró como lugar sagrado en memoria de los mártires cristianos."
+          "label": "Arqueología experimental y puesta en valor",
+          "text": "En 2015 se reconstruyó un montacargas de madera a escala real demostrando que 4 operarios elevaban una fiera en segundos. En 2021 se abrió la gran pasarela que recorre el corazón del hipogeo, y se proyecta una futura arena ligera y reversible que proteja los restos subterráneos."
         }
       ],
+      "funFact": {
+        "badge": "Curiosidad arqueológica · Robots bajo la arena",
+        "title": "¿Perros salchicha en el Coliseo?",
+        "text": "El hallazgo de huesos de perros muy pequeños de patas cortas en las cloacas del Coliseo dio la vuelta al mundo en 2022. Los especialistas creen que participaban en cacerías escenificadas (venationes) o en números acrobáticos de entretenimiento entre combates, junto a osos y grandes felinos."
+      },
       "audio": "assets/audio/parada-04.mp3",
-      "duration": 70,
+      "duration": 115,
       "cues": [
         {
           "start": 0.1,
-          "end": 12.16,
-          "text": "En esta cuarta parada fijaos en el lado sur, ya sea desde el anillo interior o al salir hacia Via Celio Vibenna, donde el corte limpio de la fachada revela por qué al Coliseo le falta casi medio anillo exterior."
+          "end": 9.01,
+          "text": "Asomaos ahora desde el balcón del segundo nivel, con la arena parcialmente reconstruida a un lado y todo el corazón subterráneo al descubierto."
         },
         {
-          "start": 12.16,
-          "end": 16.29,
-          "text": "Mucha gente piensa que fue únicamente obra de un terremoto."
+          "start": 9.01,
+          "end": 16.88,
+          "text": "Ese laberinto de muros de ladrillo y toba es el hipogeo, añadido por el emperador Domiciano poco después de la inauguración."
         },
         {
-          "start": 16.29,
-          "end": 25.4,
-          "text": "Es cierto que el gran seísmo de mil trescientos cuarenta y nueve provocó un derrumbe enorme en este costado, sobre un terreno más blando del antiguo lago."
+          "start": 16.87,
+          "end": 26.13,
+          "text": "En tiempos del Imperio, el público jamás lo veía porque estaba tapado por una gran plataforma de madera cubierta de arena para absorber la sangre."
         },
         {
-          "start": 25.4,
-          "end": 34.48,
-          "text": "Pero la verdadera razón por la que desapareció esa piedra fue humana: durante siglos, el Coliseo se convirtió en la gran cantera oficial de Roma."
+          "start": 26.13,
+          "end": 38.45,
+          "text": "Abajo reinaba una oscuridad sofocante iluminada por lámparas de aceite, donde cientos de operarios movían veintiocho montacargas manuales con poleas y contrapesos conectados a decenas de trampillas."
         },
         {
-          "start": 34.48,
-          "end": 42.29,
-          "text": "Con su travertino ya tallado se levantaron palacios renacentistas, iglesias y hasta partes de la basílica de San Pedro."
+          "start": 38.45,
+          "end": 49.33,
+          "text": "Sincronizados mediante silbatos y marcas numéricas, lograban que leones, osos o decorados enteros —como bosques o barcos— brotaran de la nada en mitad de la arena."
         },
         {
-          "start": 42.29,
-          "end": 48.16,
-          "text": "Antes de volver a ser considerado un monumento, el edificio vivió muchas vidas distintas."
+          "start": 49.33,
+          "end": 61.73,
+          "text": "De hecho, en dos mil quince un equipo de arqueólogos e ingenieros reconstruyó uno de estos elevadores en madera y comprobó que cuatro hombres girando un cabrestante bastaban para subir una fiera en pocos segundos."
         },
         {
-          "start": 48.16,
-          "end": 58.54,
-          "text": "En la Edad Media fue transformado en fortaleza nobiliaria por la poderosa familia Frangipani, y sus bóvedas albergaron viviendas, talleres artesanos y hasta huertos."
+          "start": 61.73,
+          "end": 77.36,
+          "text": "Pero el hallazgo más sorprendente de los últimos años vino de aún más abajo: en dos mil veintiuno y dos mil veintidós, los arqueólogos introdujeron robots guiados por cable a lo largo de setenta metros de antiguas cloacas selladas desde el año quinientos veintitrés."
         },
         {
-          "start": 58.54,
-          "end": 69.84,
-          "text": "Si hoy podemos caminar por él es porque en el siglo dieciocho el papa Benedicto catorce detuvo el saqueo al consagrar el anfiteatro como lugar sagrado en memoria de los mártires cristianos."
+          "start": 77.36,
+          "end": 98.61,
+          "text": "Allí encontraron huesos de osos, leones, leopardos y —para asombro de todos— perros pequeños parecidos a los actuales perros salchicha, usados probablemente en números de caza o exhibiciones; además de cincuenta monedas de bronce, una moneda de plata conmemorativa de Marco Aurelio, dados de juego y horquillas de hueso que cayeron de las gradas."
+        },
+        {
+          "start": 98.6,
+          "end": 114.62,
+          "text": "Hoy podéis ver también la apuesta por la puesta en valor: la pasarela inaugurada en dos mil veintiuno permite recorrer por dentro este subsuelo, mientras se estudia instalar una arena ligera y reversible que devuelva la perspectiva exacta de los gladiadores sin dañar la arqueología."
         }
       ]
     },
@@ -379,86 +373,366 @@ window.TOUR_DATA = {
       "number": 5,
       "section": "coliseo",
       "sectionLabel": "El Coliseo",
-      "shortTitle": "Ludus Magnus y gladiadores",
-      "title": "Al salir, mirando hacia la izquierda (Via Labicana)",
-      "subtitle": "El cuartel secreto de gladiadores y la verdad sobre los combates",
-      "image": "assets/img/coliseo-ludus.jpg",
-      "mapPin": {
-        "x": 388,
-        "y": 144,
-        "label": "Ludus Magnus"
-      },
-      "whereToStand": "Ya en el exterior del Coliseo, frente a las ruinas excavadas a nivel inferior justo detrás de su extremo este, mirando hacia Via Labicana.",
+      "themeBadge": "Vida cotidiana y curiosidades",
+      "shortTitle": "Cavea, «snacks» y Velarium",
+      "title": "Un día en las gradas: «Snacks» y Velarium",
+      "subtitle": "Entrada gratis, aceitunas e higos, perfumes de azafrán y los marineros del toldo",
+      "image": "assets/img/coliseo-hipogeo.jpg",
+      "whereToStand": "Desde las gradas interiores mirando primero la inclinación de la cavea y después levantando la vista hacia las ménsulas de piedra en lo alto del muro intacto.",
       "tags": [
-        "Ludus Magnus",
-        "Túnel subterráneo",
-        "Deportistas de élite",
-        "Missio"
+        "Cavea",
+        "Entrada gratuita",
+        "Snacks romanos",
+        "Velarium (240 mástiles)"
       ],
       "highlights": [
         {
-          "label": "El Ludus Magnus",
-          "text": "Fue el mayor cuartel y escuela de entrenamiento de gladiadores de Roma, con su propia mini-arena ovalada. Estaba conectado con el Coliseo por un túnel subterráneo para que los luchadores no cruzaran la calle."
+          "label": "La pirámide social grabada en mármol",
+          "text": "Abajo, junto al muro del podio, se sentaban el emperador, las vestales y los senadores —muchos con sus nombres grabados directamente en los bancos de mármol, aún visibles en el museo. Cuanto más se subía, menor era el estatus, hasta el pórtico superior de madera reservado a mujeres, esclavos y clases humildes."
         },
         {
-          "label": "La realidad de los combates",
-          "text": "Al contrario que en el cine, los gladiadores eran deportistas de élite y una inversión muy cara: no morían en cada combate."
+          "label": "El programa completo de un día (¡gratis!)",
+          "text": "La entrada era gratuita (panem et circenses) y el espectáculo duraba todo el día: por la mañana cacerías de animales exóticos (venationes), al mediodía ejecuciones públicas (noxii), y por la tarde el momento estelar: los duelos de gladiadores."
         },
         {
-          "label": "Árbitros y perdón (missio)",
-          "text": "Existían árbitros estrictos en la arena y el veredicto del pulgar existía, pero muchos duelos acababan con el perdón del público o del emperador (missio) si ambos habían demostrado técnica y valor."
+          "label": "Snacks, perfumes y los 240 mástiles del Velarium",
+          "text": "Las semillas halladas en los desagües confirman que el público picoteaba aceitunas, higos, uvas, nueces, cerezas y melón. Para combatir el calor y el olor se rociaba agua perfumada con azafrán (sparsiones), mientras un destacamento de marineros de la flota imperial de Miseno maniobraba el gran toldo de lino (velarium) sobre 240 mástiles de madera."
         }
       ],
+      "funFact": {
+        "badge": "Curiosidad sensorial · Perfume de estadio",
+        "title": "Aire acondicionado con azafrán y cuartel de marineros",
+        "text": "Para refrescar a 50.000 personas bajo el sol de Roma y disimular el hedor de fieras y sangre, el estadio contaba con fuentes y rociadores de agua aromatizada con azafrán (sparsiones). Además, los marineros que tensaban las velas del velarium tenían su propio cuartel junto al Coliseo: el Castra Misenatium."
+      },
       "audio": "assets/audio/parada-05.mp3",
-      "duration": 76,
+      "duration": 119,
       "cues": [
         {
           "start": 0.1,
-          "end": 7.26,
-          "text": "Al salir del Coliseo, acercaos al extremo este y mirad hacia la izquierda, en dirección a Via Labicana."
+          "end": 8.96,
+          "text": "Quedaos un momento contemplando la enorme pendiente de las gradas, la cavea, e imaginad cómo era pasar aquí un día entero en la Roma imperial."
         },
         {
-          "start": 7.21,
-          "end": 15.95,
-          "text": "En ese foso excavado a nivel inferior tenéis los restos del Ludus Magnus, el mayor cuartel y escuela de entrenamiento de gladiadores de toda Roma."
+          "start": 8.96,
+          "end": 18.46,
+          "text": "Lo primero que sorprende es que la entrada era completamente gratuita: el espectáculo era una herramienta política del emperador para mantener contenta a la ciudad."
         },
         {
-          "start": 15.95,
-          "end": 29.97,
-          "text": "Fijaos en su pequeña arena ovalada de prácticas: estaba conectada directamente con los subterráneos del Coliseo mediante un túnel bajo tierra, de modo que los luchadores salían a combatir sin tener que cruzar la calle ni exponerse a la multitud."
+          "start": 18.46,
+          "end": 21.7,
+          "text": "Pero gratis no significaba igualitario."
         },
         {
-          "start": 29.97,
-          "end": 35.23,
-          "text": "Este lugar es perfecto para desmontar el mito cinematográfico de los gladiadores."
+          "start": 21.7,
+          "end": 37.91,
+          "text": "El Coliseo era un espejo exacto de la sociedad romana: abajo del todo, junto al muro del podio, se sentaban el emperador, las sacerdotisas vestales y los senadores, muchos de los cuales tenían su propio nombre grabado en los bancos de mármol para reservar sitio."
         },
         {
-          "start": 35.23,
-          "end": 48.71,
-          "text": "Lejos de morir en cada pelea, eran deportistas de élite, figuras célebres y una inversión carísima para sus dueños: entrenarlos, alimentarlos y mantenerlos en escuelas como el Ludus Magnus costaba una fortuna."
+          "start": 37.91,
+          "end": 51.5,
+          "text": "A medida que se subía bajaba el estatus social, pasando por caballeros y ciudadanos, hasta llegar al último piso —el pórtico superior— reservado a mujeres, esclavos y las clases más pobres sobre bancos de madera."
         },
         {
-          "start": 48.71,
-          "end": 53.49,
-          "text": "Los combates tenían reglas claras y árbitros estrictos sobre la arena."
+          "start": 51.51,
+          "end": 70.01,
+          "text": "La jornada seguía un guion fijo de sol a sol: por la mañana tenían lugar las venationes, espectaculares cacerías de fauna traída de todos los rincones del Imperio; al mediodía llegaban las ejecuciones públicas de condenados; y por la tarde, cuando el público rugía impaciente, salían por fin los gladiadores."
         },
         {
-          "start": 53.49,
-          "end": 69.78,
-          "text": "Aunque el famoso veredicto del pulgar existía, muchísimos duelos terminaban con la missio, es decir, el perdón concedido por el público o el emperador cuando ambos luchadores habían demostrado valentía y dominio técnico. Con esto completamos las cinco paradas del Coliseo."
+          "start": 70.01,
+          "end": 72.94,
+          "text": "Y qué comían durante tantas horas?"
         },
         {
-          "start": 69.78,
-          "end": 76.33,
-          "text": "Cuando queráis continuar el paseo, pasad a la segunda parte de la guía hacia el Foro Romano y el Panteón."
+          "start": 72.94,
+          "end": 85.27,
+          "text": "Las excavaciones en las cloacas nos dieron la respuesta literal: miles de huesos y semillas de aceitunas, higos, uvas, nueces, melón y cerezas, los auténticos snacks del estadio antiguo."
+        },
+        {
+          "start": 85.27,
+          "end": 94.46,
+          "text": "Además, para mitigar el calor y tapar el olor a sangre y fieras, existían sistemas que pulverizaban agua perfumada con azafrán sobre el público."
+        },
+        {
+          "start": 94.46,
+          "end": 106.78,
+          "text": "Ahora levantad la vista hasta el borde más alto del muro intacto: esas ménsulas de piedra en hilera sujetaban doscientos cuarenta mástiles de madera de los que colgaba el velarium, el gigantesco toldo de lino."
+        },
+        {
+          "start": 106.78,
+          "end": 118.97,
+          "text": "Manejar semejante entramado de cuerdas y lonas requería expertos de verdad, así que lo operaba un destacamento de marineros de la flota imperial de Miseno, alojados en un cuartel propio a pocos pasos de aquí."
         }
       ]
     },
     {
       "id": "parada-06",
       "number": 6,
+      "section": "coliseo",
+      "sectionLabel": "El Coliseo",
+      "themeBadge": "Historia y restauración",
+      "shortTitle": "Pared rota, Flora y contrafuertes",
+      "title": "La «Pared Rota», el Jardín Secreto y Stern",
+      "subtitle": "Terremoto de 1349, 420 plantas exóticas y el nacimiento de la restauración moderna",
+      "image": "assets/img/coliseo-restauracion.jpg",
+      "whereToStand": "Desde el anillo interior mirando al sur o al salir hacia Via Celio Vibenna, observando el corte limpio de la fachada y los grandes contrafuertes triangulares de ladrillo.",
+      "tags": [
+        "Terremoto 1349",
+        "420 plantas (Deakin)",
+        "Stern y Valadier",
+        "Benedicto XIV"
+      ],
+      "highlights": [
+        {
+          "label": "Cantera oficial y fortaleza de los Frangipani",
+          "text": "El terremoto de 1349 derrumbó parte del anillo sur (cimentado sobre el terreno blando del antiguo lago) y durante siglos fue la gran cantera oficial de Roma para palacios renacentistas, iglesias y partes de San Pedro. En la Edad Media sirvió como fortaleza de la familia Frangipani, viviendas, talleres, hospital y huertos."
+        },
+        {
+          "label": "El jardín botánico secreto: 420 especies",
+          "text": "El abandono creó un microclima único en sus ruinas. En 1855 el médico y botánico inglés Richard Deakin publicó «Flora of the Colosseum», catalogando 420 especies de plantas —algunas rarísimas en Europa, atribuidas en la leyenda a semillas llegadas en el pelaje y excrementos de fieras exóticas— hasta su limpieza arqueológica en 1871."
+        },
+        {
+          "label": "Stern (1807) y Valadier (1826): hitos de puesta en valor",
+          "text": "Tras consagrarlo Benedicto XIV en el siglo XVIII en memoria de los mártires cristianos, los arquitectos Raffaele Stern (extremo este) y Giuseppe Valadier (extremo oeste) construyeron los dos grandes contrafuertes de ladrillo que impidieron el colapso total —dos obras clave que fundaron los principios de la restauración arquitectónica científica."
+        }
+      ],
+      "funFact": {
+        "badge": "Puesta en valor · Dos filosofías de restauración",
+        "title": "Fíjate en la diferencia entre Stern y Valadier",
+        "text": "En el extremo este, Raffaele Stern (1806–1807) levantó una gran cuña lisa de ladrillo «congelando» los arcos inclinados tal como estaban a punto de caer. En el oeste, Giuseppe Valadier (1826) continuó el ritmo de los arcos romanos pero en ladrillo en vez de travertino, para que cualquiera distinguiera a simple vista lo original de lo restaurado."
+      },
+      "audio": "assets/audio/parada-06.mp3",
+      "duration": 126,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 9.17,
+          "text": "Fijaos ahora en el lado sur, hacia Via Celio Vibenna, donde el corte brusco de la fachada muestra que al Coliseo le falta casi medio anillo exterior."
+        },
+        {
+          "start": 9.17,
+          "end": 21.42,
+          "text": "No fue solo obra del tiempo ni de un único desastre, aunque el gran terremoto de mil trescientos cuarenta y nueve provocó un derrumbe enorme en este costado, levantado sobre suelos más blandos del antiguo lago."
+        },
+        {
+          "start": 21.42,
+          "end": 34.12,
+          "text": "El verdadero golpe lo dio la ciudad: durante siglos, la piedra caída se convirtió en la gran cantera oficial de Roma, alimentando palacios renacentistas, iglesias y partes de la basílica de San Pedro."
+        },
+        {
+          "start": 34.11,
+          "end": 49.01,
+          "text": "Antes de ser mirado como un monumento, el Coliseo tuvo vidas insospechadas: en la Edad Media la poderosa familia Frangipani lo fortificó como castillo, y bajo sus bóvedas convivieron viviendas, talleres artesanos, establos y huertos."
+        },
+        {
+          "start": 49.01,
+          "end": 54.09,
+          "text": "Incluso se transformó en uno de los jardines salvajes más célebres de Europa."
+        },
+        {
+          "start": 54.09,
+          "end": 76.53,
+          "text": "El microclima cálido y húmedo de la ruina atrajo tanta vegetación que en mil ochocientos cincuenta y cinco el médico inglés Richard Deakin catalogó nada menos que cuatrocientas veinte especies de plantas en su libro La Flora del Coliseo —algunas tan exóticas que corrió la leyenda romántica de que habían brotado de semillas atrapadas en el pelaje de las fieras africanas y asiáticas."
+        },
+        {
+          "start": 76.52,
+          "end": 83.16,
+          "text": "En mil ochocientos setenta y uno hubo que retirarlas porque sus raíces estaban abriendo grietas en la piedra."
+        },
+        {
+          "start": 83.16,
+          "end": 93.58,
+          "text": "El edificio se salvó de la desaparición definitiva en el siglo dieciocho, cuando el papa Benedicto catorce lo consagró como lugar sagrado en memoria de los mártires cristianos."
+        },
+        {
+          "start": 93.58,
+          "end": 103.01,
+          "text": "Y mirad ahora los dos extremos cortados de la fachada alta: veréis dos gigantescos refuerzos de ladrillo que son auténticos monumentos dentro del monumento."
+        },
+        {
+          "start": 103.01,
+          "end": 126.33,
+          "text": "En mil ochocientos siete, Raffaele Stern apuntaló el extremo este con una gran cuña de ladrillo, congelando los arcos tal cual estaban a punto de desplomarse; y en mil ochocientos veintiséis, Giuseppe Valadier reforzó el lado oeste replicando la silueta de los arcos romanos pero en ladrillo bien distinguible. Con aquellas dos intervenciones nació literalmente la teoría moderna de la restauración patrimonial."
+        }
+      ]
+    },
+    {
+      "id": "parada-07",
+      "number": 7,
+      "section": "coliseo",
+      "sectionLabel": "El Coliseo",
+      "themeBadge": "Personajes y mitos",
+      "shortTitle": "Gladiadores y Ludus Magnus",
+      "title": "Gladiadores reales y el Ludus Magnus",
+      "subtitle": "Prisco y Vero, el invencible Flamma, dieta de cebada y el túnel secreto",
+      "image": "assets/img/coliseo-ludus.jpg",
+      "whereToStand": "Ya en el exterior del Coliseo, frente a las ruinas excavadas a nivel inferior detrás del extremo este, mirando hacia Via Labicana.",
+      "tags": [
+        "Ludus Magnus",
+        "Prisco y Vero",
+        "Flamma (34 luchas)",
+        "Dieta hordearii"
+      ],
+      "highlights": [
+        {
+          "label": "El Ludus Magnus y su túnel subterráneo",
+          "text": "Era la mayor escuela y cuartel de gladiadores de Roma, con su propia mini-arena ovalada de entrenamiento y celdas alrededor. Un túnel subterráneo la conectaba directamente con el hipogeo del Coliseo para que los luchadores entraran sin cruzar la calle."
+        },
+        {
+          "label": "Personajes reales: Prisco, Vero y Flamma",
+          "text": "En la inauguración del año 80, Prisco y Vero lucharon tan igualados que bajaron las armas a la vez y Tito les concedió a ambos la libertad (la espada de madera rudis), inmortalizados por Marcial. Y la lápida del sirio Flamma registra 34 combates (21 victorias, 9 empates y 4 derrotas perdonadas con missio): recibió la rudis cuatro veces y su compañero Delicatus pagó su tumba."
+        },
+        {
+          "label": "La verdad de su cuerpo: atletas y dieta vegetariana",
+          "text": "Eran deportistas de élite e inversiones carísimas atendidos por médicos como Galeno, con árbitros estrictos (summa rudis) y perdón frecuente (missio). Análisis de huesos confirman que seguían una dieta casi vegetariana de cebada y legumbres (les llamaban hordearii, «comedores de cebada») acompañada de una bebida de ceniza vegetal rica en calcio para fortalecer los huesos."
+        }
+      ],
+      "funFact": {
+        "badge": "Ciencia forense · Mitos del cine",
+        "title": "Atletas «comedores de cebada» y gladiadoras",
+        "text": "Estudios antropológicos demostraron que su dieta rica en carbohidratos les daba una capa protectora de grasa subcutánea frente a cortes superficiales, mientras la bebida de ceniza vegetal reponía calcio. Además, fuentes e inscripciones confirman que también existieron mujeres gladiadoras (gladiatrices), aunque fueron poco frecuentes."
+      },
+      "audio": "assets/audio/parada-07.mp3",
+      "duration": 124,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 5.62,
+          "text": "Al salir del Coliseo, acercaos al extremo este mirando hacia Via Labicana."
+        },
+        {
+          "start": 5.57,
+          "end": 14.12,
+          "text": "En ese foso excavado bajo el nivel de la calle tenéis el Ludus Magnus, el mayor cuartel y escuela de entrenamiento de gladiadores de toda Roma."
+        },
+        {
+          "start": 14.13,
+          "end": 27.2,
+          "text": "Su pequeña arena ovalada de ensayos estaba conectada directamente con los subterráneos del Coliseo mediante un túnel bajo tierra, para que los luchadores salieran al combate sin cruzar la calle ni mezclarse con el gentío."
+        },
+        {
+          "start": 27.2,
+          "end": 33.91,
+          "text": "Este es el mejor sitio para poner nombre y rostro reales a los gladiadores y desmontar los tópicos del cine."
+        },
+        {
+          "start": 33.91,
+          "end": 45.69,
+          "text": "Lejos de ser carne de cañón que moría en cada función, eran deportistas profesionales y una inversión carísima para sus escuelas, atendidos por médicos de primer nivel como el célebre Galeno."
+        },
+        {
+          "start": 45.69,
+          "end": 59.94,
+          "text": "Los combates tenían reglas y árbitros estrictos sobre la arena, y aunque existía el gesto del pulgar, muchísimos duelos acababan con la missio: el perdón del público o del emperador cuando ambos luchadores habían mostrado técnica y coraje."
+        },
+        {
+          "start": 59.93,
+          "end": 64.82,
+          "text": "Conocemos historias extraordinarias documentadas en piedra y poesía."
+        },
+        {
+          "start": 64.83,
+          "end": 84.62,
+          "text": "En los juegos inaugurales del año ochenta, el poeta Marcial inmortalizó el duelo legendario entre Prisco y Vero: lucharon durante tanto tiempo con igual destreza que finalmente bajaron las armas a la vez, y el emperador Tito, conmovido por el rugido del público, les entregó a los dos la rudis, la espada de madera símbolo de la libertad."
+        },
+        {
+          "start": 84.62,
+          "end": 103.9,
+          "text": "Otro nombre mítico es Flamma, un luchador sirio cuya lápida —pagada por su amigo y compañero de armas Delicatus— resume una carrera asombrosa: treinta y cuatro combates, veintiuna victorias, nueve empates y cuatro derrotas de las que salió vivo gracias al perdón, llegando a recibir cuatro veces la oferta de libertad."
+        },
+        {
+          "start": 103.91,
+          "end": 123.55,
+          "text": "Y un dato que casi siempre sorprende: el análisis forense de huesos de gladiadores demostró que seguían una dieta casi vegetariana basada en cebada y legumbres —por eso en Roma les apodaban hordearii, comedores de cebada—, rematada con una bebida de ceniza vegetal riquísima en calcio para soldar fracturas y endurecer el esqueleto."
+        }
+      ]
+    },
+    {
+      "id": "parada-08",
+      "number": 8,
+      "section": "coliseo",
+      "sectionLabel": "El Coliseo",
+      "themeBadge": "Puesta en valor y siglo XXI",
+      "shortTitle": "El Coliseo hoy: ciencia y símbolo",
+      "title": "El Coliseo del siglo XXI: Ciencia y memoria",
+      "subtitle": "Limpieza no abrasiva, sensores sísmicos, derechos humanos y la profecía de Roma",
+      "image": "assets/img/coliseo-exterior.jpg",
+      "whereToStand": "Volviendo hacia la vista panorámica junto al Arco de Constantino antes de enfilar la Vía Sacra hacia el Foro Romano.",
+      "tags": [
+        "Parco del Colosseo",
+        "Restauración s. XXI",
+        "Derechos humanos",
+        "Beda el Venerable"
+      ],
+      "highlights": [
+        {
+          "label": "Restauración y ciencia preventiva",
+          "text": "La gran restauración de las fachadas (2013–2016) eliminó décadas de hollín urbano mediante agua nebulizada sin químicos abrasivos, devolviendo el tono cálido al travertino. Hoy el Parco Archeologico del Colosseo vigila el monumento con sensores de vibraciones del metro, humedad y microfisuras en tiempo real."
+        },
+        {
+          "label": "De escenario de sangre a símbolo por la vida",
+          "text": "Desde finales del siglo XX, el Coliseo cambia su iluminación nocturna a luz dorada cada vez que un país abole la pena de muerte o se conmuta una condena capital, resignificando el mayor anfiteatro del Imperio como emblema global contra la violencia."
+        },
+        {
+          "label": "La profecía de Beda el Venerable",
+          "text": "Ya en el siglo VIII circulaba la célebre frase atribuida al monje Beda el Venerable (y popularizada siglos después por Lord Byron): «Mientras siga en pie el Coliseo, seguirá en pie Roma; cuando caiga el Coliseo, caerá Roma; y cuando caiga Roma, caerá el mundo»."
+        }
+      ],
+      "funFact": {
+        "badge": "Consejo de visita · Museo del Coliseo",
+        "title": "Qué buscar en el museo del segundo nivel",
+        "text": "Si entráis al espacio expositivo del segundo anillo, no os perdáis tres tesoros de los que acabamos de hablar: el bloque original con la «inscripción fantasma» de Tito, los fragmentos de bancos de mármol con nombres de senadores tallados y los grafitis originales de cacerías y gladiadores."
+      },
+      "audio": "assets/audio/parada-08.mp3",
+      "duration": 104,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 16.69,
+          "text": "Antes de despedirnos del Anfiteatro Flavio y continuar hacia el Foro Romano, merece la pena girar la vista atrás para entender cómo se cuida y qué significa hoy este gigante de casi dos mil años. Mantener en pie el monumento más visitado de Italia es una proeza científica silenciosa."
+        },
+        {
+          "start": 16.69,
+          "end": 34.35,
+          "text": "Entre dos mil trece y dos mil dieciséis, una gran campaña de restauración limpió toda la fachada exterior utilizando únicamente agua nebulizada a baja presión, sin químicos agresivos, retirando décadas de costra negra y devolviendo al travertino ese tono dorado y cálido que veis al sol."
+        },
+        {
+          "start": 34.35,
+          "end": 52.55,
+          "text": "Hoy el Parque Arqueológico del Coliseo combina excavaciones continuas —como las del hipogeo, las cloacas o el recién reabierto Pasaje de Cómodo— con una red discreta de sensores que monitorizan en tiempo real las vibraciones del metro de Roma, los cambios de temperatura y la salud estructural de cada arco."
+        },
+        {
+          "start": 52.55,
+          "end": 57.37,
+          "text": "Pero la puesta en valor no es solo piedra y técnica: también es memoria."
+        },
+        {
+          "start": 57.37,
+          "end": 76.42,
+          "text": "Resulta emocionante pensar que el lugar donde durante siglos se celebraron combates y ejecuciones hoy se ha transformado en un símbolo internacional por la vida: cada vez que un país del mundo abole la pena de muerte o se conmuta una condena capital, la iluminación nocturna del Coliseo cambia a un resplandor dorado para celebrarlo."
+        },
+        {
+          "start": 76.42,
+          "end": 91.15,
+          "text": "Así se entiende por qué ya en el siglo octavo circulaba la célebre profecía atribuida a Beda el Venerable: mientras siga en pie el Coliseo, seguirá en pie Roma; cuando caiga el Coliseo, caerá Roma; y cuando caiga Roma, caerá el mundo."
+        },
+        {
+          "start": 91.14,
+          "end": 95.96,
+          "text": "Con esta octava parada cerramos el recorrido completo por el Coliseo."
+        },
+        {
+          "start": 95.96,
+          "end": 104.4,
+          "text": "Cuando os apetezca seguir caminando, pasad a la pestaña de Foro Romano y Panteón para continuar el viaje por el eje imperial de Roma."
+        }
+      ]
+    },
+    {
+      "id": "parada-09",
+      "number": 9,
       "section": "recorrido",
       "sectionLabel": "Foro Romano",
+      "themeBadge": "Eje Imperial",
       "shortTitle": "Vía Sacra y Arco de Tito",
       "title": "Foro Romano: Vía Sacra y Arco de Tito",
       "subtitle": "Del edificio único a una ciudad superpuesta de desfiles triunfales",
@@ -484,8 +758,13 @@ window.TOUR_DATA = {
           "text": "Levantado tras la muerte de Tito por la conquista de Jerusalén. Su relieve interior muestra a los soldados romanos cargando con la Menorá del Templo de Jerusalén: uno de los pocos testimonios visuales contemporáneos del saqueo."
         }
       ],
-      "audio": "assets/audio/parada-06.mp3",
-      "duration": 74,
+      "funFact": {
+        "badge": "Conexión con el Coliseo",
+        "title": "El mismo botín que pagó el Coliseo",
+        "text": "El relieve interior del Arco de Tito muestra en piedra el mismísimo tesoro de Jerusalén —con la gran Menorá de oro— que financió la construcción del Anfiteatro Flavio que acabáis de dejar atrás."
+      },
+      "audio": "assets/audio/parada-09.mp3",
+      "duration": 77,
       "cues": [
         {
           "start": 0.1,
@@ -524,16 +803,17 @@ window.TOUR_DATA = {
         },
         {
           "start": 68.94,
-          "end": 74.02,
-          "text": "Es uno de los poquísimos testimonios visuales contemporáneos de aquel saqueo."
+          "end": 77.17,
+          "text": "Es uno de los poquísimos testimonios visuales contemporáneos de aquel saqueo, cuyo botín ayudó precisamente a financiar el Coliseo."
         }
       ]
     },
     {
-      "id": "parada-07",
-      "number": 7,
+      "id": "parada-10",
+      "number": 10,
       "section": "recorrido",
       "sectionLabel": "Foro Romano",
+      "themeBadge": "Arquitectura y culto",
       "shortTitle": "Basílica de Majencio y Vestales",
       "title": "Basílica de Majencio y Casa de las Vestales",
       "subtitle": "Bóvedas que inspiraron San Pedro y las guardianas del fuego sagrado",
@@ -559,8 +839,13 @@ window.TOUR_DATA = {
           "text": "Las vestales gozaban de una independencia única para una mujer en Roma —no dependían de un padre ni de un marido—, a cambio de un estricto voto de castidad durante 30 años."
         }
       ],
-      "audio": "assets/audio/parada-07.mp3",
-      "duration": 72,
+      "funFact": {
+        "badge": "Vínculo con el Coliseo",
+        "title": "Asientos de honor junto al emperador",
+        "text": "Las seis sacerdotisas vestales tenían reservada su propia tribuna de mármol en primera fila del Coliseo, justo frente al palco imperial, como símbolo máximo de su prestigio en Roma."
+      },
+      "audio": "assets/audio/parada-10.mp3",
+      "duration": 75,
       "cues": [
         {
           "start": 0.1,
@@ -594,16 +879,17 @@ window.TOUR_DATA = {
         },
         {
           "start": 59.48,
-          "end": 72.31,
-          "text": "A cambio de un voto estricto de castidad durante treinta años, disfrutaban de privilegios únicos para una mujer en la antigua Roma: tenían autonomía legal y económica, y no dependían ni de un padre ni de un marido."
+          "end": 74.88,
+          "text": "A cambio de un voto estricto de castidad durante treinta años, disfrutaban de privilegios únicos para una mujer en la antigua Roma: tenían autonomía legal y económica, asientos de honor en primera fila del Coliseo, y no dependían ni de un padre ni de un marido."
         }
       ]
     },
     {
-      "id": "parada-08",
-      "number": 8,
+      "id": "parada-11",
+      "number": 11,
       "section": "recorrido",
       "sectionLabel": "Foro Romano",
+      "themeBadge": "Poder y oratoria",
       "shortTitle": "El corazón político del Foro",
       "title": "El corazón político: César, Senado y Rostra",
       "subtitle": "Del altar de Julio César a la Curia, Cicerón y la piedra de Rómulo",
@@ -629,7 +915,12 @@ window.TOUR_DATA = {
           "text": "Delante de la Curia estaba la tribuna de oradores decorada con espolones de barcos capturados (rostra), donde hablaba Cicerón y donde se expusieron su cabeza y sus manos por orden de Marco Antonio. Muy cerca, bajo mármol negro, el Lapis Niger guarda una inscripción latina del siglo VI a. C. ligada a Rómulo."
         }
       ],
-      "audio": "assets/audio/parada-08.mp3",
+      "funFact": {
+        "badge": "Huella viva · Siglo VI a. C.",
+        "title": "De Rómulo a flores frescas hoy",
+        "text": "En apenas cien metros cuadrados se condensan casi mil años de historia: desde la piedra arcaica del Lapis Niger vinculada a los orígenes míticos de Roma hasta las flores que los visitantes aún depositan hoy sobre el altar de Julio César."
+      },
+      "audio": "assets/audio/parada-11.mp3",
       "duration": 85,
       "cues": [
         {
@@ -680,10 +971,11 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-09",
-      "number": 9,
+      "id": "parada-12",
+      "number": 12,
       "section": "recorrido",
       "sectionLabel": "Panteón",
+      "themeBadge": "Geometría e ingeniería",
       "shortTitle": "Campo de Marte y el Panteón",
       "title": "El Panteón: La esfera perfecta",
       "subtitle": "1.900 años de hormigón sin armar, el óculo solar y la tumba de Rafael",
@@ -709,7 +1001,12 @@ window.TOUR_DATA = {
           "text": "El óculo abierto de casi 9 m actúa como anillo de compresión y reloj solar; el suelo abombado evacúa la lluvia por 22 agujeros. Consagrado iglesia en 609 por Bonifacio IV, sobrevivió intacto —salvo el bronce retirado por Urbano VIII Barberini («Quod non fecerunt barbari, fecerunt Barberini»). Dentro descansan Rafael Sanzio, Víctor Manuel II y Umberto I."
         }
       ],
-      "audio": "assets/audio/parada-09.mp3",
+      "funFact": {
+        "badge": "Dicho romano inmortal · Siglo XVII",
+        "title": "«Lo que no hicieron los bárbaros, lo hicieron los Barberini»",
+        "text": "Al arrancar el bronce del pórtico del Panteón para fundirlo en el baldaquino de San Pedro y en cañones del Castel Sant'Angelo, el papa Urbano VIII Barberini provocó una de las sátiras más famosas de la historia de Roma."
+      },
+      "audio": "assets/audio/parada-12.mp3",
       "duration": 187,
       "cues": [
         {

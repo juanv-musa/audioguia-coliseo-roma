@@ -87,13 +87,13 @@
       <!-- Route Section Tabs -->
       <nav class="route-tabs" role="tablist" aria-label="Tramos de la visita">
         <button class="route-tab active" role="tab" aria-selected="true" data-filter="coliseo">
-          El Coliseo <span class="tab-count">1–5</span>
+          El Coliseo <span class="tab-count">1–8</span>
         </button>
         <button class="route-tab" role="tab" aria-selected="false" data-filter="recorrido">
-          Foro y Panteón <span class="tab-count">6–9</span>
+          Foro y Panteón <span class="tab-count">9–12</span>
         </button>
         <button class="route-tab" role="tab" aria-selected="false" data-filter="all">
-          Todo <span class="tab-count">9</span>
+          Todo <span class="tab-count">12</span>
         </button>
       </nav>
 
@@ -102,7 +102,7 @@
         <div class="map-card-header">
           <div>
             <h2 id="mapTitle" class="map-card-title">Plano de visita · El Coliseo</h2>
-            <p id="mapHint" class="map-card-hint">Sigue las flechas 1 → 5 o toca cualquier número para escuchar</p>
+            <p id="mapHint" class="map-card-hint">Sigue las flechas 1 → 8 o toca cualquier número para escuchar</p>
           </div>
           <div class="map-step-nav">
             <button id="mapPrevBtn" class="map-step-btn" aria-label="Parada anterior en el plano" title="Parada anterior">
@@ -133,8 +133,8 @@
 
       <!-- Stops List -->
       <div class="section-heading-row">
-        <h2 id="listHeading" class="section-heading">Paradas del Coliseo</h2>
-        <span id="listMeta" class="section-sub">5 pistas de audio</span>
+        <h2 id="listHeading" class="section-heading">Las 8 paradas del Coliseo</h2>
+        <span id="listMeta" class="section-sub">Orden exacto de visita</span>
       </div>
       <div id="stopsList" class="stops-list"></div>
     </section>
@@ -184,7 +184,7 @@
         </div>
 
         <div class="transport-row">
-          <button id="speedBtn" class="speed-btn" aria-label="Cambiar velocidad de narración">1× </button>
+          <button id="speedBtn" class="speed-btn" aria-label="Cambiar velocidad de narración">1×</button>
 
           <div class="transport-center">
             <button id="prevTrackBtn" class="ctrl-btn" aria-label="Parada anterior" title="Parada anterior">
@@ -216,12 +216,13 @@
 
       <!-- Highlights vs Synced Transcript Tabs -->
       <div class="detail-tabs" role="tablist">
-        <button class="detail-tab active" role="tab" aria-selected="true" data-detail-tab="highlights">Claves para mirar</button>
+        <button class="detail-tab active" role="tab" aria-selected="true" data-detail-tab="highlights">Historias y claves</button>
         <button class="detail-tab" role="tab" aria-selected="false" data-detail-tab="transcript">Transcripción sincronizada</button>
       </div>
 
       <div id="highlightsPanel">
         <div id="highlightsList" class="highlights-grid"></div>
+        <div id="funFactBox" class="funfact-card hidden"></div>
         <div id="tagsList" class="tags-row"></div>
       </div>
 

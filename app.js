@@ -7,7 +7,7 @@
   const STORAGE_DONE = "roma_audioguide_done_v1";
   const STORAGE_THEME = "roma_audioguide_theme_v1";
   const STORAGE_AUTOPLAY = "roma_audioguide_autoplay_v1";
-  const CACHE_NAME = "audioguia-roma-v1";
+  const CACHE_NAME = "audioguia-roma-v2";
 
   // State
   const state = {
@@ -63,6 +63,7 @@
   const autoplayLabel = $("autoplayLabel");
   const highlightsPanel = $("highlightsPanel");
   const highlightsList = $("highlightsList");
+  const funFactBox = $("funFactBox");
   const tagsList = $("tagsList");
   const transcriptPanel = $("transcriptPanel");
   const transcriptCues = $("transcriptCues");
@@ -178,17 +179,20 @@
   }
 
   // =========================================================================
-  // INTERACTIVE ARCHITECTURAL WALKING MAPS (COLISEO 1-5 & FORO-PANTEÓN 6-9)
+  // INTERACTIVE ARCHITECTURAL WALKING MAPS (COLISEO 1-8 & FORO-PANTEÓN 9-12)
   // =========================================================================
 
   function buildColosseumSvg() {
     const colStops = STOPS.filter((s) => s.section === "coliseo");
     const coords = {
-      "parada-01": { x: 205, y: 54, label: "1. Plaza Norte", lx: 205, ly: 22, lw: 92 },
-      "parada-02": { x: 318, y: 108, label: "2. Bóvedas", lx: 368, ly: 82, lw: 76 },
-      "parada-03": { x: 215, y: 164, label: "3. Hipogeo", lx: 215, ly: 197, lw: 76 },
-      "parada-04": { x: 215, y: 264, label: "4. Pared sur", lx: 215, ly: 296, lw: 84 },
-      "parada-05": { x: 472, y: 168, label: "5. Ludus Magnus", lx: 468, ly: 205, lw: 104 },
+      "parada-01": { x: 232, y: 54, label: "1. Plaza Norte", lx: 232, ly: 22, lw: 96 },
+      "parada-02": { x: 354, y: 102, label: "2. Puertas y Cómodo", lx: 446, ly: 82, lw: 128 },
+      "parada-03": { x: 324, y: 176, label: "3. Bóvedas", lx: 324, ly: 146, lw: 78 },
+      "parada-04": { x: 232, y: 182, label: "4. Hipogeo", lx: 232, ly: 214, lw: 78 },
+      "parada-05": { x: 144, y: 142, label: "5. Gradas y Velarium", lx: 100, ly: 104, lw: 122 },
+      "parada-06": { x: 232, y: 286, label: "6. Pared sur y Stern", lx: 232, ly: 256, lw: 122 },
+      "parada-07": { x: 482, y: 186, label: "7. Ludus Magnus", lx: 482, ly: 226, lw: 108 },
+      "parada-08": { x: 74, y: 256, label: "8. Coliseo hoy", lx: 78, ly: 294, lw: 96 },
     };
 
     const pinsMarkup = colStops
@@ -210,106 +214,107 @@
 
         return `
           <g class="${cls}" data-pin-id="${s.id}" role="button" tabindex="0" aria-label="Parada ${s.number}: ${escapeHtml(s.shortTitle)}">
-            <circle class="map-pin-pulse" cx="${p.x}" cy="${p.y}" r="15" />
-            <circle class="map-pin-shadow" cx="${p.x}" cy="${p.y + 3}" r="15.5" />
-            <circle class="map-pin-circle" cx="${p.x}" cy="${p.y}" r="15" />
+            <circle class="map-pin-pulse" cx="${p.x}" cy="${p.y}" r="14" />
+            <circle class="map-pin-shadow" cx="${p.x}" cy="${p.y + 3}" r="14.5" />
+            <circle class="map-pin-circle" cx="${p.x}" cy="${p.y}" r="14" />
             <text class="map-pin-text" x="${p.x}" y="${p.y}">${s.number}</text>
             <rect class="map-pin-label-bg" x="${p.lx - p.lw / 2}" y="${p.ly - 9.5}" width="${p.lw}" height="19" rx="9.5" />
             <text class="map-pin-label" x="${p.lx}" y="${p.ly}">${p.label}</text>
-            <circle class="map-pin-hit" cx="${p.x}" cy="${p.y}" r="28" />
+            <circle class="map-pin-hit" cx="${p.x}" cy="${p.y}" r="26" />
           </g>
         `;
       })
       .join("");
 
     return `
-      <svg class="colosseum-svg" viewBox="0 0 560 324" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo de las 5 paradas del Coliseo de Roma">
+      <svg class="colosseum-svg" viewBox="0 0 560 348" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plano interactivo de las 8 paradas del Coliseo de Roma">
         <defs>
-          <marker id="arrowTerracotta" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+          <marker id="arrowTerracotta" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--accent)" />
           </marker>
         </defs>
 
-        <!-- Subtle archaeological architectural ground lines -->
-        <line x1="20" y1="30" x2="540" y2="30" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="3 5" />
-        <line x1="20" y1="164" x2="540" y2="164" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="3 5" />
-        <line x1="215" y1="14" x2="215" y2="310" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="3 5" />
+        <!-- Subtle archaeological axis lines -->
+        <line x1="20" y1="182" x2="540" y2="182" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="3 5" />
+        <line x1="232" y1="16" x2="232" y2="334" stroke="var(--border)" stroke-width="0.6" stroke-dasharray="3 5" />
 
         <!-- Compass Rose -->
-        <g transform="translate(520, 40)" opacity="0.72">
-          <circle cx="0" cy="0" r="15" fill="none" stroke="var(--border-strong)" stroke-width="1" />
-          <path d="M 0 -11 L 3.2 -2 L 0 -4 L -3.2 -2 Z" fill="var(--accent)" />
-          <path d="M 0 11 L 2.5 2 L 0 4 L -2.5 2 Z" fill="var(--ink-soft)" />
-          <text x="0" y="-18" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="var(--ink-muted)">N</text>
+        <g transform="translate(524, 34)" opacity="0.72">
+          <circle cx="0" cy="0" r="14" fill="none" stroke="var(--border-strong)" stroke-width="1" />
+          <path d="M 0 -10 L 3 -2 L 0 -4 L -3 -2 Z" fill="var(--accent)" />
+          <path d="M 0 10 L 2.5 2 L 0 4 L -2.5 2 Z" fill="var(--ink-soft)" />
+          <text x="0" y="-17" text-anchor="middle" font-family="var(--font-mono)" font-size="9" font-weight="700" fill="var(--ink-muted)">N</text>
         </g>
 
-        <!-- Arco de Constantino (West / Top-Left landmark) -->
-        <g transform="translate(46, 80)">
-          <rect x="-18" y="-12" width="36" height="24" rx="3" fill="var(--bg-subtle)" stroke="var(--border-strong)" stroke-width="1.3" />
-          <line x1="-8" y1="-12" x2="-8" y2="12" stroke="var(--border-strong)" stroke-width="1" />
-          <line x1="8" y1="-12" x2="8" y2="12" stroke="var(--border-strong)" stroke-width="1" />
-          <text class="map-landmark-text" x="0" y="25" text-anchor="middle">Arco de</text>
-          <text class="map-landmark-text" x="0" y="36" text-anchor="middle">Constantino</text>
+        <!-- Arco de Constantino (Southwest landmark near Stop 8) -->
+        <g transform="translate(42, 204)">
+          <rect x="-16" y="-10" width="32" height="20" rx="3" fill="var(--bg-subtle)" stroke="var(--border-strong)" stroke-width="1.3" />
+          <line x1="-6" y1="-10" x2="-6" y2="10" stroke="var(--border-strong)" stroke-width="1" />
+          <line x1="6" y1="-10" x2="6" y2="10" stroke="var(--border-strong)" stroke-width="1" />
+          <text class="map-landmark-text" x="0" y="-26" text-anchor="middle" style="font-size:8.5px">Arco de</text>
+          <text class="map-landmark-text" x="0" y="-15" text-anchor="middle" style="font-size:8.5px">Constantino</text>
         </g>
 
-        <!-- Colosseum Outer Shell (Intact North 4-story ring vs Broken South wall) -->
         <!-- Ghost footprint of missing south outer ring -->
-        <ellipse cx="215" cy="164" rx="146" ry="104" fill="none" stroke="var(--border-strong)" stroke-width="1.4" stroke-dasharray="4 4" />
+        <ellipse cx="232" cy="182" rx="148" ry="104" fill="none" stroke="var(--border-strong)" stroke-width="1.4" stroke-dasharray="4 4" />
 
         <!-- Intact North Outer Wall (thick travertine arc) -->
-        <path d="M 74 190 A 146 104 0 1 1 356 190" fill="none" stroke="var(--gold)" stroke-width="11" stroke-linecap="butt" opacity="0.28" />
-        <path d="M 74 190 A 146 104 0 1 1 356 190" fill="none" stroke="var(--ink-muted)" stroke-width="2.2" />
+        <path d="M 89 208 A 148 104 0 1 1 375 208" fill="none" stroke="var(--gold)" stroke-width="11" stroke-linecap="butt" opacity="0.28" />
+        <path d="M 89 208 A 148 104 0 1 1 375 208" fill="none" stroke="var(--ink-muted)" stroke-width="2.2" />
+
+        <!-- Stern (East) & Valadier (West) iconic brick restoration buttresses -->
+        <polygon points="370,196 382,216 364,218" fill="var(--accent)" opacity="0.65" />
+        <polygon points="94,196 82,216 100,218" fill="var(--accent)" opacity="0.65" />
 
         <!-- Inner Structural Ambulatory Ring & Cavea -->
-        <ellipse cx="215" cy="164" rx="122" ry="84" fill="var(--bg-subtle)" fill-opacity="0.65" stroke="var(--border-strong)" stroke-width="1.5" />
-        <ellipse cx="215" cy="164" rx="96" ry="64" fill="none" stroke="var(--border)" stroke-width="1" stroke-dasharray="2 3" />
+        <ellipse cx="232" cy="182" rx="122" ry="84" fill="var(--bg-subtle)" fill-opacity="0.65" stroke="var(--border-strong)" stroke-width="1.5" />
+        <ellipse cx="232" cy="182" rx="96" ry="64" fill="none" stroke="var(--border)" stroke-width="1" stroke-dasharray="2 3" />
 
         <!-- Radial Vomitoria Lines -->
         <g stroke="var(--border)" stroke-width="0.9" opacity="0.8">
-          <line x1="215" y1="80" x2="215" y2="118" />
-          <line x1="215" y1="210" x2="215" y2="248" />
-          <line x1="93" y1="164" x2="145" y2="164" />
-          <line x1="285" y1="164" x2="337" y2="164" />
-          <line x1="129" y1="105" x2="166" y2="132" />
-          <line x1="301" y1="105" x2="264" y2="132" />
-          <line x1="129" y1="223" x2="166" y2="196" />
-          <line x1="301" y1="223" x2="264" y2="196" />
+          <line x1="232" y1="98" x2="232" y2="138" />
+          <line x1="232" y1="226" x2="232" y2="266" />
+          <line x1="110" y1="182" x2="164" y2="182" />
+          <line x1="300" y1="182" x2="354" y2="182" />
+          <line x1="146" y1="124" x2="182" y2="150" />
+          <line x1="318" y1="124" x2="282" y2="150" />
+          <line x1="146" y1="240" x2="182" y2="214" />
+          <line x1="318" y1="240" x2="282" y2="214" />
         </g>
 
         <!-- Arena & Exposed Underground Hypogeum Labyrinth -->
-        <ellipse cx="215" cy="164" rx="70" ry="44" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.8" />
-        <!-- Reconstructed wooden arena sector (east side) -->
-        <path d="M 248 125 A 70 44 0 0 1 248 203 Z" fill="var(--gold)" fill-opacity="0.22" />
-        <!-- Hypogeum brick labyrinth ribs -->
+        <ellipse cx="232" cy="182" rx="68" ry="42" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.8" />
+        <path d="M 264 145 A 68 42 0 0 1 264 219 Z" fill="var(--gold)" fill-opacity="0.22" />
         <g stroke="var(--accent)" stroke-width="1.2" opacity="0.45">
-          <line x1="160" y1="150" x2="242" y2="150" />
-          <line x1="154" y1="159" x2="246" y2="159" />
-          <line x1="154" y1="169" x2="246" y2="169" />
-          <line x1="160" y1="178" x2="242" y2="178" />
+          <line x1="178" y1="168" x2="258" y2="168" />
+          <line x1="172" y1="177" x2="262" y2="177" />
+          <line x1="172" y1="187" x2="262" y2="187" />
+          <line x1="178" y1="196" x2="258" y2="196" />
         </g>
 
         <!-- Underground Tunnel to Ludus Magnus -->
-        <path d="M 337 164 L 424 166" stroke="var(--gold)" stroke-width="4" stroke-dasharray="3 4" opacity="0.65" />
-        <text class="map-landmark-text" x="382" y="154" text-anchor="middle" style="font-size:8px">Túnel</text>
+        <path d="M 354 184 L 434 186" stroke="var(--gold)" stroke-width="4" stroke-dasharray="3 4" opacity="0.65" />
+        <text class="map-landmark-text" x="406" y="172" text-anchor="middle" style="font-size:8px">Túnel</text>
 
         <!-- Ludus Magnus Excavated Mini-Arena (East / Via Labicana) -->
-        <g transform="translate(472, 168)">
-          <rect x="-48" y="-34" width="96" height="68" rx="10" fill="var(--bg-subtle)" fill-opacity="0.7" stroke="var(--border-strong)" stroke-width="1.3" stroke-dasharray="3 2" />
-          <ellipse cx="0" cy="0" rx="30" ry="18" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.3" />
-          <text class="map-landmark-text" x="0" y="-42" text-anchor="middle">Via Labicana</text>
+        <g transform="translate(482, 186)">
+          <rect x="-46" y="-32" width="92" height="64" rx="10" fill="var(--bg-subtle)" fill-opacity="0.7" stroke="var(--border-strong)" stroke-width="1.3" stroke-dasharray="3 2" />
+          <ellipse cx="0" cy="0" rx="28" ry="17" fill="var(--bg-elevated)" stroke="var(--gold)" stroke-width="1.3" />
+          <text class="map-landmark-text" x="0" y="-40" text-anchor="middle">Via Labicana</text>
         </g>
 
         <!-- Landmark Callouts -->
-        <text class="map-landmark-text" x="112" y="54" text-anchor="middle">Fachada Norte</text>
-        <text class="map-landmark-text" x="112" y="65" text-anchor="middle">(4 pisos)</text>
-        <text class="map-landmark-text" x="98" y="274" text-anchor="middle">Via Celio Vibenna</text>
-        <text class="map-landmark-text" x="334" y="272" text-anchor="middle">Anillo exterior caído</text>
+        <text class="map-landmark-text" x="128" y="62" text-anchor="middle">Fachada Norte (4 pisos)</text>
+        <text class="map-landmark-text" x="462" y="294" text-anchor="middle">Via Celio Vibenna</text>
 
-        <!-- Directional Walking Path (Sentido de la visita 1 -> 2 -> 3 -> 4 -> 5) -->
-        <path class="route-flow-line" d="M 222 57 C 276 62, 304 78, 312 92" marker-end="url(#arrowTerracotta)" />
-        <path class="route-flow-line" d="M 304 119 C 280 138, 256 150, 234 159" marker-end="url(#arrowTerracotta)" />
-        <path class="route-flow-line" d="M 215 182 C 215 208, 215 224, 215 245" marker-end="url(#arrowTerracotta)" />
-        <path class="route-flow-line" d="M 233 262 C 330 256, 408 232, 456 186" marker-end="url(#arrowTerracotta)" />
+        <!-- Directional Walking Path (Sentido de la visita 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8) -->
+        <path class="route-flow-line" d="M 248 56 C 296 60, 326 74, 342 88" marker-end="url(#arrowTerracotta)" />
+        <path class="route-flow-line" d="M 348 118 C 342 134, 336 146, 331 159" marker-end="url(#arrowTerracotta)" />
+        <path class="route-flow-line" d="M 308 178 C 284 180, 266 181, 250 182" marker-end="url(#arrowTerracotta)" />
+        <path class="route-flow-line" d="M 216 176 C 194 166, 176 156, 160 148" marker-end="url(#arrowTerracotta)" />
+        <path class="route-flow-line" d="M 145 158 C 148 214, 176 258, 215 278" marker-end="url(#arrowTerracotta)" />
+        <path class="route-flow-line" d="M 250 284 C 350 278, 424 252, 467 202" marker-end="url(#arrowTerracotta)" />
+        <path class="route-flow-line" d="M 464 202 C 398 332, 168 346, 92 270" marker-end="url(#arrowTerracotta)" opacity="0.48" />
 
         <!-- Interactive Numbered Pins -->
         ${pinsMarkup}
@@ -320,10 +325,10 @@
   function buildImperialRouteSvg() {
     const recStops = STOPS.filter((s) => s.section === "recorrido");
     const coords = {
-      "parada-06": { x: 392, y: 206, label: "6. Vía Sacra y Tito", lx: 392, ly: 239, lw: 112 },
-      "parada-07": { x: 294, y: 156, label: "7. Majencio y Vestales", lx: 334, ly: 122, lw: 128 },
-      "parada-08": { x: 196, y: 184, label: "8. Corazón del Foro", lx: 192, ly: 218, lw: 114 },
-      "parada-09": { x: 96, y: 74, label: "9. El Panteón", lx: 96, ly: 114, lw: 92 },
+      "parada-09": { x: 392, y: 206, label: "9. Vía Sacra y Tito", lx: 392, ly: 239, lw: 112 },
+      "parada-10": { x: 294, y: 156, label: "10. Majencio y Vestales", lx: 334, ly: 122, lw: 132 },
+      "parada-11": { x: 196, y: 184, label: "11. Corazón del Foro", lx: 192, ly: 218, lw: 120 },
+      "parada-12": { x: 96, y: 74, label: "12. El Panteón", lx: 96, ly: 114, lw: 96 },
     };
 
     const pinsMarkup = recStops
@@ -397,7 +402,7 @@
         <!-- Capitolio hill cue -->
         <text class="map-landmark-text" x="108" y="186" text-anchor="middle">Capitolio</text>
 
-        <!-- Directional walking path Coliseo -> 6 -> 7 -> 8 -> 9 -->
+        <!-- Directional walking path Coliseo -> 9 -> 10 -> 11 -> 12 -->
         <path class="route-flow-line" d="M 460 212 C 440 210, 426 209, 412 208" marker-end="url(#arrowImperial)" />
         <path class="route-flow-line" d="M 378 197 C 350 181, 330 171, 312 164" marker-end="url(#arrowImperial)" />
         <path class="route-flow-line" d="M 276 162 C 252 170, 234 176, 215 181" marker-end="url(#arrowImperial)" />
@@ -417,11 +422,11 @@
 
     if (showImperial) {
       mapTitle.textContent = "Plano del eje · Foro Romano y Panteón";
-      mapHint.textContent = "Del Coliseo al Panteón (6 → 9) · Toca un número y dale al play";
+      mapHint.textContent = "Del Coliseo al Panteón (9 → 12) · Toca un número y dale al play";
       mapSvgHost.innerHTML = buildImperialRouteSvg();
     } else {
       mapTitle.textContent = "Plano de visita · El Coliseo";
-      mapHint.textContent = "Sigue el sentido de la visita (1 → 5) o toca cualquier número";
+      mapHint.textContent = "Sigue el sentido de la visita (1 → 8) o toca cualquier número";
       mapSvgHost.innerHTML = buildColosseumSvg();
     }
 
@@ -462,9 +467,9 @@
         <img class="map-dock-thumb" src="${stop.image}" alt="${escapeHtml(stop.shortTitle)}" />
         <div class="map-dock-info">
           <div class="map-dock-kicker">
-            <span>Parada ${stop.number} · ${escapeHtml(stop.sectionLabel)}</span>
-            <span>· ${formatTime(stop.duration)}</span>
-            ${isDone ? '<span style="color:var(--olive)">· ✓ Escuchada</span>' : ""}
+            <span>Parada ${stop.number} · ${escapeHtml(stop.themeBadge || stop.sectionLabel)}</span>
+            <span style="white-space:nowrap">· ${formatTime(stop.duration)}</span>
+            ${isDone ? '<span style="color:var(--olive);white-space:nowrap">· ✓</span>' : ""}
           </div>
           <h3 class="map-dock-title">${escapeHtml(stop.title)}</h3>
         </div>
@@ -475,7 +480,7 @@
           <svg viewBox="0 0 24 24" fill="currentColor">${playIcon}</svg>
           <span>${playLabel}</span>
         </button>
-        <button id="dockOpenBtn" class="btn-secondary">Ver guía y texto</button>
+        <button id="dockOpenBtn" class="btn-secondary">Ver historias</button>
       </div>
     `;
 
@@ -490,14 +495,14 @@
   function renderStopsList() {
     const items = getFilteredStops();
     if (state.filter === "coliseo") {
-      listHeading.textContent = "Las 5 paradas del Coliseo";
-      listMeta.textContent = "Orden exacto de visita";
+      listHeading.textContent = "Las 8 paradas del Coliseo";
+      listMeta.textContent = "Historia, arqueología y restauración";
     } else if (state.filter === "recorrido") {
       listHeading.textContent = "Foro Romano y Panteón";
       listMeta.textContent = "Continuación · 4 paradas";
     } else {
       listHeading.textContent = "Recorrido completo de Roma";
-      listMeta.textContent = "9 paradas narradas";
+      listMeta.textContent = "12 paradas narradas";
     }
 
     stopsList.innerHTML = items
@@ -513,7 +518,7 @@
             </div>
             <div class="stop-info">
               <div class="stop-meta-line">
-                <span>${escapeHtml(stop.sectionLabel)}</span>
+                <span>${escapeHtml(stop.themeBadge || stop.sectionLabel)}</span>
                 <span class="dur">${formatTime(stop.duration)}</span>
                 ${isDone ? '<span class="stop-done-pill">✓ Escuchada</span>' : ""}
               </div>
@@ -564,7 +569,7 @@
 
     detailImg.src = stop.image;
     detailImg.alt = stop.shortTitle;
-    detailKicker.textContent = `Parada ${String(stop.number).padStart(2, "0")} de ${STOPS.length} · ${stop.sectionLabel}`;
+    detailKicker.textContent = `Parada ${String(stop.number).padStart(2, "0")} de ${STOPS.length} · ${stop.themeBadge || stop.sectionLabel}`;
     detailTitle.textContent = stop.title;
     detailSubtitle.textContent = stop.subtitle;
     detailWhere.textContent = stop.whereToStand;
@@ -580,6 +585,17 @@
       `
       )
       .join("");
+
+    if (stop.funFact) {
+      funFactBox.innerHTML = `
+        <span class="funfact-badge">${escapeHtml(stop.funFact.badge)}</span>
+        <h4>${escapeHtml(stop.funFact.title)}</h4>
+        <p>${escapeHtml(stop.funFact.text)}</p>
+      `;
+      funFactBox.classList.remove("hidden");
+    } else {
+      funFactBox.classList.add("hidden");
+    }
 
     tagsList.innerHTML = stop.tags.map((t) => `<span class="tag-chip">${escapeHtml(t)}</span>`).join("");
 
@@ -879,7 +895,7 @@
     }
     offlineBanner.classList.add("visible");
     offlineProgressFill.style.width = "4%";
-    offlineBannerText.textContent = "Descargando las 9 pistas de audio para escuchar sin cobertura…";
+    offlineBannerText.textContent = `Descargando las ${STOPS.length} pistas de audio para escuchar sin cobertura…`;
 
     try {
       const cache = await caches.open(CACHE_NAME);

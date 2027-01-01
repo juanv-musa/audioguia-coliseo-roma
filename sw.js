@@ -1,4 +1,4 @@
-const CACHE_NAME = "audioguia-roma-v1";
+const CACHE_NAME = "audioguia-roma-v2";
 
 const CORE_ASSETS = [
   "./",
@@ -9,8 +9,10 @@ const CORE_ASSETS = [
   "./manifest.json",
   "./data/tour-data.js",
   "./assets/img/coliseo-exterior.jpg",
+  "./assets/img/coliseo-pasaje.jpg",
   "./assets/img/coliseo-bovedas.jpg",
   "./assets/img/coliseo-hipogeo.jpg",
+  "./assets/img/coliseo-restauracion.jpg",
   "./assets/img/coliseo-ludus.jpg",
   "./assets/img/foro-romano.jpg",
   "./assets/img/panteon-oculo.jpg",
