@@ -1049,6 +1049,7 @@ img {
   border-radius: var(--radius-lg);
   overflow: hidden;
   aspect-ratio: 16 / 9;
+  min-height: 235px;
   margin-bottom: 16px;
   border: 1px solid var(--border);
   box-shadow: var(--shadow-md);
