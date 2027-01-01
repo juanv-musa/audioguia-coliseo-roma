@@ -1,4 +1,4 @@
-// Datos generados automáticamente para la Audioguía de Roma por Musaraña (20 paradas)
+// Datos generados automáticamente para la Audioguía de Roma (24 paradas)
 window.TOUR_DATA = {
   "title": "Audioguía de Roma",
   "subtitle": "Coliseo · Foro · Panteón · Centro · Vaticano",
@@ -1596,9 +1596,186 @@ window.TOUR_DATA = {
       "number": 18,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
+      "themeBadge": "Museos · Pinacoteca",
+      "shortTitle": "Pinacoteca: Leonardo y Caravaggio",
+      "title": "Pinacoteca Vaticana: Leonardo, Caravaggio y Rafael",
+      "subtitle": "El San Jerónimo inacabado con huellas de Leonardo, la luz de Caravaggio y el testamento de Rafael",
+      "image": "assets/img/vaticano-pinacoteca.jpg",
+      "whereToStand": "En el edificio de la Pinacoteca (Salas VIII, IX y XII), justo al comienzo de la visita antes de subir a las galerías superiores.",
+      "tags": [
+        "Leonardo (Sala IX)",
+        "Caravaggio (Sala XII)",
+        "Transfiguración (1520)",
+        "Napoleón 1797"
+      ],
+      "highlights": [
+        {
+          "label": "Leonardo da Vinci: San Jerónimo inacabado (Sala IX)",
+          "text": "Una de las apenas quince pinturas conservadas de Leonardo (hacia 1480–1490). Al quedar sin terminar permite ver su proceso creativo en vivo: el león aún es un dibujo y la anatomía tensa del cuello y los hombros parece esculpida. La tabla llegó a cortarse en pedazos en el siglo XVIII antes de ser recompuesta, y estudios recientes detectaron las propias huellas dactilares de Leonardo sobre la pintura."
+        },
+        {
+          "label": "Rafael: La Transfiguración (Sala VIII)",
+          "text": "Fue la última obra de Rafael (1516–1520), considerada su testamento espiritual y colocada junto a su lecho de muerte antes de su funeral en el Panteón. Une dos escenas del Evangelio: arriba, Cristo luminoso suspendido sobre el monte Tabor; abajo, el caos humano ante un joven endemoniado. Vasari la llamó «la más famosa, la más bella y la más divina»."
+        },
+        {
+          "label": "Caravaggio: La Deposición de la Cruz (Sala XII)",
+          "text": "Pintada hacia 1602–1604, revolucionó el Barroco con un claroscuro teatral donde la luz recorta los cuerpos contra un fondo negro absoluto. La losa de piedra en escorzo parece salirse del cuadro hacia el espectador, y el gesto del brazo caído de Cristo cita directamente a La Piedad de Miguel Ángel. Como La Transfiguración, fue requisada por Napoleón y devuelta a Roma en 1816–1817."
+        }
+      ],
+      "funFact": {
+        "badge": "Historia de rescate · Siglo XIX",
+        "title": "El San Jerónimo cortado y hallado en un anticuario",
+        "text": "La tabla de Leonardo estuvo desaparecida durante siglos hasta que el cardenal Joseph Fesch (tío de Napoleón) halló primero el cuerpo en una tienda de Roma y años después —según la célebre historia— la cabeza recortada sirviendo de tapa en un cajón de zapatero, logrando reunir el cuadro que hoy guarda el Vaticano."
+      },
+      "audio": "assets/audio/parada-18.mp3",
+      "duration": 118,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 15.73,
+          "text": "Si queréis aprovechar al máximo los Museos Vaticanos, merece muchísimo la pena empezar por una joya que muchos visitantes se saltan con las prisas por llegar a la Sixtina: la Pinacoteca Vaticana, con dieciocho salas tranquilas llenas de obras maestras absolutas."
+        },
+        {
+          "start": 15.73,
+          "end": 26.72,
+          "text": "Deteneos primero en la Sala Nueve frente a una tabla pequeña, sobria y en tonos ocres: el San Jerónimo en el desierto de Leonardo da Vinci, pintado hacia mil cuatrocientos ochenta."
+        },
+        {
+          "start": 26.72,
+          "end": 43.23,
+          "text": "Es una de las apenas quince pinturas de Leonardo que han sobrevivido en el mundo, y el hecho de que quedara inacabada la hace aún más fascinante: podéis ver sus trazos preparatorios, el león apenas dibujado en el suelo y una anatomía del cuello tan estudiada que parece una clase de medicina."
+        },
+        {
+          "start": 43.23,
+          "end": 58.87,
+          "text": "Los análisis técnicos modernos incluso han encontrado las huellas dactilares del propio Leonardo presionadas en el pigmento; y la historia de su rescate es novelesca: fue cortada en pedazos en el siglo dieciocho y recompuesta en el diecinueve antes de llegar al Vaticano."
+        },
+        {
+          "start": 58.87,
+          "end": 64.51,
+          "text": "En la Sala Ocho os espera la última obra pintada por Rafael: La Transfiguración."
+        },
+        {
+          "start": 64.5,
+          "end": 74.79,
+          "text": "Cuando Rafael murió inesperadamente con solo treinta y siete años en mil quinientos veinte, esta tabla colosal se colocó junto a su lecho de muerte como su testamento artístico."
+        },
+        {
+          "start": 74.79,
+          "end": 86.77,
+          "text": "Fijaos en su doble composición: arriba, la calma radiante de Cristo transfigurado junto a Moisés y Elías; abajo, la angustia en sombras de los apóstoles incapaces de curar a un niño poseído."
+        },
+        {
+          "start": 86.77,
+          "end": 93.7,
+          "text": "Por último, avanzad hasta la Sala Doce para encontraros cara a cara con la Deposición de la Cruz de Caravaggio."
+        },
+        {
+          "start": 93.7,
+          "end": 105.38,
+          "text": "Mirad cómo la esquina afilada de la losa de piedra parece salirse del lienzo hacia vosotros mientras los personajes reales, con arrugas y dolor verdadero, emergen de una oscuridad total."
+        },
+        {
+          "start": 105.38,
+          "end": 117.99,
+          "text": "Tanto este Caravaggio como la Transfiguración fueron requisados por las tropas de Napoleón y llevados al Louvre de París, hasta que regresaron a Roma tras su derrota en mil ochocientos dieciséis para fundar esta Pinacoteca."
+        }
+      ]
+    },
+    {
+      "id": "parada-19",
+      "number": 19,
+      "section": "vaticano",
+      "sectionLabel": "El Vaticano",
+      "themeBadge": "Museos · Egipto y Etruria",
+      "shortTitle": "Museos Egipcio y Etrusco",
+      "title": "Egipto y Etruria: Momias y el Marte de Todi",
+      "subtitle": "La madre de Ramsés II, el oro de la Tumba Regolini-Galassi y un bronce alcanzado por un rayo",
+      "image": "assets/img/vaticano-etrusco.jpg",
+      "whereToStand": "Recorriendo el Museo Gregoriano Egipcio (planta baja) y subiendo al Museo Gregoriano Etrusco (Salas II y III).",
+      "tags": [
+        "Reina Tuya",
+        "Libro de los Muertos",
+        "Regolini-Galassi",
+        "Marte de Todi (s. V a. C.)"
+      ],
+      "highlights": [
+        {
+          "label": "Museo Gregoriano Egipcio: Roma fascinada por el Nilo",
+          "text": "Fundado en 1839 por Gregorio XVI, reúne momias reales, sarcófagos pintados, papiros del Libro de los Muertos y colosales estatuas de granito —como la imponente reina Tuya, madre del faraón Ramsés II. Muchas piezas no llegaron en el siglo XIX, sino que ya fueron traídas a Roma por emperadores como Adriano para decorar su villa en Tívoli."
+        },
+        {
+          "label": "Tumba Regolini-Galassi (siglo VII a. C.): el lujo etrusco",
+          "text": "Antes de que Roma dominara el Mediterráneo, Italia pertenecía a los etruscos. En la Sala II veréis el ajuar hallado intacto en 1836 en Cerveteri: un carro funerario de bronce, escudos, calderos y una descomunal fíbula de oro decorada con minúsculos leones mediante la técnica secreta de la granulación."
+        },
+        {
+          "label": "El Marte de Todi (finales del siglo V a. C.)",
+          "text": "Una de las poquísimas grandes estatuas antiguas de bronce hueco conservadas en el mundo. Representa a un guerrero haciendo una ofrenda antes del combate y lleva una inscripción en lengua umbra escrita en alfabeto etrusco. Fue hallado en 1835 cuidadosamente enterrado entre losas de travertino, probablemente en un entierro ritual tras ser alcanzado por un rayo."
+        }
+      ],
+      "funFact": {
+        "badge": "Curiosidad antigua · Antes de Roma",
+        "title": "Por qué los etruscos están en el ADN de Roma",
+        "text": "De los etruscos heredaron los romanos el arco de medio punto, la toga, las luchas funerarias que dieron origen a los gladiadores e incluso los primeros reyes de la ciudad. Al ver el refinamiento del oro de Regolini-Galassi entiendes por qué Roma admiró e imitó a esta cultura misteriosa."
+      },
+      "audio": "assets/audio/parada-19.mp3",
+      "duration": 112,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 12.95,
+          "text": "Antes de sumergiros en las galerías renacentistas, los Museos Vaticanos guardan dos viajes fascinantes hacia las civilizaciones que moldearon la antigüedad mucho antes del esplendor imperial: Egipto y Etruria."
+        },
+        {
+          "start": 12.95,
+          "end": 29.56,
+          "text": "En el Museo Gregoriano Egipcio os recibirá un contraste asombroso: momias, sarcófagos jeroglíficos y papiros del Libro de los Muertos conviven con colosales estatuas de granito negro y rojo, como la imponente reina Tuya, madre del célebre faraón Ramsés segundo."
+        },
+        {
+          "start": 29.57,
+          "end": 43.68,
+          "text": "Lo más curioso es que muchas de estas piezas egipcias llevaban casi dos mil años en suelo italiano: fueron traídas por los propios emperadores romanos, fascinados por el exotismo del Nilo, para decorar templos y la Villa Adriana en Tívoli."
+        },
+        {
+          "start": 43.68,
+          "end": 49.59,
+          "text": "Al subir al Museo Gregoriano Etrusco retrocederéis a la Italia anterior al Imperio Romano."
+        },
+        {
+          "start": 49.6,
+          "end": 60.06,
+          "text": "En la Sala Dos deteneos ante el tesoro de la Tumba Regolini-Galassi, descubierta intacta en mil ochocientos treinta y seis en Cerveteri, del siglo séptimo antes de Cristo."
+        },
+        {
+          "start": 60.05,
+          "end": 73.49,
+          "text": "Mirad el carro funerario de bronce y, sobre todo, la gran fíbula de oro macizo repleta de diminutos leones y bolitas de oro soldadas con una precisión casi microscópica que todavía asombra a los orfebres modernos."
+        },
+        {
+          "start": 73.49,
+          "end": 83.28,
+          "text": "Y justo en la sala siguiente os espera una rareza absoluta de la arqueología: el Marte de Todi, fundido en bronce a finales del siglo quinto antes de Cristo."
+        },
+        {
+          "start": 83.28,
+          "end": 101.51,
+          "text": "Casi todas las grandes estatuas de bronce de la Antigüedad se fundieron en la Edad Media para hacer armas o campanas; esta sobrevivió porque en mil ochocientos treinta y cinco apareció cuidadosamente sepultada entre losas de travertino, probablemente enterrada de forma sagrada por los antiguos tras ser alcanzada por un rayo."
+        },
+        {
+          "start": 101.51,
+          "end": 111.98,
+          "text": "Si os acercáis a su coraza veréis una inscripción grabada en lengua umbra con alfabeto etrusco: un hombre llamado Ahal Trutitis ofreció esta estatua como exvoto antes de la batalla."
+        }
+      ]
+    },
+    {
+      "id": "parada-20",
+      "number": 20,
+      "section": "vaticano",
+      "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Arqueología y escultura",
-      "shortTitle": "Museos (I): Laocoonte y Belvedere",
-      "title": "Museos Vaticanos (I): Laocoonte y el Belvedere",
+      "shortTitle": "Piña, Laocoonte y Belvedere",
+      "title": "Patio de la Piña, Laocoonte y Belvedere",
       "subtitle": "El hallazgo de 1506 ante Miguel Ángel, un brazo al revés 400 años y el Torso",
       "image": "assets/img/vaticano-laocoonte.jpg",
       "whereToStand": "En el Patio de la Piña y el Patio Octogonal (Cortile Ottagono) del Museo Pío-Clementino, deteniéndote ante el Laocoonte, el Apolo y la Sala de las Musas (Torso del Belvedere).",
@@ -1627,7 +1804,7 @@ window.TOUR_DATA = {
         "title": "La Piña de bronce de 4 metros y Dante",
         "text": "Antes de entrar al Patio Octogonal pasaréis por el Patio de la Piña: esa piña de bronce romana de casi cuatro metros era una fuente antigua junto al Panteón, trasladada en la Edad Media al atrio de San Pedro. Impresionó tanto a Dante Alighieri que la usó en la Divina Comedia para describir el tamaño de la cabeza del gigante Nemrod."
       },
-      "audio": "assets/audio/parada-18.mp3",
+      "audio": "assets/audio/parada-20.mp3",
       "duration": 128,
       "cues": [
         {
@@ -1698,239 +1875,381 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-19",
-      "number": 19,
+      "id": "parada-21",
+      "number": 21,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
-      "themeBadge": "Museos · Ciencia y Renacimiento",
-      "shortTitle": "Museos (II): Mapas y Rafael",
-      "title": "Galería de los Mapas y Estancias de Rafael",
-      "subtitle": "El «Google Earth» de 1580 y los retratos secretos de La Escuela de Atenas",
-      "image": "assets/img/vaticano-rafael.jpg",
-      "whereToStand": "Recorriendo el pasillo de la Galería de los Mapas hacia las Estancias de Rafael (Stanza della Segnatura), situándote frente al gran fresco de La Escuela de Atenas.",
+      "themeBadge": "Museos · Imperio Romano",
+      "shortTitle": "Sala Redonda y Augusto",
+      "title": "Sala Redonda, Nerón y Augusto de Prima Porta",
+      "subtitle": "La pila de pórfido de 13 metros, el Hércules fulgurado y el emperador pintado en colores",
+      "image": "assets/img/vaticano-augusto.jpg",
+      "whereToStand": "Saliendo del Patio Octogonal hacia la Sala Redonda y la Sala de la Cruz Griega del Museo Pío-Clementino (y en la galería del Braccio Nuovo ante Augusto).",
       "tags": [
-        "Ignazio Danti (1580)",
-        "40 mapas de Italia",
-        "La Escuela de Atenas",
-        "Leonardo y Miguel Ángel"
+        "Pórfido de Nerón (13 m)",
+        "Hércules fulgurado",
+        "Sarcófagos imperiales",
+        "Augusto policromado"
       ],
       "highlights": [
         {
-          "label": "La Galería de los Mapas (1580–1583): política y ciencia",
-          "text": "Un corredor hipnótico de 120 metros encargado por Gregorio XIII al fraile matemático y astrónomo Ignazio Danti. Sus 40 frescos cartográficos representan toda Italia con asombrosa precisión (a un lado las regiones del mar Tirreno y al otro las del Adriático, como si caminaras por los Apeninos). No era solo decoración: afirmaba la unidad geográfica y espiritual de Italia cuando aún estaba dividida en estados, para que el papa pudiera «pasear por Italia sin salir de palacio»."
+          "label": "Sala Redonda: el mini-Panteón y la pila de Nerón",
+          "text": "Diseñada en el siglo XVIII imitando la cúpula con óculo del Panteón y pavimentada con un gigantesco mosaico romano original de Otricoli. En el centro reina una descomunal pila tallada en un solo bloque de pórfido rojo egipcio —el mármol más caro del Imperio— de 13 metros de circunferencia, vinculada a las termas imperiales o la Domus Aurea de Nerón."
         },
         {
-          "label": "La Escuela de Atenas (1509–1511): qué representa",
-          "text": "Mientras Miguel Ángel pintaba la Sixtina a pocos metros, un Rafael de apenas 25 años decoraba la biblioteca privada de Julio II (Stanza della Segnatura). Frente a la pared dedicada a la Fe (La Disputa del Sacramento), La Escuela de Atenas exalta la Razón humana: Platón señala al cielo (el mundo de las ideas) y Aristóteles extiende la mano hacia la tierra (la observación empírica), demostrando la armonía renacentista entre sabiduría clásica y cristianismo."
+          "label": "El Hércules dorado alcanzado por un rayo (restaurado en 2023)",
+          "text": "En uno de los nichos brilla el colosal Hércules Mastai Righetti, de casi 4 metros en bronce dorado. Apareció en 1864 cerca del Teatro de Pompeyo enterrado bajo una lápida con las siglas «FCS» (Fulgor Conditum Summanium): los romanos creían que un objeto alcanzado por un rayo pertenecía a los dioses y le daban sepultura ritual. Su restauración en 2023 le devolvió el oro antiguo."
         },
         {
-          "label": "El juego de retratos secretos que debes buscar",
-          "text": "Rafael rindió homenaje a los genios de su tiempo: Platón lleva el rostro barbado de Leonardo da Vinci; Euclides (agachado con el compás a la derecha) es el arquitecto Bramante; en el extremo derecho, con gorra oscura mirando directamente hacia ti, está el propio Rafael. Y en primer plano, pensativo y solitario apoyado en un bloque de mármol, aparece Heráclito con el rostro y las botas de Miguel Ángel: no estaba en el boceto original y Rafael lo añadió a última hora, deslumbrado tras ver a escondidas la bóveda de la Sixtina."
+          "label": "Augusto de Prima Porta y su secreto a todo color",
+          "text": "Hallado en 1863 en la villa de su esposa Livia (Braccio Nuovo), es la cumbre de la propaganda política romana: aparece siempre joven, descalzo como un dios, con un pequeño Cupido sobre un delfín recordando su linaje divino de Venus, y una coraza que narra la paz diplomática con los partos. Análisis científicos de los Museos Vaticanos probaron que originalmente estaba pintado con vivos rojos, azules egipcios, ocres y oro."
         }
       ],
       "funFact": {
-        "badge": "Rivalidad de genios · Boceto vs. Fresco",
-        "title": "El homenaje silencioso de Rafael a su gran rival",
-        "text": "El cartón preparatorio original de La Escuela de Atenas (conservado en Milán) no incluye al filósofo solitario sentado en las escaleras. Cuando Bramante dejó entrar en secreto a Rafael a ver la primera mitad de la Capilla Sixtina, Rafael quedó tan impactado por la fuerza de Miguel Ángel que picó el yeso fresco y pintó a Heráclito con su rostro y su estilo monumental."
+        "badge": "Ciencia y arqueología · Mito desmontado",
+        "title": "Las estatuas romanas NO eran blancas",
+        "text": "El blanco puro que asociamos con Grecia y Roma es en realidad un malentendido del tiempo: la lluvia y los siglos borraron los pigmentos. En el Augusto de Prima Porta, los científicos del Vaticano hallaron restos microscópicos de púrpura, azul egipcio, ocre y bermellón, reconstruyendo cómo brillaba a todo color."
       },
-      "audio": "assets/audio/parada-19.mp3",
-      "duration": 145,
+      "audio": "assets/audio/parada-21.mp3",
+      "duration": 137,
       "cues": [
         {
           "start": 0.1,
-          "end": 10.77,
-          "text": "Al avanzar por los pasillos superiores de los Museos Vaticanos entraréis en uno de los espacios más espectaculares de todo el recorrido: la Galería de los Mapas Geográficos."
+          "end": 9.71,
+          "text": "Al dejar atrás el Patio Octogonal del Laocoonte, el recorrido desemboca en uno de los espacios más teatrales del Museo Pío-Clementino: la Sala Redonda."
         },
         {
-          "start": 10.77,
-          "end": 25.89,
-          "text": "Mide ciento veinte metros de largo y fue concebida entre mil quinientos ochenta y mil quinientos ochenta y tres por el fraile dominico, matemático y cosmógrafo Ignazio Danti, por encargo del papa Gregorio trece —el mismo papa del calendario gregoriano."
+          "start": 9.71,
+          "end": 40.07,
+          "text": "Levantad la vista y notaréis el guiño inmediato: su cúpula con casetones y óculo central está inspirada en el Panteón de Roma, mientras a vuestros pies se extiende un mosaico romano auténtico del siglo tercero traído de las termas de Otricoli. En el centro domina una pieza casi inconcebible: una gigantesca bañera o fuente tallada en una sola pieza de pórfido rojo egipcio —la piedra púrpura reservada exclusivamente a los emperadores— que mide trece metros de circunferencia y se vincula a la opulencia de la Domus Aurea de Nerón."
         },
         {
-          "start": 25.88,
-          "end": 35.24,
-          "text": "En las paredes se despliegan cuarenta mapas monumentales de todas las regiones de Italia con un rigor cartográfico sorprendente para el siglo dieciséis."
+          "start": 40.08,
+          "end": 50.52,
+          "text": "Ahora buscad en los nichos laterales la imponente figura dorada de casi cuatro metros de altura: el Hércules Mastai Righetti, la mayor estatua antigua de bronce dorado conservada."
         },
         {
-          "start": 35.25,
-          "end": 49.9,
-          "text": "El truco de su diseño es genial: caminar por este pasillo equivale a recorrer la cordillera de los Apeninos, teniendo a un lado las costas del mar Tirreno y al otro las del Adriático, mientras la bóveda dorada muestra los milagros ocurridos en cada región."
+          "start": 50.52,
+          "end": 66.13,
+          "text": "Su hallazgo en mil ochocientos sesenta y cuatro cerca de Campo de' Fiori guarda una historia fascinante: estaba sepultada cuidadosamente en una cámara de piedra bajo una losa con tres letras grabadas, F C S, abreviatura de Fulgor Conditum Summanium."
         },
         {
-          "start": 49.89,
-          "end": 55.06,
-          "text": "Se decía que así el papa podía pasear por toda Italia sin salir de palacio."
+          "start": 66.13,
+          "end": 82.3,
+          "text": "Para los romanos, cualquier estatua alcanzada por un rayo quedaba marcada por los dioses y debía recibir un entierro ritual —una superstición que salvó este bronce de ser fundido durante siglos, y que tras la limpieza de dos mil veintitrés vuelve a lucir su pan de oro original."
         },
         {
-          "start": 55.06,
-          "end": 61.54,
-          "text": "Al final del trayecto llegáis a las Estancias de Rafael, los apartamentos privados de Julio segundo."
+          "start": 82.3,
+          "end": 93.64,
+          "text": "A pocos pasos, en la Sala de la Cruz Griega, fijaos también en los monumentales sarcófagos de pórfido rojo de Santa Elena y Costanza, madre e hija del emperador Constantino."
         },
         {
-          "start": 61.55,
-          "end": 72.9,
-          "text": "Cuando el papa los encargó en mil quinientos ocho, Rafael tenía solo veinticinco años y trabajaba a pocos metros de un Miguel Ángel celoso y malhumorado encerrado en la Capilla Sixtina."
+          "start": 93.64,
+          "end": 104.99,
+          "text": "Y si pasáis por el ala del Braccio Nuovo, os encontraréis con uno de los iconos políticos más poderosos de la historia: el Augusto de Prima Porta, hallado en la villa de su esposa Livia."
         },
         {
-          "start": 72.9,
-          "end": 77.59,
-          "text": "Deteneos en la Stanza della Segnatura frente a La Escuela de Atenas."
+          "start": 105.0,
+          "end": 120.58,
+          "text": "Cada centímetro es propaganda pura: el primer emperador aparece eternamente joven, descalzo como un héroe divinizado, con un pequeño Cupido a su pie recordando que su familia descendía de la diosa Venus, y una coraza esculpida que celebra la paz imperial."
         },
         {
-          "start": 77.59,
-          "end": 79.44,
-          "text": "Qué representa?"
-        },
-        {
-          "start": 79.44,
-          "end": 89.4,
-          "text": "Esta sala era la biblioteca del papa, y cada muro encarnaba una rama del saber: la Teología, la Justicia, la Poesía y aquí, la Filosofía."
-        },
-        {
-          "start": 89.4,
-          "end": 106.17,
-          "text": "Bajo unas bóvedas inspiradas en la nueva Basílica de San Pedro que proyectaba Bramante, Rafael reúne a los grandes pensadores de la Antigüedad: en el centro, Platón señala hacia el cielo —el mundo de las ideas— y Aristóteles extiende su mano hacia la tierra —la realidad empírica."
-        },
-        {
-          "start": 106.17,
-          "end": 123.85,
-          "text": "Ahora jugad a encontrar los retratos escondidos: Platón tiene el rostro sabio de Leonardo da Vinci; a la derecha, agachado con un compás, Euclides es el arquitecto Bramante; y casi pegado al borde derecho, con gorro oscuro y mirando fijamente a tus ojos, aparece el propio Rafael."
-        },
-        {
-          "start": 123.85,
-          "end": 134.62,
-          "text": "Pero el detalle más emocionante está sentado solo en primer plano, apoyado sobre un bloque de mármol con botas de trabajo: es el filósofo Heráclito con el rostro de Miguel Ángel."
-        },
-        {
-          "start": 134.62,
-          "end": 145.49,
-          "text": "No existía en el boceto original; Rafael lo añadió a última hora después de colarse a escondidas a ver la Capilla Sixtina y quedar sobrecogido por el talento de su gran rival."
+          "start": 120.58,
+          "end": 136.52,
+          "text": "Y un detalle que cambia para siempre cómo miramos Roma: los laboratorios del Vaticano detectaron restos microscópicos de bermellón, azul egipcio y ocre, demostrando que esta estatua —como casi todo el mármol antiguo— brillaba originalmente pintada a todo color."
         }
       ]
     },
     {
-      "id": "parada-20",
-      "number": 20,
+      "id": "parada-22",
+      "number": 22,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
-      "themeBadge": "Obra maestra · Cónclave y mito",
-      "shortTitle": "La Capilla Sixtina",
-      "title": "La Capilla Sixtina: Bóveda y Juicio Final",
-      "subtitle": "El mito de pintar tumbado, la venganza con orejas de burro y los colores reales",
+      "themeBadge": "Museos · Tapices y ciencia",
+      "shortTitle": "Galerías de Tapices y Mapas",
+      "title": "Galería de los Tapices y Galería de los Mapas",
+      "subtitle": "El efecto óptico 3D de la Resurrección de Bruselas y el «Google Earth» de 1580",
+      "image": "assets/img/vaticano-mapas.jpg",
+      "whereToStand": "Recorriendo las galerías superiores tras subir las escaleras: primero en la Galería de los Tapices (junto al tapiz de la Resurrección) y después a lo largo de los 120 metros de la Galería de los Mapas.",
+      "tags": [
+        "Pieter van Aelst (Bruselas)",
+        "Truco óptico 3D",
+        "Ignazio Danti (1580)",
+        "40 mapas de Italia"
+      ],
+      "highlights": [
+        {
+          "label": "Galería de los Tapices: el efecto óptico que te sigue",
+          "text": "Los gigantescos tapices de la pared izquierda fueron tejidos en Bruselas hacia 1530 en el taller de Pieter van Aelst con hilos de lana, seda, plata y oro sobre cartones de los discípulos de Rafael. Haz la prueba ante «La Resurrección de Cristo»: camina despacio de un lado a otro sin apartar la vista del cuadro y verás cómo los ojos de Cristo y la losa de piedra del sepulcro parecen girar en tres dimensiones siguiéndote."
+        },
+        {
+          "label": "Galería de los Mapas (1580–1583): 120 metros de ciencia",
+          "text": "Encargada por el papa Gregorio XIII al fraile dominico, matemático y cosmógrafo Ignazio Danti, despliega 40 mapas monumentales pintados al fresco que recorren todas las regiones de Italia y sus grandes puertos con una exactitud asombrosa para el siglo XVI."
+        },
+        {
+          "label": "Qué representa: «pasear por Italia sin salir de palacio»",
+          "text": "Caminar por este pasillo equivale a recorrer la cordillera de los Apeninos: a un lado quedan las regiones del mar Tirreno y al otro las del Adriático, mientras la bóveda dorada narra los milagros sucedidos en cada tierra. En una Italia aún fragmentada en reinos y ducados, la galería era un manifiesto de su unidad geográfica y espiritual bajo Roma."
+        }
+      ],
+      "funFact": {
+        "badge": "Truco en directo · Tapiz de la Resurrección",
+        "title": "Fíjate en la losa de piedra mientras caminas",
+        "text": "El secreto del tapiz de la Resurrección no es magia, sino dominio absoluto de la perspectiva renacentista tejida hilo a hilo: al caminar de izquierda a derecha, el borde horizontal del sepulcro y la mirada frontal de Cristo crean la ilusión de que toda la escena pivota contigo."
+      },
+      "audio": "assets/audio/parada-22.mp3",
+      "duration": 119,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 12.35,
+          "text": "Al subir hacia las galerías superiores, el camino hacia la Capilla Sixtina os regala una sucesión vertiginosa de tres pasillos monumentales: los Candelabros, los Tapices y los Mapas Geográficos."
+        },
+        {
+          "start": 12.35,
+          "end": 29.46,
+          "text": "En la Galería de los Tapices reducid el paso y mirad la pared de vuestra izquierda: esos paños descomunales de la vida de Cristo se tejieron en Bruselas en el siglo dieciséis en el taller del maestro Pieter van Aelst, usando lana, seda e hilos de oro y plata a partir de diseños de la escuela de Rafael."
+        },
+        {
+          "start": 29.47,
+          "end": 44.4,
+          "text": "Deteneos un momento frente al tapiz de la Resurrección de Cristo para hacer un experimento muy divertido con vuestros amigos: mirad fijamente los ojos de Cristo y la losa de piedra a sus pies mientras camináis despacio desde la izquierda hacia la derecha."
+        },
+        {
+          "start": 44.4,
+          "end": 54.79,
+          "text": "Veréis que tanto la mirada como la piedra del sepulcro parecen girar en tres dimensiones para seguiros por todo el pasillo, un truco prodigioso de perspectiva tejida hilo a hilo."
+        },
+        {
+          "start": 54.79,
+          "end": 63.66,
+          "text": "Justo después cruzaréis el umbral de uno de los espacios más fotografiados y fascinantes de toda Italia: la Galería de los Mapas Geográficos."
+        },
+        {
+          "start": 63.66,
+          "end": 78.45,
+          "text": "Son ciento veinte metros de pasillo concebidos entre mil quinientos ochenta y mil quinientos ochenta y tres por el fraile dominico, matemático y cosmógrafo Ignazio Danti, por encargo del papa Gregorio trece, el mismo que reformó nuestro calendario."
+        },
+        {
+          "start": 78.45,
+          "end": 90.99,
+          "text": "En las paredes hay cuarenta mapas monumentales de todas las regiones de Italia pintados al fresco con un rigor científico asombroso para su época —una auténtica vista aérea cuatro siglos antes de los satélites."
+        },
+        {
+          "start": 90.99,
+          "end": 106.47,
+          "text": "Y el diseño es pura poesía geográfica: caminar por el centro del corredor equivale a recorrer los montes Apeninos, con las costas del mar Tirreno a un lado y las del Adriático al otro, mientras en el techo dorado se representan los milagros ocurridos en cada región."
+        },
+        {
+          "start": 106.47,
+          "end": 118.57,
+          "text": "En una época en que Italia estaba dividida en muchos estados distintos, esta galería proclamaba su unidad cultural y espiritual para que el papa pudiera pasear por toda Italia sin salir de palacio."
+        }
+      ]
+    },
+    {
+      "id": "parada-23",
+      "number": 23,
+      "section": "vaticano",
+      "sectionLabel": "El Vaticano",
+      "themeBadge": "Museos · Estancias de Rafael",
+      "shortTitle": "Estancias de Rafael",
+      "title": "Las Estancias de Rafael: La Escuela de Atenas",
+      "subtitle": "El duelo con Miguel Ángel, retratos secretos y las cuatro luces de San Pedro",
+      "image": "assets/img/vaticano-rafael.jpg",
+      "whereToStand": "En los apartamentos papales de Julio II (las 4 Estancias de Rafael), deteniéndote especialmente en la Stanza della Segnatura ante La Escuela de Atenas y en la Sala de Heliodoro ante La Liberación de San Pedro.",
+      "tags": [
+        "La Escuela de Atenas",
+        "Leonardo y Miguel Ángel",
+        "Autorretrato de Rafael",
+        "Liberación de San Pedro"
+      ],
+      "highlights": [
+        {
+          "label": "La Escuela de Atenas (1509–1511): Razón frente a Fe",
+          "text": "Julio II confió sus apartamentos privados a un Rafael de apenas 25 años mientras Miguel Ángel trabajaba al lado en la Sixtina. En la biblioteca papal (Stanza della Segnatura), frente a la pared de la Teología (La Disputa del Sacramento), La Escuela de Atenas glorifica la Filosofía: Platón señala al cielo (mundo de las ideas) y Aristóteles hacia la tierra (mundo empírico), reconciliando sabiduría clásica y fe cristiana."
+        },
+        {
+          "label": "El juego de retratos secretos (y el giro de última hora)",
+          "text": "Busca a los grandes genios del Renacimiento disfrazados de filósofos: Platón lleva el rostro de Leonardo da Vinci; Euclides (agachado con el compás) es Bramante; en el extremo derecho, con gorro oscuro mirándote directamente, está el propio Rafael. Y sentado solo en las escaleras aparece Heráclito con el rostro y las botas de Miguel Ángel: no estaba en el boceto original y Rafael lo añadió tras espiar en secreto la Capilla Sixtina."
+        },
+        {
+          "label": "La Liberación de San Pedro y El Incendio del Borgo",
+          "text": "No pases de largo por las salas contiguas: en la Estancia de Heliodoro busca «La Liberación de San Pedro», un nocturno revolucionario pintado un siglo antes de Caravaggio que combina cuatro fuentes de luz a la vez (luna, antorcha, brillo del ángel y reflejo en armaduras); y en la sala siguiente «El Incendio del Borgo», donde incluso aparece la fachada de la vieja Basílica de San Pedro antes de ser demolida."
+        }
+      ],
+      "funFact": {
+        "badge": "Rivalidad de genios · Boceto vs. Fresco",
+        "title": "El homenaje de Rafael a su rival más celoso",
+        "text": "El cartón preparatorio original de La Escuela de Atenas (en Milán) muestra las escaleras centrales vacías. Cuando Bramante dejó entrar a escondidas a Rafael a ver la primera mitad de la bóveda Sixtina, Rafael quedó tan impactado que picó el yeso fresco y añadió a Miguel Ángel solitario, pintado con su propio estilo musculoso."
+      },
+      "audio": "assets/audio/parada-23.mp3",
+      "duration": 132,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 15.88,
+          "text": "Al salir de la Galería de los Mapas entraréis en el corazón pictórico del Renacimiento romano: las cuatro Estancias de Rafael, los apartamentos privados que el papa Julio segundo se negó a compartir con el recuerdo de su odiado predecesor Alejandro sexto Borgia."
+        },
+        {
+          "start": 15.88,
+          "end": 28.13,
+          "text": "En mil quinientos ocho, el papa entregó estas salas a un joven Rafael Sanzio de apenas veinticinco años, justo mientras a pocos metros un Miguel Ángel desconfiado trabajaba encerrado en la Capilla Sixtina."
+        },
+        {
+          "start": 28.14,
+          "end": 46.65,
+          "text": "Deteneos en la Sala de Heliodoro para admirar una obra adelantada un siglo a su tiempo: La Liberación de San Pedro, una escena nocturna asombrosa donde Rafael domina cuatro fuentes de luz simultáneas —la luna entre nubes, las antorchas, los destellos en las armaduras y el resplandor sobrenatural del ángel."
+        },
+        {
+          "start": 46.65,
+          "end": 53.29,
+          "text": "Pasad después a la joya absoluta, la Stanza della Segnatura, que era la biblioteca privada del papa."
+        },
+        {
+          "start": 53.29,
+          "end": 63.03,
+          "text": "Cada muro representa una gran rama del saber —Teología, Justicia, Poesía y Filosofía— culminando frente a vosotros en La Escuela de Atenas."
+        },
+        {
+          "start": 63.03,
+          "end": 64.88,
+          "text": "Qué representa?"
+        },
+        {
+          "start": 64.88,
+          "end": 75.58,
+          "text": "Bajo unas bóvedas inspiradas en la nueva Basílica de San Pedro que proyectaba Bramante, Rafael reúne a los sabios de la Antigüedad para demostrar la armonía entre la razón clásica y la fe."
+        },
+        {
+          "start": 75.58,
+          "end": 84.07,
+          "text": "En el centro caminan Platón, señalando al cielo de las ideas, y Aristóteles, extendiendo su mano hacia la realidad terrenal."
+        },
+        {
+          "start": 84.07,
+          "end": 101.24,
+          "text": "Ahora jugad a descubrir los retratos ocultos: Platón lleva el rostro sabio de Leonardo da Vinci; a la derecha, agachado con el compás, Euclides es el arquitecto Bramante; y pegado al margen derecho, con gorro oscuro mirando directo a vuestros ojos, está el propio Rafael."
+        },
+        {
+          "start": 101.25,
+          "end": 108.98,
+          "text": "Pero la joya emocional está sentada sola en las escaleras con botas de trabajo: es Heráclito con el rostro de Miguel Ángel."
+        },
+        {
+          "start": 108.98,
+          "end": 119.42,
+          "text": "No existía en el boceto original; Rafael lo pintó a última hora después de colarse a escondidas a ver la Capilla Sixtina y quedar sobrecogido por el genio de su rival."
+        },
+        {
+          "start": 119.43,
+          "end": 132.32,
+          "text": "Antes de pasar a la Sixtina, fijaros en la sala siguiente en El Incendio del Borgo: al fondo aparece pintada la fachada medieval de la antigua basílica de San Pedro, un testimonio único de cómo era antes de ser demolida."
+        }
+      ]
+    },
+    {
+      "id": "parada-24",
+      "number": 24,
+      "section": "vaticano",
+      "sectionLabel": "El Vaticano",
+      "themeBadge": "Sixtina y salida · Momo",
+      "shortTitle": "Capilla Sixtina y Escalera Momo",
+      "title": "La Capilla Sixtina y la Escalera de Momo",
+      "subtitle": "Miguel Ángel pintando de pie, Biagio da Cesena, el Cónclave y la doble hélice de 1932",
       "image": "assets/img/capilla-sixtina.jpg",
-      "whereToStand": "Escucha esta parada justo antes de cruzar el umbral (dentro rige silencio estricto y no se permite fotografiar) o con auriculares en voz baja mirando primero la bóveda central y luego la pared del altar.",
+      "whereToStand": "Escucha esta parada antes de entrar en la Capilla Sixtina (dentro hay silencio estricto y no se permiten fotos) y recuerda levantar la vista al final al bajar por la Escalera Helicoidal de salida.",
       "tags": [
         "Miguel Ángel (1508–1512)",
         "Juicio Final (1536–1541)",
         "Biagio da Cesena",
-        "Restauración 1980–1994"
+        "Escalera Momo (1932)"
       ],
       "highlights": [
         {
-          "label": "Cómo la pintó de verdad (y qué representa la bóveda)",
-          "text": "Julio II obligó casi contra su voluntad a un Miguel Ángel que se consideraba escultor a pintar 500 m² de bóveda a 20 metros de altura (1508–1512). ¡Desmontando el mito: no pintó tumbado! Trabajó de pie sobre andamios diseñados por él, con la cabeza echada hacia atrás mientras la pintura le caía a la cara —hasta escribió un soneto irónico dibujándose a sí mismo en esa postura. En el centro narró 9 escenas del Génesis (con La Creación de Adán en el corazón), rodeadas de Profetas y Sibilas paganas anunciando la llegada de Cristo."
+          "label": "Cómo pintó la bóveda (y qué representa)",
+          "text": "Julio II obligó al escultor Miguel Ángel a pintar 500 m² a 20 metros de altura (1508–1512). Desmontando el mito: no pintó tumbado, sino de pie sobre andamios propios con el cuello doblado hacia atrás, como dibujó él mismo en un poema irónico. En el centro narra 9 escenas del Génesis (con La Creación de Adán en el corazón), rodeadas de Profetas y Sibilas paganas."
         },
         {
           "label": "El Juicio Final (1536–1541): autorretrato y venganza",
-          "text": "24 años después, ya sexagenario y marcado por la crisis de la Reforma y el Saqueo de Roma, Pablo III le encargó el muro del altar. Cristo aparece como un juez atlético e implacable. Busca dos secretos increíbles: justo bajo Cristo, San Bartolomé (martirizado desollado) sostiene su propia piel vacía… con el rostro atormentado del propio Miguel Ángel. Y abajo a la derecha, en el infierno, el juez Minos tiene orejas de burro y una serpiente enroscada: es el retrato vengativo de Biagio da Cesena, el maestro de ceremonias que dijo que tantos desnudos eran propios de una taberna."
+          "text": "24 años después, bajo Pablo III, pintó el sobrecogedor muro del altar. Busca dos secretos: justo bajo Cristo, San Bartolomé sostiene su propia piel desollada con el autorretrato atormentado de Miguel Ángel; y abajo a la derecha, el juez infernal Minos con orejas de burro y una serpiente es la venganza contra Biagio da Cesena, el maestro de ceremonias que criticó sus desnudos."
         },
         {
-          "label": "Los «braghettone», la gran restauración y el Cónclave",
-          "text": "Tras morir Miguel Ángel, el Concilio de Trento ordenó tapar los desnudos del Juicio Final —tarea encargada a Daniele da Volterra, apodado para siempre «Il Braghettone» (el pintacalzones). Entre 1980 y 1994, una restauración histórica eliminó siglos de humo de velas y barnices oscuros, revelando unos colores sorprendentemente vibrantes y luminosos. Hoy sigue siendo el recinto cerrado donde los cardenales eligen al Papa en Cónclave."
+          "label": "Restauración, Cónclave y la Escalera Helicoidal de Momo (1932)",
+          "text": "La restauración de 1980–1994 eliminó siglos de hollín y devolvió sus colores vibrantes; hoy sigue acogiendo el Cónclave papal. Al salir de los Museos, disfruta del broche arquitectónico final: la hipnótica escalera de doble hélice diseñada por Giuseppe Momo en 1932 (inspirada en la de Bramante de 1505 para que quienes subían y bajaban nunca se cruzaran, y precursora del Guggenheim de Nueva York)."
         }
       ],
       "funFact": {
-        "badge": "Anécdota papal · Respuesta legendaria",
-        "title": "La respuesta del papa Pablo III a Biagio da Cesena",
-        "text": "Cuando Biagio da Cesena corrió indignado a quejarse al papa Pablo III de que Miguel Ángel lo había pintado en el infierno con orejas de burro, cuenta la tradición que el pontífice le respondió con humor romano: «Si te hubiera puesto en el Purgatorio, podría sacarte con mis oraciones… pero en el Infierno no tengo jurisdicción»."
+        "badge": "Anécdota papal · Doble sorpresa final",
+        "title": "La respuesta de Pablo III y la doble hélice sin cruces",
+        "text": "Cuando Biagio da Cesena suplicó al papa que lo borrara del infierno, Pablo III respondió con ironía que en el infierno no tenía jurisdicción. Y al salir, fijaos bien al bajar por la famosa escalera en espiral de Giuseppe Momo (1932): en realidad son dos hélices independientes entrelazadas como un ADN para separar subidas y bajadas."
       },
-      "audio": "assets/audio/parada-20.mp3",
-      "duration": 195,
+      "audio": "assets/audio/parada-24.mp3",
+      "duration": 156,
       "cues": [
         {
           "start": 0.1,
-          "end": 4.68,
-          "text": "Llegamos al gran clímax de todo el viaje: la Capilla Sixtina."
+          "end": 5.14,
+          "text": "Llegamos al gran clímax de los Museos Vaticanos: la Capilla Sixtina."
         },
         {
-          "start": 4.63,
-          "end": 16.35,
-          "text": "Como dentro se pide silencio estricto y no se pueden hacer fotografías, escuchad esta explicación justo antes de entrar o con los auriculares puestos mientras recorréis cada escena con la mirada."
+          "start": 5.09,
+          "end": 15.06,
+          "text": "Como dentro rige silencio absoluto y no se permiten fotografías, escuchad esta guía justo antes de entrar o con auriculares mientras seguís cada escena con la mirada."
         },
         {
-          "start": 16.35,
-          "end": 26.79,
-          "text": "El nombre viene del papa Sixto cuarto, que levantó la capilla en el siglo quince y llamó a maestros como Botticelli, Perugino y Ghirlandaio para pintar las paredes laterales."
+          "start": 15.06,
+          "end": 31.21,
+          "text": "Levantada por Sixto cuarto y decorada en sus paredes laterales por maestros como Botticelli y Perugino, en mil quinientos ocho el papa Julio segundo obligó casi contra su voluntad al escultor Miguel Ángel a pintar los quinientos metros cuadrados de la bóveda a veinte metros de altura."
         },
         {
-          "start": 26.8,
-          "end": 41.5,
-          "text": "Pero en mil quinientos ocho, su sobrino el papa Julio segundo tuvo una idea audaz: obligar al escultor Miguel Ángel, que llevaba años quejándose de que él no era pintor, a decorar los quinientos metros cuadrados de la bóveda a veinte metros del suelo."
+          "start": 31.21,
+          "end": 39.69,
+          "text": "Durante cuatro años extenuantes, hasta mil quinientos doce, Miguel Ángel desmontó el mito más repetido: jamás pintó tumbado."
         },
         {
-          "start": 41.5,
-          "end": 50.98,
-          "text": "Durante cuatro años extenuantes, hasta mil quinientos doce, Miguel Ángel desmontó el mito que todos hemos oído: jamás pintó tumbado boca arriba."
+          "start": 39.69,
+          "end": 51.06,
+          "text": "Diseñó un ingenioso andamio suspendido y trabajó de pie, con el cuello arqueado hacia atrás mientras la pintura le caía a la cara —incluso escribió un soneto burlándose de su propia postura."
         },
         {
-          "start": 50.97,
-          "end": 67.4,
-          "text": "Él mismo diseñó un ingenioso andamio suspendido y pintó de pie, con la espalda arqueada y el cuello quebrado mirando arriba mientras las gotas de cal y pigmento le caían sobre los ojos —incluso escribió un poema sarcástico acompañado de un dibujo burlándose de su propia postura."
+          "start": 51.05,
+          "end": 62.22,
+          "text": "En las nueve escenas centrales narra el Génesis hasta el instante eléctrico de la Creación de Adán, rodeado de profetas bíblicos y sibilas paganas pintados con una fuerza casi escultórica."
         },
         {
-          "start": 67.41,
-          "end": 69.74,
-          "text": "Qué representa la bóveda?"
+          "start": 62.22,
+          "end": 76.84,
+          "text": "Ahora mirad la pared del altar: veinticuatro años después, bajo Pablo tercero y tras el trauma del Saqueo de Roma, un Miguel Ángel ya mayor pintó el dramático Juicio Final entre mil quinientos treinta y seis y mil quinientos cuarenta y uno."
         },
         {
-          "start": 69.74,
-          "end": 84.81,
-          "text": "En las nueve escenas centrales recorre el libro del Génesis, desde la separación de la luz y las tinieblas hasta la embriaguez de Noé, culminando en el instante eléctrico de la Creación de Adán, donde el dedo de Dios casi roza el del hombre para infundirle la vida."
+          "start": 76.85,
+          "end": 98.11,
+          "text": "Buscad dos secretos memorables: justo bajo Cristo, San Bartolomé sostiene su propia piel desollada con el autorretrato melancólico de Miguel Ángel; y abajo a la derecha, en el infierno, el juez Minos con orejas de burro y una serpiente es la venganza contra Biagio da Cesena, el maestro de ceremonias que dijo que tantos desnudos eran propios de una taberna."
         },
         {
-          "start": 84.8,
-          "end": 94.8,
-          "text": "Alrededor, profetas bíblicos y sibilas de la Antigüedad pagana se sientan en tronos pintados con un volumen tan escultórico que parecen tallados en piedra."
+          "start": 98.11,
+          "end": 106.01,
+          "text": "Cuando Biagio suplicó al papa que lo borrara, cuentan que Pablo tercero replicó con humor que en el infierno no tenía jurisdicción."
         },
         {
-          "start": 94.8,
-          "end": 111.52,
-          "text": "Ahora bajad la vista a la inmensa pared del altar: veinticuatro años después, bajo el papa Pablo tercero y tras el trauma del Saqueo de Roma, un Miguel Ángel ya mayor y profundamente angustiado pintó el Juicio Final entre mil quinientos treinta y seis y mil quinientos cuarenta y uno."
+          "start": 106.01,
+          "end": 122.79,
+          "text": "Tras la muerte del artista, Daniele da Volterra cubrió parte de los desnudos —ganándose el apodo de Il Braghettone, el pintacalzones—, y la gran restauración de mil novecientos ochenta a mil novecientos noventa y cuatro devolvió al mundo esa explosión real de colores luminosos."
         },
         {
-          "start": 111.52,
-          "end": 116.62,
-          "text": "Aquí todo es torbellino y drama, y esconde dos secretos inolvidables."
+          "start": 122.8,
+          "end": 128.96,
+          "text": "Recordad que pisáis el suelo exacto donde los cardenales eligen a cada nuevo Papa en Cónclave."
         },
         {
-          "start": 116.63,
-          "end": 127.89,
-          "text": "Buscad justo debajo de Cristo a San Bartolomé, que fue martirizado despellejado vivo: la piel flácida que sostiene en la mano lleva el autorretrato melancólico del propio Miguel Ángel."
+          "start": 128.96,
+          "end": 144.44,
+          "text": "Y cuando os encaminéis hacia la salida final de los Museos, regalad una última mirada a la espectacular escalera helicoidal que bajaréis: la diseñó Giuseppe Momo en mil novecientos treinta y dos inspirándose en la rampa original de Bramante de mil quinientos cinco."
         },
         {
-          "start": 127.89,
-          "end": 135.89,
-          "text": "Y mirad al rincón inferior derecho, en el infierno: el juez Minos aparece con orejas de burro y una serpiente enroscada."
-        },
-        {
-          "start": 135.88,
-          "end": 155.54,
-          "text": "Es la venganza de Miguel Ángel contra Biagio da Cesena, el maestro de ceremonias que se escandalizó por los desnudos diciendo que eran propios de un baño público o una taberna. Cuando Biagio suplicó al papa que lo borrara, cuentan que Pablo tercero le respondió: en el purgatorio podría ayudarte, pero en el infierno no tengo poder alguno."
-        },
-        {
-          "start": 155.55,
-          "end": 167.09,
-          "text": "Tras la muerte de Miguel Ángel, el Concilio de Trento mandó cubrir parte de los desnudos, labor por la que Daniele da Volterra pasó a la historia con el apodo de Il Braghettone, el pintacalzones."
-        },
-        {
-          "start": 167.08,
-          "end": 185.0,
-          "text": "Por último, disfrutad de esa explosión de azules, naranjas y verdes ácidos: durante siglos la capilla se creyó oscura y sombría por el hollín de las velas, hasta que la célebre restauración de mil novecientos ochenta a mil novecientos noventa y cuatro devolvió al mundo los colores reales de Miguel Ángel."
-        },
-        {
-          "start": 185.0,
-          "end": 195.04,
-          "text": "Recordad que estáis pisando el suelo exacto donde, bajo llave y bajo este mismo Juicio Final, los cardenales se reúnen en Cónclave para elegir a cada nuevo Papa."
+          "start": 144.44,
+          "end": 155.69,
+          "text": "Son en realidad dos espirales entrelazadas como una doble hélice para que quienes subían y bajaban nunca se cruzaran —una joya arquitectónica que inspiró incluso al museo Guggenheim de Nueva York."
         }
       ]
     }

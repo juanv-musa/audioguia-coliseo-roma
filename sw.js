@@ -1,4 +1,4 @@
-const CACHE_NAME = "audioguia-roma-v5";
+const CACHE_NAME = "audioguia-roma-v6";
 
 const CORE_ASSETS = [
   "./",
@@ -21,7 +21,11 @@ const CORE_ASSETS = [
   "./assets/img/plaza-vaticano.jpg",
   "./assets/img/san-pedro-interior.jpg",
   "./assets/img/san-pedro-cupula.jpg",
+  "./assets/img/vaticano-pinacoteca.jpg",
+  "./assets/img/vaticano-etrusco.jpg",
   "./assets/img/vaticano-laocoonte.jpg",
+  "./assets/img/vaticano-augusto.jpg",
+  "./assets/img/vaticano-mapas.jpg",
   "./assets/img/vaticano-rafael.jpg",
   "./assets/img/capilla-sixtina.jpg",
   "./assets/img/icon-192.png",
