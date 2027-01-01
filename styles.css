@@ -153,6 +153,8 @@ img {
   align-items: center;
   gap: 10px;
   text-align: left;
+  min-width: 0;
+  flex: 1 1 auto;
 }
 
 .brand-monogram {
@@ -181,6 +183,7 @@ img {
   display: flex;
   flex-direction: column;
   line-height: 1.15;
+  min-width: 0;
 }
 
 .brand-title {
@@ -188,21 +191,25 @@ img {
   font-weight: 700;
   font-size: 19px;
   letter-spacing: 0.01em;
+  white-space: nowrap;
 }
 
 .brand-sub {
   font-size: 10px;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   color: var(--ink-soft);
   font-weight: 600;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .topbar-actions {
   display: flex;
   align-items: center;
   gap: 6px;
+  flex-shrink: 0;
 }
 
 .icon-btn {
@@ -210,8 +217,9 @@ img {
   align-items: center;
   justify-content: center;
   gap: 6px;
-  height: 38px;
-  padding: 0 11px;
+  height: 36px;
+  min-width: 36px;
+  padding: 0 9px;
   border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--bg-elevated);
@@ -231,8 +239,34 @@ img {
 }
 
 .icon-btn.square {
-  width: 38px;
+  width: 36px;
   padding: 0;
+}
+
+@media (max-width: 420px) {
+  .topbar-inner {
+    gap: 8px;
+  }
+  .brand {
+    gap: 8px;
+  }
+  .brand-title {
+    font-size: 17.5px;
+  }
+  .brand-sub {
+    font-size: 9px;
+    letter-spacing: 0.05em;
+  }
+  .topbar-actions {
+    gap: 5px;
+  }
+  .icon-btn,
+  .icon-btn.square {
+    height: 34px;
+    min-width: 34px;
+    width: 34px;
+    padding: 0;
+  }
 }
 
 .icon-btn.is-ready {

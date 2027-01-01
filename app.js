@@ -7,7 +7,7 @@
   const STORAGE_DONE = "roma_audioguide_done_v1";
   const STORAGE_THEME = "roma_audioguide_theme_v1";
   const STORAGE_AUTOPLAY = "roma_audioguide_autoplay_v1";
-  const CACHE_NAME = "audioguia-roma-v13";
+  const CACHE_NAME = "audioguia-roma-v14";
 
   // State
   const state = {
