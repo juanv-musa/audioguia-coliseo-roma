@@ -1,4 +1,4 @@
-// Datos generados automáticamente para la Audioguía de Roma (29 paradas)
+// Datos generados automáticamente para la Audioguía de Roma (34 paradas)
 window.TOUR_DATA = {
   "title": "Audioguía de Roma",
   "subtitle": "Coliseo · Foro · Panteón · Centro · Vaticano",
@@ -1560,90 +1560,80 @@ window.TOUR_DATA = {
       "id": "parada-18",
       "number": 18,
       "section": "ciudad",
-      "sectionLabel": "Centro Barroco",
-      "themeBadge": "Barroco y arqueología",
-      "shortTitle": "Fontana di Trevi",
-      "title": "Fontana di Trevi: Teatro del agua",
-      "subtitle": "El acueducto romano vivo, el truco del barbero y la ciudad subterránea",
-      "image": "assets/img/fontana-trevi.jpg",
-      "whereToStand": "En la plaza frente al Palazzo Poli, mirando primero el conjunto desde las gradas superiores y luego acercándote al borde derecho para buscar el curioso «Asso di Coppe».",
+      "sectionLabel": "Borghese y Centro",
+      "themeBadge": "Borghese · Escultura",
+      "shortTitle": "Borghese (I): Bernini y Canova",
+      "title": "Galería Borghese (I): Bernini, Canova y Gladiadores",
+      "subtitle": "El mármol que parece carne, Paulina Bonaparte, el David de Bernini y el mosaico romano",
+      "image": "assets/img/borghese-bernini.jpg",
+      "whereToStand": "En la planta baja de la Galería Borghese (Salón de Mariano Rossi y Salas I a IV). Recuerda: requiere reserva previa y dura 2 horas exactas.",
       "tags": [
-        "Acqua Vergine (19 a. C.)",
-        "Nicola Salvi",
-        "Vicus Caprarius",
-        "Monedas a Cáritas"
+        "Apolo y Dafne",
+        "Rapto de Proserpina",
+        "Paulina Bonaparte",
+        "Mosaico gladiadores"
       ],
       "highlights": [
         {
-          "label": "Un acueducto romano que sigue vivo",
-          "text": "Diseñada por Nicola Salvi (1732–1762) sobre la fachada del Palazzo Poli, la fuente es en realidad el gran cierre monumental (mostra) del Acqua Vergine, el acueducto inaugurado por Agripa en el año 19 a. C. —el único de la Roma antigua que sigue trayendo agua sin interrupción hasta hoy."
+          "label": "Salón de entrada y Mosaico de Gladiadores (s. IV d. C.)",
+          "text": "Nada más cruzar la puerta, mira al suelo antes de subir la vista al fresco del techo: verás el célebre mosaico romano de gladiadores (traído de una villa de Torrenova), donde aparecen retiarios con red y tridente y el nombre de cada luchador; los que llevan una letra griega theta (Θ) junto al nombre habían muerto en combate."
         },
         {
-          "label": "Cómo leer sus esculturas y el «Asso di Coppe»",
-          "text": "En el centro domina Océano sobre una concha tirada por dos caballos marinos: uno manso y otro indomable, símbolos del mar en calma y en tempestad. En el borde derecho busca un gran jarrón de travertino llamado Asso di Coppe: cuenta la tradición que Salvi lo plantó allí para taparle la vista a un barbero vecino que criticaba su obra a diario."
+          "label": "Paulina Bonaparte como Venus Victrix (Canova, 1805–1808)",
+          "text": "En la Sala I reposa la hermana de Napoleón esculpida por Antonio Canova. El mármol de Carrara parece tibio y el colchón se hunde bajo su peso como si fuera tela real. Cuando le preguntaron escandalizados cómo se había atrevido a posar semidesnuda, Paulina respondió con descaro: «La habitación tenía calefacción»."
         },
         {
-          "label": "Arqueología oculta (Vicus Caprarius) y restauración",
-          "text": "A 80 metros (Vicolo del Puttarello), nueve metros bajo la calle, se visita el Vicus Caprarius: una domus romana y el enorme depósito (castellum aquae) del Acqua Vergine donde se hallaron ánforas africanas y un tesorillo de 800 monedas. La fuente fue restaurada en 2014–2015 con análisis por ultrasonidos y sometida a un mantenimiento extraordinario concluido en diciembre de 2024."
+          "label": "El milagro del joven Bernini (Salas II, III y IV)",
+          "text": "Con apenas entre 20 y 26 años, Gian Lorenzo Bernini revolucionó para siempre la escultura para el cardenal Scipione Borghese: en El Rapto de Proserpina los dedos de Plutón se hunden en la piel de mármol; en el David (autorretrato del propio Bernini mirándose en un espejo) congela el instante exacto de tensión antes de lanzar la piedra; y en Apolo y Dafne convierte los dedos de la ninfa en hojas de laurel translúcidas."
         }
       ],
       "funFact": {
-        "badge": "Tradición con impacto real · Monedas",
-        "title": "Cómo lanzar la moneda y adónde va el dinero",
-        "text": "La tradición manda lanzarla de espaldas, con la mano derecha por encima del hombro izquierdo: una moneda asegura volver a Roma. Cada año se recogen más de un millón de euros en monedas del fondo de la fuente, destinados íntegramente a proyectos sociales de Cáritas Roma."
+        "badge": "Truco de visita · 360 grados",
+        "title": "Rodea por completo cada escultura de Bernini",
+        "text": "Bernini diseñó Apolo y Dafne y El Rapto de Proserpina como cine en piedra: si solo las miras de frente te pierdes la mitad de la historia. Rodéalas despacio: desde atrás verás las raíces brotando de los pies de Dafne, la lágrima de mármol en la mejilla de Proserpina y las tres cabezas de Cerbero vigilando a los pies de Plutón."
       },
       "audio": "assets/audio/parada-18.mp3",
-      "duration": 135,
+      "duration": 131,
       "cues": [
         {
           "start": 0.1,
-          "end": 8.29,
-          "text": "Bienvenidos a la Fontana di Trevi, el escenario barroco más famoso de Roma y mucho más que una fuente bonita para hacerse una foto."
+          "end": 15.95,
+          "text": "Bienvenidos a uno de los museos más intensos y concentrados del mundo: la Galería Borghese, el palacete de recreo que el cardenal Scipione Borghese —sobrino del papa Paulo quinto— levantó a comienzos del siglo diecisiete para presumir de su fabulosa colección."
         },
         {
-          "start": 8.29,
-          "end": 26.58,
-          "text": "Deteneos primero en lo alto de las gradas frente al Palazzo Poli para abarcarla entera: lo que tenéis delante es una obra maestra diseñada por Nicola Salvi en mil setecientos treinta y dos para celebrar la llegada del Acqua Vergine, el acueducto romano construido por Marco Agripa en el año diecinueve antes de Cristo."
+          "start": 15.95,
+          "end": 43.11,
+          "text": "Nada más entrar en el gran Salón de Mariano Rossi, resistid la tentación de mirar solo los frescos dorados y bajad la vista al suelo: pisáis alrededor de los célebres mosaicos romanos de gladiadores del siglo cuarto que mencionábamos en el Coliseo. Fijaos en los nombres escritos junto a los combatientes y las fieras: cuando veáis una letra griega theta —un círculo con una raya en medio—, era la inicial de thánatos, indicando que ese gladiador había muerto en la arena."
         },
         {
-          "start": 26.59,
-          "end": 35.44,
-          "text": "Lo fascinante es que sigue siendo el único acueducto de la Antigüedad que continúa en funcionamiento ininterrumpido desde hace más de dos mil años."
+          "start": 43.11,
+          "end": 57.42,
+          "text": "Entrad ahora en la Sala Uno para encontraros con una de las esculturas más seductoras del Neoclasicismo: Paulina Bonaparte, hermana de Napoleón y casada con el príncipe Camillo Borghese, retratada por Antonio Canova como Venus triunfante."
         },
         {
-          "start": 35.44,
-          "end": 46.08,
-          "text": "Fijaos en el relato tallado en piedra: en el nicho central avanza el titán Océano sobre un carro en forma de concha tirado por dos caballos marinos guiados por tritones."
+          "start": 57.42,
+          "end": 63.0,
+          "text": "Observad cómo los cojines de mármol parecen hundirse de verdad bajo su codo y su cadera."
         },
         {
-          "start": 46.08,
-          "end": 54.14,
-          "text": "Observad que un caballo es dócil y el otro se encabrita nervioso: representan los dos rostros del mar, la calma y la tempestad."
+          "start": 63.01,
+          "end": 80.06,
+          "text": "Su marido la mantenía guardada bajo llave y solo la mostraba de noche a la luz de las velas sobre un mecanismo giratorio; y cuando una dama le preguntó a Paulina cómo había podido posar casi desnuda ante el escultor, ella contestó imperturbable: «No fue difícil, el estudio estaba calefactado»"
         },
         {
-          "start": 54.14,
-          "end": 64.63,
-          "text": "En los relieves de arriba veréis a Agripa aprobando los planos y a la joven doncella —la virgo que dio nombre al acueducto— señalando el manantial a unos soldados romanos sedientos."
+          "start": 80.05,
+          "end": 93.32,
+          "text": "Pero el corazón absoluto de esta planta baja late en las Salas Dos, Tres y Cuatro, donde un Gian Lorenzo Bernini de apenas veinte a veintiséis años hizo algo que parecía físicamente imposible con el mármol de Carrara."
         },
         {
-          "start": 64.63,
-          "end": 75.59,
-          "text": "Ahora una anécdota divertidísima: mirad hacia el extremo derecho de la balaustrada y veréis un gran jarrón de travertino que los romanos llaman el Asso di Coppe, el as de copas."
+          "start": 93.32,
+          "end": 107.29,
+          "text": "Ante el David, comparadlo mentalmente con el de Miguel Ángel: aquí no hay calma antes de la batalla, sino pura acción en espiral, con el rostro tenso y el labio mordido del propio Bernini, que usó un espejo para autorretratarse."
         },
         {
-          "start": 75.6,
-          "end": 109.44,
-          "text": "Cuenta la historia local que justo allí había una barbería cuyo dueño no dejaba de criticar cada detalle de la obra; harto de sus comentarios, Salvi plantó aquel enorme jarrón exactamente frente a su escaparate para taparle la vista de la fuente para siempre. Y si queréis descubrir un secreto arqueológico a menos de ochenta metros de aquí, en Vicolo del Puttarello se esconde el Vicus Caprarius, conocido como la Ciudad del Agua: nueve metros bajo el suelo actual se conservan una casa romana y el gran depósito antiguo del Acqua Vergine, donde incluso se encontró un tesorillo de ochocientas monedas."
-        },
-        {
-          "start": 109.44,
-          "end": 121.42,
-          "text": "Hoy la fuente luce impecable tras la gran restauración de dos mil quince —en la que se usaron ultrasonidos para detectar grietas ocultas— y la puesta a punto finalizada en diciembre de dos mil veinticuatro."
-        },
-        {
-          "start": 121.42,
-          "end": 135.33,
-          "text": "Y antes de iros, si lanzáis una moneda de espaldas con la mano derecha sobre el hombro izquierdo para asegurar vuestro regreso a Roma, sabed que el millón largo de euros recogido cada año se destina a proyectos solidarios de Cáritas."
+          "start": 107.29,
+          "end": 131.47,
+          "text": "Ante el Rapto de Proserpina, acercaos al costado derecho: los dedos poderosos de Plutón se hunden en el muslo de Proserpina como si la piedra blanca se hubiera vuelto piel blanda. Y terminad rodeando lentamente Apolo y Dafne: en el instante exacto en que el dios la alcanza, la corteza de árbol sube por las piernas de la ninfa y sus dedos estallan en hojas de laurel talladas tan finas que casi dejan pasar la luz."
         }
       ]
     },
@@ -1651,7 +1641,295 @@ window.TOUR_DATA = {
       "id": "parada-19",
       "number": 19,
       "section": "ciudad",
-      "sectionLabel": "Centro Barroco",
+      "sectionLabel": "Borghese y Centro",
+      "themeBadge": "Borghese · Pintura",
+      "shortTitle": "Borghese (II): Caravaggio y Rafael",
+      "title": "Galería Borghese (II): Caravaggio, Rafael y Tiziano",
+      "subtitle": "Seis Caravaggios frente a frente, el cuadro robado de Rafael y el enigma de Tiziano",
+      "image": "assets/img/borghese-caravaggio.jpg",
+      "whereToStand": "En la Sala VIII de la planta baja (Caravaggio) y subiendo a la Pinacoteca de la planta superior (Salas IX, XIV y XX).",
+      "tags": [
+        "Sala de Caravaggio",
+        "David y Goliat (1610)",
+        "Rafael robado (1608)",
+        "Tiziano (1514)"
+      ],
+      "highlights": [
+        {
+          "label": "Caravaggio (Sala VIII): el autorretrato más brutal del Barroco",
+          "text": "Aquí se concentran seis obras maestras de Caravaggio: desde los juveniles Baco enfermo y Joven con cesta de frutas hasta La Virgen de los Palafreneros (rechazada de San Pedro por mostrar una Santa Ana anciana y arrugada) y el estremecedor David con la cabeza de Goliat (1610), donde la cabeza decapitada del gigante es el propio autorretrato de Caravaggio pidiendo el indulto papal tras huir condenado por asesinato."
+        },
+        {
+          "label": "Scipione Borghese y el robo nocturno de Rafael (planta alta)",
+          "text": "La Deposición de Rafael (1507) fue pintada para una iglesia de Perugia, pero en 1608 el cardenal Scipione Borghese —obsesionado con poseerla— ordenó descolgarla de noche y llevársela a Roma; ante las protestas de Perugia, su tío el papa Paulo V la declaró por decreto «propiedad privada» del cardenal. También arriba te espera la delicada Dama del Unicornio."
+        },
+        {
+          "label": "Amor Sacro y Amor Profano (Tiziano) y los dos bustos de Scipione",
+          "text": "En la Sala XX brilla el célebre lienzo veneciano de Tiziano (1514), donde la figura desnuda representa en realidad el Amor Celestial —puro y sin adornos— y la lujosamente vestida encarna el Amor Terrenal. Y no te pierdas los dos bustos idénticos de Scipione Borghese de Bernini: cuando apareció una grieta en la frente del primero, Bernini esculpió un segundo en secreto en solo quince días."
+        }
+      ],
+      "funFact": {
+        "badge": "Historia real · Coleccionismo implacable",
+        "title": "El cardenal que encarcelaba pintores para conseguir cuadros",
+        "text": "Scipione Borghese amaba el arte sin límites éticos: hizo arrestar al pintor Domenichino hasta que le vendió su Caza de Diana, confiscó el taller completo del Cavalier d'Arpino para quedarse con los primeros Caravaggios, y tuvo en vilo el perdón judicial del propio Caravaggio —que murió de camino a Roma justo cuando llegaba su indulto."
+      },
+      "audio": "assets/audio/parada-19.mp3",
+      "duration": 129,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 11.56,
+          "text": "Antes de subir a la planta superior de la Galería Borghese, deteneos en la Sala Ocho, porque tenéis delante la mayor concentración de cuadros de Caravaggio que existe bajo un mismo techo en el mundo."
+        },
+        {
+          "start": 11.56,
+          "end": 33.44,
+          "text": "Aquí podéis seguir su vida entera como si fuera una película: desde sus inicios romanos en el Joven con cesta de frutas —donde las hojas picadas y las frutas maduras parecen poder cogerse con la mano— hasta la escandalosa Virgen de los Palafreneros, que los canónigos de San Pedro rechazaron a los pocos días por demasiado realista y que Scipione Borghese compró de inmediato."
+        },
+        {
+          "start": 33.44,
+          "end": 41.8,
+          "text": "Pero mirad sobre todo el cuadro más oscuro y conmovedor de la sala: David con la cabeza de Goliat, pintado hacia mil seiscientos diez."
+        },
+        {
+          "start": 41.79,
+          "end": 53.77,
+          "text": "El joven David no sonríe triunfante: baja los ojos lleno de compasión hacia la cabeza chorreante que sostiene en la mano, porque ese rostro vencido de Goliat es un autorretrato del propio Caravaggio."
+        },
+        {
+          "start": 53.78,
+          "end": 69.34,
+          "text": "En aquel momento el pintor vivía fugitivo y condenado a muerte por haber matado a un hombre en una reyerta en Roma; envió este cuadro al cardenal Scipione Borghese como una súplica silenciosa pidiendo el perdón del Papa, aceptando simbólicamente su propia decapitación."
+        },
+        {
+          "start": 69.33,
+          "end": 76.8,
+          "text": "Al subir las escaleras hacia la Pinacoteca, descubriréis hasta dónde llegaba la obsesión coleccionista de Scipione."
+        },
+        {
+          "start": 76.81,
+          "end": 95.87,
+          "text": "Frente a la Deposición de Cristo de Rafael, de mil quinientos siete, pensad que este cuadro estaba en una capilla de Perugia hasta que una noche de mil seiscientos ocho los hombres del cardenal lo descolgaron en secreto y lo trajeron a Roma; cuando la ciudad protestó, su tío el Papa lo declaró legalmente propiedad de su sobrino."
+        },
+        {
+          "start": 95.87,
+          "end": 104.26,
+          "text": "Buscad también los dos bustos de mármol del propio Scipione esculpidos por Bernini: veréis una grieta fina cruzando la frente del primero."
+        },
+        {
+          "start": 104.26,
+          "end": 114.56,
+          "text": "Al descubrir ese defecto en la piedra, Bernini encerró a su taller y talló el segundo busto entero en apenas quince días para presentárselo por sorpresa al cardenal."
+        },
+        {
+          "start": 114.56,
+          "end": 129.05,
+          "text": "Y terminad ante Amor Sacro y Amor Profano de Tiziano, donde el mensaje renacentista da la vuelta a lo que esperamos: la mujer desnuda encarna el amor divino, puro y eterno, mientras que la dama ricamente vestida simboliza el amor terrenal."
+        }
+      ]
+    },
+    {
+      "id": "parada-20",
+      "number": 20,
+      "section": "ciudad",
+      "sectionLabel": "Borghese y Centro",
+      "themeBadge": "Villa Borghese · Mirador",
+      "shortTitle": "Mirador del Pincio: Skyline",
+      "title": "Mirador del Pincio: Qué ves en el horizonte de Roma",
+      "subtitle": "Guía exacta de izquierda a derecha: del Vittoriano y el Panteón a Castel Sant'Angelo y San Pedro",
+      "image": "assets/img/mirador-pincio.jpg",
+      "whereToStand": "Apoyado en la gran barandilla panorámica de la Terrazza del Pincio (borde oeste de Villa Borghese, sobre Piazza del Popolo), mirando hacia el oeste.",
+      "tags": [
+        "Izq: Vittoriano y Panteón",
+        "Centro: Popolo y Sant'Angelo",
+        "Der: San Pedro",
+        "Terrazza del Pincio"
+      ],
+      "highlights": [
+        {
+          "label": "A tu izquierda (Sur): el Vittoriano, San Carlo y el Panteón",
+          "text": "Mira hacia el extremo izquierdo del horizonte: el gigantesco monumento blanco con cuadrigas de bronce es el Altare della Patria o Vittoriano (Piazza Venezia). Algo más a la derecha y mucho más cerca sobresale la gran cúpula barroca de San Carlo al Corso; justo detrás asoma la silueta ancha del Panteón y, un poco más a la derecha, la cúpula de Sant'Andrea della Valle y la colina verde del Gianicolo al fondo."
+        },
+        {
+          "label": "Abajo a tus pies y centro: Piazza del Popolo, Palazzaccio y Sant'Angelo",
+          "text": "Justo debajo se abre el óvalo monumental de Piazza del Popolo —diseñado junto con esta terraza por Giuseppe Valadier a inicios del siglo XIX— con el obelisco egipcio de Ramsés II en el centro y las dos iglesias gemelas abriendo el Tridente hacia el sur. Cruzando el río Tíber verás primero el enorme edificio blanco neobarroco del Palazzo di Giustizia (apodado el «Palazzaccio») y, alineada detrás de las iglesias gemelas, la torre cilíndrica de Castel Sant'Angelo."
+        },
+        {
+          "label": "Centro-derecha y extremo derecho: San Pedro y Monte Mario",
+          "text": "Sin discusión, la reina del horizonte frente a ti hacia la derecha es la gran Cúpula de San Pedro del Vaticano, obra de Miguel Ángel (a 2,2 km en línea recta), recortada contra la luz dorada de la tarde. A la derecha del todo cierra el paisaje la colina boscosa de Monte Mario, el punto más alto de Roma, reconocible por su antena y el observatorio astronómico."
+        }
+      ],
+      "funFact": {
+        "badge": "De camino al mirador · Villa Borghese",
+        "title": "El Reloj de Agua y el Templo del Lago",
+        "text": "Paseando los 12–15 minutos que separan la Galería Borghese de la Terrazza del Pincio, haz dos paradas rápidas dentro del parque: el romántico Templo de Esculapio reflejado en el estanque y el curioso Reloj de Agua de 1867 en el Viale dell'Orologio, que sigue funcionando movido únicamente por la fuerza del agua."
+      },
+      "audio": "assets/audio/parada-20.mp3",
+      "duration": 135,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 10.73,
+          "text": "Apoya las manos en la balaustrada de la Terrazza del Pincio, el balcón más famoso de Villa Borghese, diseñado a comienzos del siglo diecinueve por el arquitecto Giuseppe Valadier."
+        },
+        {
+          "start": 10.73,
+          "end": 20.77,
+          "text": "Si alguna vez pasaste por aquí preguntándote qué era cada cúpula y cada palacio blanco del horizonte, vamos a leer Roma entera de izquierda a derecha como un mapa vivo."
+        },
+        {
+          "start": 20.77,
+          "end": 24.45,
+          "text": "Empezamos mirando a tu izquierda, hacia el sur."
+        },
+        {
+          "start": 24.45,
+          "end": 37.86,
+          "text": "Ese enorme edificio de mármol blanco deslumbrante, rematado por dos carrozas aladas de bronce, es el Vittoriano o Altar de la Patria, en la Piazza Venezia, que los romanos apodan medio en broma la máquina de escribir."
+        },
+        {
+          "start": 37.86,
+          "end": 60.7,
+          "text": "Mueve ahora la mirada un poco hacia la derecha: muy cerca de ti, sobre la línea recta de Via del Corso, destaca la elegante cúpula barroca de San Carlo al Corso; detrás de ella, más baja y ancha, se esconde la cúpula del Panteón, y siguiendo un poco más a la derecha sobresale la gran cúpula de Sant'Andrea della Valle, con la loma verde de la colina del Janículo cerrando el fondo."
+        },
+        {
+          "start": 60.7,
+          "end": 68.99,
+          "text": "Ahora baja la vista justo a tus pies: esa gran plaza ovalada es Piazza del Popolo, la antigua puerta norte de entrada a Roma."
+        },
+        {
+          "start": 69.0,
+          "end": 80.68,
+          "text": "En su centro se clava el Obelisco Flaminio —traído de Egipto por el emperador Augusto— y en el lado sur de la plaza verás las dos famosas iglesias gemelas que dan paso a las tres calles del Tridente."
+        },
+        {
+          "start": 80.68,
+          "end": 95.37,
+          "text": "Vuelve a levantar los ojos hacia el río Tíber, en el centro del paisaje: el colosal edificio blanco y ornamentado junto al agua es el Palazzo di Giustizia, la sede del Tribunal Supremo italiano, conocido popularmente como el Palazzaccio."
+        },
+        {
+          "start": 95.36,
+          "end": 108.22,
+          "text": "Justo a su derecha, casi alineado en perspectiva detrás de las iglesias gemelas, asoma el tambor cilíndrico de Castel Sant'Angelo, el antiguo mausoleo del emperador Adriano reconvertido en fortaleza papal."
+        },
+        {
+          "start": 108.23,
+          "end": 118.52,
+          "text": "Y por fin, un poco más a la derecha, dominándolo absolutamente todo a dos kilómetros de distancia, se eleva inconfundible la Cúpula de San Pedro del Vaticano."
+        },
+        {
+          "start": 118.51,
+          "end": 127.49,
+          "text": "Por último, en el extremo derecho del horizonte, la colina verde coronada por una gran antena es Monte Mario, el punto más alto de Roma."
+        },
+        {
+          "start": 127.5,
+          "end": 134.88,
+          "text": "Al atardecer, cuando el sol cae detrás de San Pedro, acabas de ver veinte siglos de historia de un solo vistazo."
+        }
+      ]
+    },
+    {
+      "id": "parada-21",
+      "number": 21,
+      "section": "ciudad",
+      "sectionLabel": "Borghese y Centro",
+      "themeBadge": "Ruta a pie · Bajada a Trevi",
+      "shortTitle": "De Pincio a Trevi: Popolo y Tridente",
+      "title": "Del Mirador a Trevi: Piazza del Popolo, Villa Medici y Tridente",
+      "subtitle": "La ruta perfecta cuesta abajo: dos Caravaggios gratis, la bala de cañón y los ángeles secretos de Bernini",
+      "image": "assets/img/piazza-del-popolo.jpg",
+      "whereToStand": "Bajando las rampas del Pincio hacia Piazza del Popolo (o siguiendo por Viale della Trinità dei Monti junto a Villa Medici) rumbo a Plaza de España y Fontana di Trevi.",
+      "tags": [
+        "Santa Maria del Popolo",
+        "Via Margutta",
+        "Villa Medici (cañonazo)",
+        "Sant'Andrea delle Fratte"
+      ],
+      "highlights": [
+        {
+          "label": "Paso 1 · Piazza del Popolo y dos Caravaggios gratis",
+          "text": "Baja las rampas desde el Mirador hasta Piazza del Popolo y entra en la discreta iglesia de Santa Maria del Popolo (junto a la puerta norte): gratis y sin colas guarda la Capilla Cerasi con dos lienzos colosales de Caravaggio (Crucifixión de San Pedro y Conversión de San Pablo) y la Capilla Chigi diseñada por Rafael y completada por Bernini."
+        },
+        {
+          "label": "Paso 2 · Via del Babuino, Via Margutta o Villa Medici",
+          "text": "Desde Popolo tienes dos paseos preciosos hacia Plaza de España (10 min): abajo por Via del Babuino —desviándote un minuto por la paralela Via Margutta, la calle bohemia de los artistas donde vivió Fellini y se rodó Vacaciones en Roma— o por arriba desde el Pincio por Viale della Trinità dei Monti pasando ante Villa Medici (con la bala de cañón disparada desde Castel Sant'Angelo por la reina Cristina de Suecia) hasta coronar la escalinata española."
+        },
+        {
+          "label": "Paso 3 · De Plaza de España a Trevi: duelo Bernini vs Borromini",
+          "text": "Al dejar atrás Plaza de España (Parada 22), baja por Via di Propaganda (7 min hasta Trevi): pasarás junto al Palazzo di Propaganda Fide —donde las fachadas de los rivales Bernini y Borromini se dan la espalda— y la iglesia gratuita de Sant'Andrea delle Fratte, con el extravagante campanario de Borromini y los dos ángeles originales de mármol que Bernini talló para el Puente Sant'Angelo antes de desembocar en el rugido de la Fontana di Trevi."
+        }
+      ],
+      "funFact": {
+        "badge": "Anécdota callejera · 1656",
+        "title": "El cañonazo que despertó a Villa Medici",
+        "text": "En la puerta de bronce de Villa Medici aún se ve una abolladura y en la fuente frente a ella reposa una bala de cañón: según la célebre historia romana, la excéntrica reina Cristina de Suecia ordenó disparar un cañón desde Castel Sant'Angelo solo para avisar al dueño de la villa —o despertarlo— de que llegaba tarde a una cacería."
+      },
+      "audio": "assets/audio/parada-21.mp3",
+      "duration": 133,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 16.65,
+          "text": "Después de disfrutar de la Galería Borghese y del Mirador del Pincio, os espera uno de los paseos cuesta abajo más bonitos de toda Europa: unos veinticinco o treinta minutos caminando tranquilamente hasta la Fontana di Trevi, encadenando joyas que muchos viajeros pasan de largo."
+        },
+        {
+          "start": 16.65,
+          "end": 22.48,
+          "text": "Primer paso: bajad por las rampas monumentales desde el mirador hasta Piazza del Popolo."
+        },
+        {
+          "start": 22.48,
+          "end": 30.21,
+          "text": "Antes de salir hacia el centro, asomaos a la iglesia de Santa Maria del Popolo, pegada a la gran puerta norte de la plaza."
+        },
+        {
+          "start": 30.22,
+          "end": 45.31,
+          "text": "La entrada es gratuita y dentro, en la Capilla Cerasi junto al altar, os esperan dos obras maestras absolutas de Caravaggio —la Crucifixión de San Pedro y la Conversión de San Pablo— además de la Capilla Chigi proyectada por Rafael y decorada por Bernini."
+        },
+        {
+          "start": 45.31,
+          "end": 55.02,
+          "text": "Al salir a la plaza, rodeáis el Obelisco Flaminio y atravesáis las dos iglesias gemelas para enfilar Via del Babuino, el brazo izquierdo del Tridente."
+        },
+        {
+          "start": 55.03,
+          "end": 69.9,
+          "text": "Un consejo de oro: si os desviáis solo una manzana a la izquierda hacia Via Margutta, caminaréis por un callejón silencioso cubierto de hiedra que fue el barrio de los artistas y cineastas, donde vivió Federico Fellini y donde se rodó Vacaciones en Roma."
+        },
+        {
+          "start": 69.89,
+          "end": 89.97,
+          "text": "Y si preferís no bajar a Piazza del Popolo sino seguir en altura desde el Mirador del Pincio por el paseo arbolado hacia Trinità dei Monti, pasaréis delante de la fuente y la puerta de bronce de Villa Medici, famosa por la bala de cañón que la excéntrica reina Cristina de Suecia hizo disparar desde Castel Sant'Angelo en mil seiscientos cincuenta y seis."
+        },
+        {
+          "start": 89.97,
+          "end": 95.27,
+          "text": "Ambos caminos os llevan directos a la Plaza de España, nuestra siguiente parada."
+        },
+        {
+          "start": 95.27,
+          "end": 112.2,
+          "text": "Y atención al último tramo de siete minutos entre Plaza de España y la Fontana di Trevi por Via di Propaganda: pasaréis frente al Palazzo di Propaganda Fide —donde se enfrentan en la misma manzana las fachadas de los archirrivales Bernini y Borromini— y por la iglesia de Sant'Andrea delle Fratte."
+        },
+        {
+          "start": 112.2,
+          "end": 127.5,
+          "text": "Entrad dos minutos: guarda el campanario surrealista de Borromini y, junto al altar, los dos ángeles originales de mármol esculpidos por Bernini para el Puente Sant'Angelo, que el papa Clemente noveno consideró demasiado valiosos para dejarlos bajo la lluvia."
+        },
+        {
+          "start": 127.5,
+          "end": 132.6,
+          "text": "Dos calles más allá, escucharéis por fin el agua de la Fontana di Trevi."
+        }
+      ]
+    },
+    {
+      "id": "parada-22",
+      "number": 22,
+      "section": "ciudad",
+      "sectionLabel": "Borghese y Centro",
       "themeBadge": "Historia, arte y anécdotas",
       "shortTitle": "Plaza de España",
       "title": "Plaza de España: La Barcaccia y 135 escalones",
@@ -1683,7 +1961,7 @@ window.TOUR_DATA = {
         "title": "Un «país» en la plaza y otro en la colina",
         "text": "En el siglo XVII el entorno del Palacio de España gozaba de inmunidad territorial española: ningún guardia papal podía entrar a arrestar a alguien allí, y los romanos evitaban pasear demasiado cerca por miedo a ser reclutados a la fuerza para los ejércitos de la Corona."
       },
-      "audio": "assets/audio/parada-19.mp3",
+      "audio": "assets/audio/parada-22.mp3",
       "duration": 139,
       "cues": [
         {
@@ -1744,8 +2022,185 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-20",
-      "number": 20,
+      "id": "parada-23",
+      "number": 23,
+      "section": "ciudad",
+      "sectionLabel": "Borghese y Centro",
+      "themeBadge": "Barroco y arqueología",
+      "shortTitle": "Fontana di Trevi",
+      "title": "Fontana di Trevi: Teatro del agua",
+      "subtitle": "El acueducto romano vivo, el truco del barbero y la ciudad subterránea",
+      "image": "assets/img/fontana-trevi.jpg",
+      "whereToStand": "En la plaza frente al Palazzo Poli, mirando primero el conjunto desde las gradas superiores y luego acercándote al borde derecho para buscar el curioso «Asso di Coppe».",
+      "tags": [
+        "Acqua Vergine (19 a. C.)",
+        "Nicola Salvi",
+        "Vicus Caprarius",
+        "Monedas a Cáritas"
+      ],
+      "highlights": [
+        {
+          "label": "Un acueducto romano que sigue vivo",
+          "text": "Diseñada por Nicola Salvi (1732–1762) sobre la fachada del Palazzo Poli, la fuente es en realidad el gran cierre monumental (mostra) del Acqua Vergine, el acueducto inaugurado por Agripa en el año 19 a. C. —el único de la Roma antigua que sigue trayendo agua sin interrupción hasta hoy."
+        },
+        {
+          "label": "Cómo leer sus esculturas y el «Asso di Coppe»",
+          "text": "En el centro domina Océano sobre una concha tirada por dos caballos marinos: uno manso y otro indomable, símbolos del mar en calma y en tempestad. En el borde derecho busca un gran jarrón de travertino llamado Asso di Coppe: cuenta la tradición que Salvi lo plantó allí para taparle la vista a un barbero vecino que criticaba su obra a diario."
+        },
+        {
+          "label": "Arqueología oculta (Vicus Caprarius) y restauración",
+          "text": "A 80 metros (Vicolo del Puttarello), nueve metros bajo la calle, se visita el Vicus Caprarius: una domus romana y el enorme depósito (castellum aquae) del Acqua Vergine donde se hallaron ánforas africanas y un tesorillo de 800 monedas. La fuente fue restaurada en 2014–2015 con análisis por ultrasonidos y sometida a un mantenimiento extraordinario concluido en diciembre de 2024."
+        }
+      ],
+      "funFact": {
+        "badge": "Tradición con impacto real · Monedas",
+        "title": "Cómo lanzar la moneda y adónde va el dinero",
+        "text": "La tradición manda lanzarla de espaldas, con la mano derecha por encima del hombro izquierdo: una moneda asegura volver a Roma. Cada año se recogen más de un millón de euros en monedas del fondo de la fuente, destinados íntegramente a proyectos sociales de Cáritas Roma."
+      },
+      "audio": "assets/audio/parada-23.mp3",
+      "duration": 135,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 8.29,
+          "text": "Bienvenidos a la Fontana di Trevi, el escenario barroco más famoso de Roma y mucho más que una fuente bonita para hacerse una foto."
+        },
+        {
+          "start": 8.29,
+          "end": 26.58,
+          "text": "Deteneos primero en lo alto de las gradas frente al Palazzo Poli para abarcarla entera: lo que tenéis delante es una obra maestra diseñada por Nicola Salvi en mil setecientos treinta y dos para celebrar la llegada del Acqua Vergine, el acueducto romano construido por Marco Agripa en el año diecinueve antes de Cristo."
+        },
+        {
+          "start": 26.59,
+          "end": 35.44,
+          "text": "Lo fascinante es que sigue siendo el único acueducto de la Antigüedad que continúa en funcionamiento ininterrumpido desde hace más de dos mil años."
+        },
+        {
+          "start": 35.44,
+          "end": 46.08,
+          "text": "Fijaos en el relato tallado en piedra: en el nicho central avanza el titán Océano sobre un carro en forma de concha tirado por dos caballos marinos guiados por tritones."
+        },
+        {
+          "start": 46.08,
+          "end": 54.14,
+          "text": "Observad que un caballo es dócil y el otro se encabrita nervioso: representan los dos rostros del mar, la calma y la tempestad."
+        },
+        {
+          "start": 54.14,
+          "end": 64.63,
+          "text": "En los relieves de arriba veréis a Agripa aprobando los planos y a la joven doncella —la virgo que dio nombre al acueducto— señalando el manantial a unos soldados romanos sedientos."
+        },
+        {
+          "start": 64.63,
+          "end": 75.59,
+          "text": "Ahora una anécdota divertidísima: mirad hacia el extremo derecho de la balaustrada y veréis un gran jarrón de travertino que los romanos llaman el Asso di Coppe, el as de copas."
+        },
+        {
+          "start": 75.6,
+          "end": 109.44,
+          "text": "Cuenta la historia local que justo allí había una barbería cuyo dueño no dejaba de criticar cada detalle de la obra; harto de sus comentarios, Salvi plantó aquel enorme jarrón exactamente frente a su escaparate para taparle la vista de la fuente para siempre. Y si queréis descubrir un secreto arqueológico a menos de ochenta metros de aquí, en Vicolo del Puttarello se esconde el Vicus Caprarius, conocido como la Ciudad del Agua: nueve metros bajo el suelo actual se conservan una casa romana y el gran depósito antiguo del Acqua Vergine, donde incluso se encontró un tesorillo de ochocientas monedas."
+        },
+        {
+          "start": 109.44,
+          "end": 121.42,
+          "text": "Hoy la fuente luce impecable tras la gran restauración de dos mil quince —en la que se usaron ultrasonidos para detectar grietas ocultas— y la puesta a punto finalizada en diciembre de dos mil veinticuatro."
+        },
+        {
+          "start": 121.42,
+          "end": 135.33,
+          "text": "Y antes de iros, si lanzáis una moneda de espaldas con la mano derecha sobre el hombro izquierdo para asegurar vuestro regreso a Roma, sabed que el millón largo de euros recogido cada año se destina a proyectos solidarios de Cáritas."
+        }
+      ]
+    },
+    {
+      "id": "parada-24",
+      "number": 24,
+      "section": "ciudad",
+      "sectionLabel": "Trastevere",
+      "themeBadge": "Trastevere · Joya Oculta",
+      "shortTitle": "Santa Cecilia in Trastevere",
+      "title": "Santa Cecilia in Trastevere: El mármol de Maderno y la domus",
+      "subtitle": "La patrona de la música, el cuerpo incorrupto de 1599, el Juicio Final de Cavallini y la Roma subterránea",
+      "image": "assets/img/santa-cecilia.jpg",
+      "whereToStand": "Cruzando el Tíber hacia el sur del Trastevere, en el tranquilo jardín de Piazza di Santa Cecilia, 22 (mira bajo el altar mayor y pregunta por la cripta y el coro de Cavallini).",
+      "tags": [
+        "Mármol de Maderno (1600)",
+        "Arnolfo di Cambio (1293)",
+        "Cavallini (s. XIII)",
+        "Domus romana subterránea"
+      ],
+      "highlights": [
+        {
+          "label": "La escultura más conmovedora de Roma (Stefano Maderno, 1600)",
+          "text": "Bajo el altar mayor yace en mármol blanco Santa Cecilia, patrona de los músicos. En 1599 el cardenal Paolo Emilio Sfondrati abrió su sarcófago y los testigos afirmaron hallar su cuerpo incorrupto de costado, con tres heridas en el cuello. El joven escultor Stefano Maderno juró haberla tallado exactamente tal como la vio: observa sus dedos —tres extendidos en la mano derecha y uno en la izquierda— simbolizando la fe en un solo Dios en tres personas."
+        },
+        {
+          "label": "El baldaquino gótico (1293), el ábside bizantino y el tesoro de Cavallini",
+          "text": "Sobre la estatua se alza un delicado ciborio gótico en mármol blanco y negro firmado por Arnolfo di Cambio en 1293, enmarcado por el mosaico dorado del ábside del siglo IX (con el papa Pascual I llevando la maqueta de la iglesia). Además, subiendo al coro de las monjas benedictinas (en horario de mañana) se admira el extraordinario Juicio Final al fresco de Pietro Cavallini (c. 1293), redescubierto en 1900 y clave para entender la pintura anterior a Giotto."
+        },
+        {
+          "label": "Bajo el suelo: la casa romana del siglo II y la cripta",
+          "text": "Como San Clemente, Santa Cecilia se levanta sobre la antigua domus romana de la familia de la santa. Bajando a las excavaciones subterráneas caminarás entre mosaicos en blanco y negro, un antiguo taller romano con ocho cubas cilíndricas de ladrillo, un pequeño larario pagano con relieve de Minerva y la fastuosa cripta neobizantina donde reposan las reliquias."
+        }
+      ],
+      "funFact": {
+        "badge": "Consejo práctico · Horarios",
+        "title": "Cómo ver el fresco secreto de Cavallini y la domus",
+        "text": "La iglesia principal es gratuita (suele cerrar al mediodía entre 12:30 y 16:00/16:30). Si quieres subir al coro de clausura para ver el Juicio Final de Pietro Cavallini —una joya que casi nadie conoce— ve por la mañana (aprox. 10:15–12:15) y toca el timbre junto a la entrada izquierda; las excavaciones subterráneas abren mañana y tarde por un donativo simbólico."
+      },
+      "audio": "assets/audio/parada-24.mp3",
+      "duration": 131,
+      "cues": [
+        {
+          "start": 0.1,
+          "end": 20.06,
+          "text": "Si cruzáis el río Tíber hacia la parte más serena y auténtica del Trastevere, lejos del bullicio de los restaurantes, atravesaréis un gran portal barroco para entrar en un jardín silencioso con un enorme jarrón romano de mármol en el centro: estáis en la Basílica de Santa Cecilia in Trastevere, una de las joyas mejor guardadas de toda Roma."
+        },
+        {
+          "start": 20.06,
+          "end": 33.03,
+          "text": "La iglesia se levantó en el siglo noveno por orden del papa Pascual primero sobre la antigua casa romana de Cecilia, una joven patricia cristiana del siglo tercero convertida con el tiempo en la patrona universal de la música."
+        },
+        {
+          "start": 33.03,
+          "end": 49.71,
+          "text": "Al entrar en la nave y acercaros al altar mayor, fijaos primero en el elegante baldaquino gótico de mármol blanco y negro firmado por Arnolfo di Cambio en mil doscientos noventa y tres, y detrás, brillando en oro y azul intenso, el mosaico del ábside del siglo noveno."
+        },
+        {
+          "start": 49.71,
+          "end": 60.8,
+          "text": "Pero la imagen que nunca olvidaréis está justo debajo del altar, en un nicho de mármol negro: la estatua yacente de Santa Cecilia esculpida por Stefano Maderno en el año mil seiscientos."
+        },
+        {
+          "start": 60.81,
+          "end": 80.56,
+          "text": "La historia detrás de esta obra pone la piel de gallina: en mil quinientos noventa y nueve, durante unas obras de reforma, el cardenal Sfondrati mandó abrir el ataúd de ciprés de la santa y los testigos quedaron atónitos al encontrar su cuerpo intacto, recostado de lado con el rostro vuelto y tres cortes en el cuello, fruto de su martirio."
+        },
+        {
+          "start": 80.56,
+          "end": 86.91,
+          "text": "Maderno, presente en la exhumación, talló el mármol exactamente en la posición en que la hallaron."
+        },
+        {
+          "start": 86.91,
+          "end": 97.31,
+          "text": "Acercaos a mirar sus manos: tres dedos extendidos en la mano derecha y uno solo en la izquierda, interpretados como su última profesión de fe en la Trinidad y un solo Dios."
+        },
+        {
+          "start": 97.32,
+          "end": 125.9,
+          "text": "Y Santa Cecilia esconde además dos secretos extraordinarios: bajo la nave izquierda podéis bajar a las excavaciones de la antigua casa romana, con suelos de mosaico, termas privadas, depósitos cilíndricos antiguos y la cripta de mármol y mosaicos; y si venís por la mañana, podéis subir al coro de las monjas benedictinas para contemplar el impresionante Juicio Final pintado hacia mil doscientos noventa y tres por Pietro Cavallini, un fresco monumental que estuvo oculto durante siglos hasta el"
+        },
+        {
+          "start": 125.9,
+          "end": 130.68,
+          "text": "año mil novecientos y que revolucionó la historia de la pintura medieval."
+        }
+      ]
+    },
+    {
+      "id": "parada-25",
+      "number": 25,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Óptica, historia y arqueología",
@@ -1779,7 +2234,7 @@ window.TOUR_DATA = {
         "title": "Haz la prueba del disco blanco con tus amigos",
         "text": "Caminad entre el obelisco y cualquiera de las dos fuentes (la de Carlo Maderno al norte o la gemela de Bernini al sur) hasta encontrar la placa circular «Centro del Colonnato». Desde ese punto exacto las 284 columnas desaparecen unas detrás de otras como si el pórtico tuviera una sola fila."
       },
-      "audio": "assets/audio/parada-20.mp3",
+      "audio": "assets/audio/parada-25.mp3",
       "duration": 166,
       "cues": [
         {
@@ -1855,8 +2310,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-21",
-      "number": 21,
+      "id": "parada-26",
+      "number": 26,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Basílica · Arte y poder",
@@ -1890,7 +2345,7 @@ window.TOUR_DATA = {
         "title": "El parto escondido en los pedestales del Baldaquino",
         "text": "Si rodeas con calma las bases de mármol blanco del Baldaquino de Bernini verás ocho escudos de la familia Barberini coronados por un rostro femenino que cambia progresivamente de expresión: la tradición romana cuenta que Bernini esculpió las distintas fases del dolor de un parto hasta culminar en el rostro sereno de un recién nacido."
       },
-      "audio": "assets/audio/parada-21.mp3",
+      "audio": "assets/audio/parada-26.mp3",
       "duration": 141,
       "cues": [
         {
@@ -1956,8 +2411,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-22",
-      "number": 22,
+      "id": "parada-27",
+      "number": 27,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Basílica · Cúpula y simbolismo",
@@ -1991,7 +2446,7 @@ window.TOUR_DATA = {
         "title": "Por qué casi todos los «cuadros» de San Pedro son mosaicos",
         "text": "Si te acercas a los grandes retablos de los altares laterales descubrirás un secreto asombroso: casi ninguno es pintura al óleo. La humedad de la basílica estropeaba los lienzos, así que el Taller de Mosaico del Vaticano reprodujo las obras maestras con miles de diminutas teselas de vidrio coloreado imposibles de distinguir de la pintura a pocos metros."
       },
-      "audio": "assets/audio/parada-22.mp3",
+      "audio": "assets/audio/parada-27.mp3",
       "duration": 129,
       "cues": [
         {
@@ -2052,8 +2507,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-23",
-      "number": 23,
+      "id": "parada-28",
+      "number": 28,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Pinacoteca",
@@ -2087,7 +2542,7 @@ window.TOUR_DATA = {
         "title": "El San Jerónimo cortado y hallado en un anticuario",
         "text": "La tabla de Leonardo estuvo desaparecida durante siglos hasta que el cardenal Joseph Fesch (tío de Napoleón) halló primero el cuerpo en una tienda de Roma y años después —según la célebre historia— la cabeza recortada sirviendo de tapa en un cajón de zapatero, logrando reunir el cuadro que hoy guarda el Vaticano."
       },
-      "audio": "assets/audio/parada-23.mp3",
+      "audio": "assets/audio/parada-28.mp3",
       "duration": 118,
       "cues": [
         {
@@ -2143,8 +2598,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-24",
-      "number": 24,
+      "id": "parada-29",
+      "number": 29,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Egipto y Etruria",
@@ -2178,7 +2633,7 @@ window.TOUR_DATA = {
         "title": "Por qué los etruscos están en el ADN de Roma",
         "text": "De los etruscos heredaron los romanos el arco de medio punto, la toga, las luchas funerarias que dieron origen a los gladiadores e incluso los primeros reyes de la ciudad. Al ver el refinamiento del oro de Regolini-Galassi entiendes por qué Roma admiró e imitó a esta cultura misteriosa."
       },
-      "audio": "assets/audio/parada-24.mp3",
+      "audio": "assets/audio/parada-29.mp3",
       "duration": 112,
       "cues": [
         {
@@ -2229,8 +2684,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-25",
-      "number": 25,
+      "id": "parada-30",
+      "number": 30,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Arqueología y escultura",
@@ -2264,7 +2719,7 @@ window.TOUR_DATA = {
         "title": "La Piña de bronce de 4 metros y Dante",
         "text": "Antes de entrar al Patio Octogonal pasaréis por el Patio de la Piña: esa piña de bronce romana de casi cuatro metros era una fuente antigua junto al Panteón, trasladada en la Edad Media al atrio de San Pedro. Impresionó tanto a Dante Alighieri que la usó en la Divina Comedia para describir el tamaño de la cabeza del gigante Nemrod."
       },
-      "audio": "assets/audio/parada-25.mp3",
+      "audio": "assets/audio/parada-30.mp3",
       "duration": 128,
       "cues": [
         {
@@ -2335,8 +2790,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-26",
-      "number": 26,
+      "id": "parada-31",
+      "number": 31,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Imperio Romano",
@@ -2370,7 +2825,7 @@ window.TOUR_DATA = {
         "title": "Las estatuas romanas NO eran blancas",
         "text": "El blanco puro que asociamos con Grecia y Roma es en realidad un malentendido del tiempo: la lluvia y los siglos borraron los pigmentos. En el Augusto de Prima Porta, los científicos del Vaticano hallaron restos microscópicos de púrpura, azul egipcio, ocre y bermellón, reconstruyendo cómo brillaba a todo color."
       },
-      "audio": "assets/audio/parada-26.mp3",
+      "audio": "assets/audio/parada-31.mp3",
       "duration": 137,
       "cues": [
         {
@@ -2421,8 +2876,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-27",
-      "number": 27,
+      "id": "parada-32",
+      "number": 32,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Tapices y ciencia",
@@ -2456,7 +2911,7 @@ window.TOUR_DATA = {
         "title": "Fíjate en la losa de piedra mientras caminas",
         "text": "El secreto del tapiz de la Resurrección no es magia, sino dominio absoluto de la perspectiva renacentista tejida hilo a hilo: al caminar de izquierda a derecha, el borde horizontal del sepulcro y la mirada frontal de Cristo crean la ilusión de que toda la escena pivota contigo."
       },
-      "audio": "assets/audio/parada-27.mp3",
+      "audio": "assets/audio/parada-32.mp3",
       "duration": 119,
       "cues": [
         {
@@ -2507,8 +2962,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-28",
-      "number": 28,
+      "id": "parada-33",
+      "number": 33,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Museos · Estancias de Rafael",
@@ -2542,7 +2997,7 @@ window.TOUR_DATA = {
         "title": "El homenaje de Rafael a su rival más celoso",
         "text": "El cartón preparatorio original de La Escuela de Atenas (en Milán) muestra las escaleras centrales vacías. Cuando Bramante dejó entrar a escondidas a Rafael a ver la primera mitad de la bóveda Sixtina, Rafael quedó tan impactado que picó el yeso fresco y añadió a Miguel Ángel solitario, pintado con su propio estilo musculoso."
       },
-      "audio": "assets/audio/parada-28.mp3",
+      "audio": "assets/audio/parada-33.mp3",
       "duration": 132,
       "cues": [
         {
@@ -2608,8 +3063,8 @@ window.TOUR_DATA = {
       ]
     },
     {
-      "id": "parada-29",
-      "number": 29,
+      "id": "parada-34",
+      "number": 34,
       "section": "vaticano",
       "sectionLabel": "El Vaticano",
       "themeBadge": "Sixtina y salida · Momo",
@@ -2643,7 +3098,7 @@ window.TOUR_DATA = {
         "title": "La respuesta de Pablo III y la doble hélice sin cruces",
         "text": "Cuando Biagio da Cesena suplicó al papa que lo borrara del infierno, Pablo III respondió con ironía que en el infierno no tenía jurisdicción. Y al salir, fijaos bien al bajar por la famosa escalera en espiral de Giuseppe Momo (1932): en realidad son dos hélices independientes entrelazadas como un ADN para separar subidas y bajadas."
       },
-      "audio": "assets/audio/parada-29.mp3",
+      "audio": "assets/audio/parada-34.mp3",
       "duration": 156,
       "cues": [
         {
